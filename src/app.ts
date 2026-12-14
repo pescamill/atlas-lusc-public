@@ -1,3 +1,4 @@
+import { discovery, bindDiscovery, inFileMode } from "./discover.ts";
 import { type Source, type Published, keys, cohortReport } from "./aggregate.ts";
 import { project, repo } from "./project.ts";
 import { printReport } from "./print.ts";
@@ -10,7 +11,13 @@ import { library, notebook } from "./library.ts";
 
 declare const SU2C_SUMMARY: Published;
 const source = SU2C_SUMMARY;
-const nav = { trial: "Resultados", cohort: "Cohortes", book: "Cuaderno", sources: "Fuentes" };
+const nav = {
+  discover: "Investigar",
+  trial: "Resultados",
+  cohort: "Cohortes",
+  book: "Cuaderno",
+  sources: "Fuentes",
+};
 type Page = keyof typeof nav | "project" | "missing";
 let page: Page = "trial",
   group: Group = "total",
@@ -93,6 +100,8 @@ function saved() {
 }
 function section() {
   switch (page) {
+    case "discover":
+      return discovery(imported);
     case "trial":
       return (
         trialView(group, metric, analysisActions(saved())) +
@@ -122,6 +131,7 @@ function section() {
   }
 }
 function path() {
+  if (page === "discover") return "investigar";
   if (page === "trial") return `${group}/${metric}`;
   if (page === "project") return "proyecto";
   if (page === "missing") return "archivo";
@@ -135,7 +145,8 @@ function path() {
 function restore() {
   if (modal.open) modal.close();
   const [name, params] = location.hash.slice(1).split("?");
-  if (name === "proyecto") page = "project";
+  if (!name || name === "investigar") page = "discover";
+  else if (name === "proyecto") page = "project";
   else if (name === "cuaderno") page = "book";
   else if (name === "fuentes") page = "sources";
   else if (name === "cohortes" || name === "archivo") {
@@ -174,7 +185,8 @@ function render(scroll = false, focus?: string, sync = true) {
   root.innerHTML = `<header><div class="wrap top"><button class="brand" data-act="home" aria-label="Inicio de ATLAS LUSC">${logo}<span>ATLAS <b>LUSC</b></span></button>
  <nav aria-label="Secciones">${(Object.keys(nav) as (keyof typeof nav)[]).map((key) => `<button data-act="${key}" ${page === key ? 'aria-current="page"' : ""}>${icon(key)}${nav[key]}${key === "book" && entries.length ? `<small>${entries.length}</small>` : ""}</button>`).join("")}</nav>
  <button class="project-link" data-act="project" ${page === "project" ? 'aria-current="page"' : ""}>El proyecto ${icon("right")}</button></div></header>
- <main class="wrap">${content}</main><footer class="wrap"><span>ATLAS LUSC &nbsp; / &nbsp; v0.3</span><span>Investigación descriptiva · Sin pronósticos ni recomendaciones individuales</span>${link(repo, "Código en GitHub")}</footer>`;
+ <main class="wrap">${content}</main><footer class="wrap"><span>ATLAS LUSC &nbsp; / &nbsp; v0.4</span><span>Investigación descriptiva · Sin pronósticos ni recomendaciones individuales</span>${link(repo, "Código en GitHub")}</footer>`;
+  if (page === "discover") bindDiscovery(imported, message);
   const filterPanel = root.querySelector("details.filter-panel");
   if (filterPanel instanceof HTMLDetailsElement) filterPanel.open = expanded;
   const announcer = document.getElementById("selection-status");
@@ -211,7 +223,7 @@ function exportFile(format: "csv" | "md") {
   const text =
     format === "csv"
       ? csv(items)
-      : `# ATLAS LUSC · Investigación descriptiva (v0.3)\n\n${items.map(markdown).join("\n\n---\n\n")}\n`;
+      : `# ATLAS LUSC · Investigación descriptiva (v0.4)\n\n${items.map(markdown).join("\n\n---\n\n")}\n`;
   download(`ATLAS-${base}.${format}`, text, format === "csv" ? "text/csv" : "text/markdown");
   modal.close();
 }
@@ -233,7 +245,7 @@ async function loadLocal(file: File) {
     data = incoming;
     query = { ...all };
     modal.close();
-    go("cohort");
+    go(page === "discover" && inFileMode() ? "discover" : "cohort");
     message(`${data.total} filas válidas en esta pestaña.`);
   } catch (err) {
     error.textContent =
@@ -325,8 +337,9 @@ document.addEventListener("click", (e) => {
   if (d.act && Object.hasOwn(nav, d.act)) return go(d.act as Page);
   switch (d.act) {
     case "home":
+      return go("discover");
     case "subgroup":
-      group = d.act === "home" ? "total" : "neg";
+      group = "neg";
       metric = "dor";
       go("trial");
       break;
@@ -339,7 +352,7 @@ document.addEventListener("click", (e) => {
         data = source;
         query = { ...iv };
       }
-      go("cohort");
+      go(page === "discover" ? "discover" : "cohort");
       message("CSV cerrado. Los análisis guardados permanecen en tu cuaderno.");
       break;
     case "share": {

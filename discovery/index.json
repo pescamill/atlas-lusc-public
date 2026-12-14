@@ -1,0 +1,4975 @@
+{
+  "at": "2026-12-14T21:10:12+00:00",
+  "runs": [
+    {
+      "source": "PubMed",
+      "query": "(NSCLC[tiab] OR \"non-small cell lung\"[tiab] OR LUSC[tiab]) AND (advanced[tiab] OR metastatic[tiab] OR \"stage IV\"[tiab]) AND (pembrolizumab[tiab] OR chemoimmunotherapy[tiab]) AND (squamous[tiab] OR \"KEYNOTE-407\"[tiab] OR \"platinum-doublet\"[tiab]) AND (PD-L1[tiab] OR \"duration of response\"[tiab] OR \"real-world\"[tiab] OR TMB[tiab])",
+      "total": 294,
+      "records": [
+        {
+          "id": "30280635",
+          "title": "Pembrolizumab plus Chemotherapy for Squamous Non-Small-Cell Lung Cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30280635/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "40057343",
+          "title": "Ivonescimab versus pembrolizumab for PD-L1-positive non-small cell lung cancer (HARMONi-2): a randomised, double-blind, phase 3 study in China.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40057343/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "30955977",
+          "title": "Pembrolizumab versus chemotherapy for previously untreated, PD-L1-expressing, locally advanced or metastatic non-small-cell lung cancer (KEYNOTE-042): a randomised, open-label, controlled, phase 3 trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30955977/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "38451530",
+          "title": "Immunotherapy or Chemoimmunotherapy in Older Adults With Advanced Non-Small Cell Lung Cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38451530/",
+          "hints": [
+            "PD-L1",
+            "1L"
+          ]
+        },
+        {
+          "id": "36775193",
+          "title": "Clinicopathologic and Genomic Factors Impacting Efficacy of First-Line Chemoimmunotherapy in Advanced NSCLC.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36775193/",
+          "hints": [
+            "PD-L1",
+            "1L",
+            "TMB"
+          ]
+        },
+        {
+          "id": "40469302",
+          "title": "Risk factors for checkpoint inhibitor pneumonitis in lung cancer patients treated with immune checkpoint inhibitors: a systematic review and meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40469302/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "27745820",
+          "title": "Carboplatin and pemetrexed with or without pembrolizumab for advanced, non-squamous non-small-cell lung cancer: a randomised, phase 2 cohort of the open-label KEYNOTE-021 study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27745820/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "38185589",
+          "title": "PD-L1 expression guidance on sintilimab versus pembrolizumab with or without platinum-doublet chemotherapy in untreated patients with advanced non-small cell lung cancer (CTONG1901): A phase 2, randomized, controlled trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38185589/",
+          "hints": [
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "41104445",
+          "title": "5-year real-world outcomes with first-line pembrolizumab plus chemotherapy in advanced/metastatic NSCLC.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41104445/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "41457351",
+          "title": "Plain language summary: comparing ivonescimab with pembrolizumab in people with PD-L1-positive non-small cell lung cancer in the HARMONi-2 study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41457351/",
+          "hints": [
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "33096027",
+          "title": "Pembrolizumab with or without radiotherapy for metastatic non-small-cell lung cancer: a pooled analysis of two randomised trials.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33096027/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "38642841",
+          "title": "Pembrolizumab Plus Chemotherapy for Metastatic NSCLC With Programmed Cell Death Ligand 1 Tumor Proportion Score Less Than 1%: Pooled Analysis of Outcomes After Five Years of Follow-Up.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38642841/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "39469838",
+          "title": "TROPION-Lung07: Phase III study of Dato-DXd + pembrolizumab ± platinum-based chemotherapy as 1L therapy for advanced non-small-cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39469838/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "32599071",
+          "title": "A Randomized, Placebo-Controlled Trial of Pembrolizumab Plus Chemotherapy in Patients With Metastatic Squamous NSCLC: Protocol-Specified Final Analysis of KEYNOTE-407.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32599071/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "33591635",
+          "title": "A real-world data of Immune checkpoint inhibitors in solid tumors from India.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33591635/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "31179053",
+          "title": "Prognostic factors of advanced or postoperative recurrent non-small cell lung cancer targeted with immune check point inhibitors.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31179053/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "38791905",
+          "title": "Efficacy of Pembrolizumab vs. Nivolumab Plus Ipilimumab in Metastatic NSCLC in Relation to PD-L1 and TMB Status.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38791905/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab",
+            "TMB"
+          ]
+        },
+        {
+          "id": "32035514",
+          "title": "Patient-reported outcomes following pembrolizumab or placebo plus pemetrexed and platinum in patients with previously untreated, metastatic, non-squamous non-small-cell lung cancer (KEYNOTE-189): a multicentre, double-blind, randomised, placebo-controlled, phase 3 trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32035514/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "26576187",
+          "title": "Metastatic squamous cell non-small-cell lung cancer (NSCLC): disrupting the drug treatment paradigm with immunotherapies.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26576187/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "35414591",
+          "title": "Dual checkpoint targeting of B7-H3 and PD-1 with enoblituzumab and pembrolizumab in advanced solid tumors: interim results from a multicenter phase I/II trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35414591/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "41035637",
+          "title": "Efficacy and safety of immune checkpoint inhibitors for advanced squamous non-small cell lung cancer: a systematic review and network meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41035637/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "26957612",
+          "title": "NCCN Guidelines Insights: Non-Small Cell Lung Cancer, Version 4.2016.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26957612/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "Pembrolizumab",
+            "DOR"
+          ]
+        },
+        {
+          "id": "30268469",
+          "title": "Cost-effectiveness of pembrolizumab as first-line therapy for advanced non-small cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30268469/",
+          "hints": [
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "30879776",
+          "title": "What impacts the cost-effectiveness of PD-L1 testing in non-small cell lung cancer?",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30879776/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "28761384",
+          "title": "New PD-L1 inhibitors in non-small cell lung cancer - impact of atezolizumab.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28761384/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "32853681",
+          "title": "Recommendations for the use of next-generation sequencing (NGS) for patients with metastatic cancers: a report from the ESMO Precision Medicine Working Group.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32853681/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "Pembrolizumab",
+            "TMB"
+          ]
+        },
+        {
+          "id": "40632461",
+          "title": "Cost-Effectiveness of Pembrolizumab Monotherapy for High Programmed Death Ligand 1 Advanced or Metastatic Non-small Cell Lung Cancer Depends on Long-Term Survivors.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40632461/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "35008255",
+          "title": "Sex-Based Clinical Outcome in Advanced NSCLC Patients Undergoing PD-1/PD-L1 Inhibitor Therapy-A Retrospective Bi-Centric Cohort Study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35008255/",
+          "hints": [
+            "Escamoso",
+            "PD-L1"
+          ]
+        },
+        {
+          "id": "31741764",
+          "title": "Predictors of benefits from frontline chemoimmunotherapy in stage IV non-small-cell lung cancer: a meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31741764/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L"
+          ]
+        },
+        {
+          "id": "30304963",
+          "title": "Nivolumab for the treatment of hepatocellular carcinoma.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30304963/",
+          "hints": [
+            "Escamoso",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "31432705",
+          "title": "Pembrolizumab in lung cancer: current evidence and future perspectives.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31432705/",
+          "hints": [
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "31117034",
+          "title": "NCCN Guidelines Updates: New Immunotherapy Strategies for Improving Outcomes in Non-Small Cell Lung Cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31117034/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "TMB"
+          ]
+        },
+        {
+          "id": "34098842",
+          "title": "Cost-effectiveness of pembrolizumab + chemotherapy versus chemotherapy and pembrolizumab monotherapy in first line treatment of NSCLC in the US - updated analyses with additional trial follow-up.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34098842/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "35073727",
+          "title": "Indirect comparison of pembrolizumab monotherapy versus nivolumab + ipilimumab in first-line metastatic lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35073727/",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "30612418",
+          "title": "Current status of immune checkpoint inhibitors in treatment of non-small cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30612418/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "39355159",
+          "title": "Long-term treatment results of pembrolizumab monotherapy: reconsideration of immune checkpoint inhibitor monotherapy.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39355159/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "29195503",
+          "title": "Recent development in clinical applications of PD-1 and PD-L1 antibodies for cancer immunotherapy.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29195503/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "36443091",
+          "title": "Gastrointestinal toxicity of systemic oncology immunotherapy.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36443091/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "28416123",
+          "title": "Immune Checkpoint Inhibitors for Patients With Advanced Non-Small-Cell Lung Cancer: A Systematic Review.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28416123/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "30712477",
+          "title": "Pembrolizumab plus chemotherapy for first-line treatment of metastatic nonsquamous non-small-cell lung cancer: a network meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30712477/",
+          "hints": [
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "28806116",
+          "title": "Systemic Therapy for Stage IV Non-Small-Cell Lung Cancer: American Society of Clinical Oncology Clinical Practice Guideline Update.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28806116/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "27557830",
+          "title": "Second-Line Treatment of Non-Small Cell Lung Cancer: New Developments for Tumours Not Harbouring Targetable Oncogenic Driver Mutations.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27557830/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "34880448",
+          "title": "Lymphocyte-activation gene 3 in non-small-cell lung carcinomas: correlations with clinicopathologic features and prognostic significance.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34880448/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "29191596",
+          "title": "PD-L1 expression in advanced NSCLC: Insights into risk stratification and treatment selection from a systematic literature review.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29191596/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "35692748",
+          "title": "Long-Term Clinical Benefit in EGFR-Mutant Lung Adenocarcinoma With Local Squamous Cell Carcinoma Transformation After EGFR TKI Resistance: A Case Report.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35692748/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "26588948",
+          "title": "Pembrolizumab for the treatment of PD-L1 positive advanced or metastatic non-small cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26588948/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "41510120",
+          "title": "Successful treatment of lung squamous cell carcinoma with envafolimab, a PD-L1 inhibitor combined with chemotherapy: a case report.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41510120/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "40673096",
+          "title": "Monitoring pembrolizumab response in patients with metastatic non-small cell lung cancer using circulating tumour DNA and circulating tumour cells.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40673096/",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "30976658",
+          "title": "Combined Checkpoint Inhibition and Chemotherapy: New Era of 1st-Line Treatment for Non-Small-Cell Lung Cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30976658/",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "41360425",
+          "title": "PD-L1 phenotype classification based on expression in tumor and immune cells as a potential biomarker for optimizing anti-PD-1/CTLA-4 immunotherapies in NSCLC.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41360425/",
+          "hints": [
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "TMB"
+          ]
+        },
+        {
+          "id": "40310569",
+          "title": "Safety, tolerability, and preliminary efficacy of nadunolimab, an anti-IL- 1 receptor accessory protein monoclonal antibody, in combination with pembrolizumab in patients with solid tumors.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40310569/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "40611329",
+          "title": "Prognostic model integrating histology, systemic inflammation, and recurrence status predicts immunotherapy response in advanced non-small-cell lung cancer patients.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40611329/",
+          "hints": [
+            "Escamoso"
+          ]
+        },
+        {
+          "id": "27499991",
+          "title": "Dramatic response to anti-PD-1 therapy in a patient of squamous cell carcinoma of thymus with multiple lung metastases.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27499991/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "31990617",
+          "title": "Therapy for Stage IV Non-Small-Cell Lung Cancer Without Driver Alterations: ASCO and OH (CCO) Joint Guideline Update.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31990617/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "30670923",
+          "title": "Programmed Death-ligand 1 Expression With Clone 22C3 in Non-small Cell Lung Cancer: A Single Institution Experience.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30670923/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "33807509",
+          "title": "The Current Landscape of Immune Checkpoint Blockade in Metastatic Lung Squamous Cell Carcinoma.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33807509/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "34584860",
+          "title": "Outcomes of patients with stage III non-small cell lung cancer (NSCLC) that harbor a STK11 mutation.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34584860/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "29156447",
+          "title": "PD-1 blockade in advanced NSCLC: A focus on pembrolizumab.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29156447/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "35129371",
+          "title": "Frontline anti-PD-1/PD-L1 versus bevacizumab in advanced non-small-cell lung cancer: a network meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35129371/",
+          "hints": [
+            "Metástasis",
+            "PD-L1"
+          ]
+        },
+        {
+          "id": "40959419",
+          "title": "Pembrolizumab in the treatment of non-small cell lung cancer-experiences from clinical practice.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40959419/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "30188231",
+          "title": "Cost-effectiveness of pembrolizumab in combination with chemotherapy in the 1st line treatment of non-squamous NSCLC in the US.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30188231/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "40592198",
+          "title": "The effectiveness of pembrolizumab maintenance with or without pemetrexed after induction treatment for advanced non-squamous Non-Small-Cell Lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40592198/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "35739333",
+          "title": "Deletions on 9p21 are associated with worse outcomes after anti-PD-1/PD-L1 monotherapy but not chemoimmunotherapy.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35739333/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino",
+            "TMB"
+          ]
+        },
+        {
+          "id": "30618738",
+          "title": "The Relative Risk and Incidence of Immune Checkpoint Inhibitors Related Pneumonitis in Patients With Advanced Cancer: A Meta-Analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30618738/",
+          "hints": [
+            "Escamoso",
+            "PD-L1"
+          ]
+        },
+        {
+          "id": "30509312",
+          "title": "Which is the optimal immunotherapy for advanced squamous non-small-cell lung cancer in combination with chemotherapy: anti-PD-1 or anti-PD-L1?",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30509312/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "32686615",
+          "title": "Real-world data on patients with metastatic non-small-cell lung cancer treated with checkpoint inhibitors in an Italian Teaching Hospital in 2015-2018.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32686615/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "40382877",
+          "title": "A prospective study on clinicians' attitudes and survival outcomes for patients with advanced NSCLC and poor performance status in the immunotherapy era: PICASO (GOIRC-04-2020).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40382877/",
+          "hints": [
+            "PD-L1",
+            "1L"
+          ]
+        },
+        {
+          "id": "34707736",
+          "title": "For which lung cancer patients is re-administration of immune checkpoint inhibitors effective?",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34707736/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "27267211",
+          "title": "Immune checkpoint inhibitors as first-line and salvage therapy for advanced non-small-cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27267211/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "40549122",
+          "title": "Key Considerations for Assessing Real-World Comparative Effectiveness in the Context of the Drug Price Negotiation Program: A Case Study of Pembrolizumab.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40549122/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "30649973",
+          "title": "Cost-effectiveness of pembrolizumab in combination with chemotherapy versus chemotherapy and pembrolizumab monotherapy in the first-line treatment of squamous non-small-cell lung cancer in the US.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30649973/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "40498298",
+          "title": "Impact of Tumor Response and Response Duration on Survival Among Participants Receiving Pembrolizumab Plus Chemotherapy as First-Line Therapy for Non-Small-Cell Lung Cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40498298/",
+          "hints": [
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "DOR"
+          ]
+        },
+        {
+          "id": "39104255",
+          "title": "Induction chemotherapy backbone in frail patients with advanced NSCLC treated with chemotherapy plus pembrolizumab: a single institution retrospective audit of dose intensities from modified regimens.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39104255/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "34315390",
+          "title": "Pembrolizumab for First-Line Treatment of Advanced Non-Small-Cell Lung Cancer: Analysis of Prognostic Factors of Outcomes.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34315390/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "25991832",
+          "title": "Current status and future directions of the immune checkpoint inhibitors ipilimumab, pembrolizumab, and nivolumab in oncology.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25991832/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "27857838",
+          "title": "Hyponatraemia secondary to nivolumab-induced primary adrenal failure.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27857838/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "31463119",
+          "title": "First-line immune checkpoint inhibitors for advanced non-small cell lung cancer with wild-type epidermal growth factor receptor (EGFR) or anaplastic lymphoma kinase (ALK): a systematic review and network meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31463119/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "34607222",
+          "title": "Phase 1 study of pembrolizumab plus chemotherapy as first-line treatment in Japanese patients with advanced NSCLC.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34607222/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "31943163",
+          "title": "Real-world use and survival outcomes of immune checkpoint inhibitors in older adults with non-small cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31943163/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "30642550",
+          "title": "Cost-effectiveness analysis of pembrolizumab versus standard-of-care chemotherapy for first-line treatment of PD-L1 positive (>50%) metastatic squamous and non-squamous non-small cell lung cancer in France.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30642550/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano"
+          ]
+        },
+        {
+          "id": "39907049",
+          "title": "Outcomes of Pembrolizumab plus chemotherapy for patients with metastatic non-squamous NSCLC: Real-world evidence.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39907049/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "32820489",
+          "title": "[Operability and Pathological Response of Non-Small Cell Lung Cancer (NSCLC) after Neoadjuvant Therapy with Immune Checkpoint Inhibition].",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32820489/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "29129441",
+          "title": "Health-related quality-of-life results for pembrolizumab versus chemotherapy in advanced, PD-L1-positive NSCLC (KEYNOTE-024): a multicentre, international, randomised, open-label phase 3 trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29129441/",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "33183972",
+          "title": "Differential Efficacy of Pembrolizumab According to Metastatic Sites in Patients With PD-L1 Strongly Positive (TPS ≥ 50%) NSCLC.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33183972/",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "32462958",
+          "title": "Cost-effectiveness analysis of pembrolizumab monotherapy versus chemotherapy for previously untreated advanced non-small cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32462958/",
+          "hints": [
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "30954906",
+          "title": "Choosing wisely first line immunotherapy in non-small cell lung cancer (NSCLC): what to add and what to leave out.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30954906/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "TMB"
+          ]
+        },
+        {
+          "id": "30618179",
+          "title": "KEYNOTE-025: Phase 1b study of pembrolizumab in Japanese patients with previously treated programmed death ligand 1-positive advanced non-small-cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30618179/",
+          "hints": [
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "30069355",
+          "title": "A tertiary care cancer center experience with carboplatin and pemetrexed in combination with pembrolizumab in comparison with carboplatin and pemetrexed alone in non-squamous non-small cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30069355/",
+          "hints": [
+            "Escamoso",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "29476608",
+          "title": "Clinical performance of endobronchial ultrasound-guided transbronchial needle aspiration for assessing programmed death ligand-1 expression in nonsmall cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29476608/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "29411536",
+          "title": "Use of the 22C3 anti-programmed death-ligand 1 antibody to determine programmed death-ligand 1 expression in cytology samples obtained from non-small cell lung cancer patients.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29411536/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "36755804",
+          "title": "First-Line Pembrolizumab Plus Chemotherapy for Advanced Squamous NSCLC: Real-World Outcomes at U.S. Oncology Practices.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36755804/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "34746886",
+          "title": "Abemaciclib in Combination With Pembrolizumab for Stage IV KRAS-Mutant or Squamous NSCLC: A Phase 1b Study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34746886/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "32066459",
+          "title": "Prospective evaluation of NGS-based liquid biopsy in untreated late stage non-squamous lung carcinoma in a single institution.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32066459/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "37589215",
+          "title": "Outcomes of Combination Platinum-Doublet Chemotherapy and Anti-PD(L)-1 Blockade in KRASG12C-Mutant Non-Small Cell Lung Cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37589215/",
+          "hints": [
+            "Escamoso",
+            "1L"
+          ]
+        },
+        {
+          "id": "32720019",
+          "title": "Immunotherapy Alone or in Combination with Chemotherapy as First-Line Treatment of Non-Small Cell Lung Cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32720019/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "31619231",
+          "title": "Co-mutations of TP53 and KRAS serve as potential biomarkers for immune checkpoint blockade in squamous-cell non-small cell lung cancer: a case report.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31619231/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab",
+            "TMB"
+          ]
+        },
+        {
+          "id": "38310035",
+          "title": "STAR-121: A Phase III Randomized Study of Domvanalimab and Zimberelimab in Combination With Chemotherapy Versus Pembrolizumab With Chemotherapy in Untreated Metastatic Non-Small Cell Lung Cancer With No Actionable Gene Alterations.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38310035/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "41825453",
+          "title": "Benmelstobart plus anlotinib versus pembrolizumab as first-line treatment for PD-L1-positive, advanced non-small-cell lung cancer (CAMPASS): a blinded, randomised, controlled, phase 3 trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41825453/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "28210151",
+          "title": "Targeting PD-1/PD-L1 in lung cancer: current perspectives.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28210151/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab",
+            "DOR"
+          ]
+        },
+        {
+          "id": "27571538",
+          "title": "Cost-effectiveness of pembrolizumab versus docetaxel for the treatment of previously treated PD-L1 positive advanced NSCLC patients in the United States.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27571538/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "42256417",
+          "title": "Real-world treatment patterns among advanced non-small cell lung cancer patients in the US.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42256417/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "37129893",
+          "title": "Assessment of Tumor Mutational Burden and Outcomes in Patients With Diverse Advanced Cancers Treated With Immunotherapy.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37129893/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "TMB"
+          ]
+        },
+        {
+          "id": "25823918",
+          "title": "The Next Immune-Checkpoint Inhibitors: PD-1/PD-L1 Blockade in Melanoma.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25823918/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "30542036",
+          "title": "[An elderly case of squamous cell lung cancer treated continuously with pembrolizumab without any decline in the life function].",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30542036/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "31214620",
+          "title": "Comparison of Immune Checkpoint Inhibitors between Older and Younger Patients with Advanced or Metastatic Lung Cancer: A Systematic Review and Meta-Analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31214620/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "31326706",
+          "title": "Comparative efficacy and safety of immunotherapies targeting the PD-1/PD-L1 pathway for previously treated advanced non-small cell lung cancer: A Bayesian network meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31326706/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "31512526",
+          "title": "New options for combination therapy for advanced non-squamous NSCLC.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31512526/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "31531842",
+          "title": "Cost Effectiveness of PD-L1-Based Test-and-Treat Strategy with Pembrolizumab as the First-Line Treatment for Metastatic NSCLC in Hong Kong.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31531842/",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "34265431",
+          "title": "Outcomes With Pembrolizumab Plus Platinum-Based Chemotherapy for Patients With NSCLC and Stable Brain Metastases: Pooled Analysis of KEYNOTE-021, -189, and -407.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34265431/",
+          "hints": [
+            "Escamoso",
+            "1L",
+            "Pembrolizumab",
+            "DOR"
+          ]
+        },
+        {
+          "id": "32606944",
+          "title": "Economic Evaluations of Immune Checkpoint Inhibitors for Patients with Non-Small Cell Lung Cancer: A Systematic Review.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32606944/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "41209621",
+          "title": "Rationale and design for a phase IIIb trial of first-line tremelimumab plus durvalumab versus pembrolizumab, in combination with chemotherapy, in patients with non-squamous metastatic non-small-cell lung cancer and mutations or co-mutations in STK11, KEAP1, or KRAS: the TRITON study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41209621/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "32877435",
+          "title": "Cost effectiveness of immune checkpoint inhibitors for treatment of non-small cell lung cancer: A systematic review.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32877435/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "35045806",
+          "title": "Modulation of chemoimmunotherapy efficacy in non-small cell lung cancer by sex and histology: a real-world, patient-level analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35045806/",
+          "hints": [
+            "Escamoso",
+            "Metástasis"
+          ]
+        },
+        {
+          "id": "28428947",
+          "title": "Update on Programmed Death-1 and Programmed Death-Ligand 1 Inhibition in the Treatment of Advanced or Metastatic Non-Small Cell Lung Cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28428947/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "30113497",
+          "title": "Comparative analysis of immune checkpoint inhibitors and chemotherapy in the treatment of advanced non-small cell lung cancer: A meta-analysis of randomized controlled trials.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30113497/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "28129007",
+          "title": "A new frontier for targeted therapy in NSCLC: clinical efficacy of pembrolizumab in the inhibition of programmed cell death 1 (PD-1).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28129007/",
+          "hints": [
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "38999206",
+          "title": "Efficacy and Safety of Chemotherapy after Immunotherapy in Patients with Advanced Non-Small-Cell Lung Cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38999206/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "30832704",
+          "title": "Endoscopic central airway recanalization to enable first line pembrolizumab treatment in a PD-L1 strongly positive non-small cell lung cancer: a case report.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30832704/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "35863963",
+          "title": "A Phase 2 Study of Docetaxel, Ramucirumab, and Pembrolizumab for Patients With Metastatic or Recurrent Non-Small-Cell Lung Cancer (NSCLC) who Progressed on Platinum-Doublet and PD-1/PD-L1 Blockade.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35863963/",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "41082893",
+          "title": "Radiotherapy-free pembrolizumab combined with chemotherapy for locally advanced non-small-cell lung cancer with PD-L1 tumour proportion score of 50% or higher (Evolution trial): a multicentre, single-arm, phase 2 study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41082893/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "34382365",
+          "title": "Phase 1, pharmacogenomic, dose-expansion study of pegargiminase plus pemetrexed and cisplatin in patients with ASS1-deficient non-squamous non-small cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34382365/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "36322815",
+          "title": "Predictors of survival to immunotherapy and chemoimmunotherapy in non-small cell lung cancer: A meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36322815/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "TMB"
+          ]
+        },
+        {
+          "id": "31319971",
+          "title": "Immune checkpoint inhibitors, alone or in combination with chemotherapy, as first-line treatment for advanced non-small cell lung cancer. A systematic review and network meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31319971/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "26412670",
+          "title": "Anti PD-1 and PDL-1 Immunotherapy in the Treatment of Advanced Non- Small Cell Lung Cancer (NSCLC): A Review on Toxicity Profile and its Management.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26412670/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "41486797",
+          "title": "First-line immunotherapy-based regimens for metastatic non-small cell lung cancer: A network meta-analysis of landmark trials.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41486797/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "37099174",
+          "title": "Advanced non-small-cell lung cancer treated with first-line pembrolizumab plus chemotherapy: tumor response dynamics as a marker for survival.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37099174/",
+          "hints": [
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "32114283",
+          "title": "Efficacy and safety of necitumumab and pembrolizumab combination therapy in patients with Stage IV non-small cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32114283/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "31383957",
+          "title": "The prevalence of programmed death ligand-1 (PD-L1) expression in non-small cell lung cancer in an unselected, consecutive population.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31383957/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "33892408",
+          "title": "Pembrolizumab plus chemotherapy-induced pneumonitis in chemo-naïve patients with non-squamous non-small cell lung cancer: A multicentre, retrospective cohort study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33892408/",
+          "hints": [
+            "Escamoso",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "32178474",
+          "title": "Pemetrexed Enhances Membrane PD-L1 Expression and Potentiates T Cell-Mediated Cytotoxicity by Anti-PD-L1 Antibody Therapy in Non-Small-Cell Lung Cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32178474/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "33238795",
+          "title": "HLA loss of heterozygosity-mediated discordant responses to immune checkpoint blockade in squamous cell lung cancer with renal metastasis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33238795/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab",
+            "TMB"
+          ]
+        },
+        {
+          "id": "32914866",
+          "title": "Pembrolizumab plus chemotherapy versus chemotherapy alone in patients with advanced non-small cell lung cancer without tumor PD-L1 expression: A pooled analysis of 3 randomized controlled trials.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32914866/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "36033444",
+          "title": "Comparison of real-world data (RWD) analysis on efficacy and post-progression outcomes with pembrolizumab plus chemo vs chemo alone in metastatic non-squamous non-small cell lung cancer with PD-L1 < 50.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36033444/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "40650694",
+          "title": "Real-world effectiveness and safety of first-line chemoimmunotherapy combinations in metastatic non-small cell lung cancer with programmed death ligand-1 < 50%: results from an Italian observational study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40650694/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "33209600",
+          "title": "The effect of PD-L1 categories-directed pembrolizumab plus chemotherapy for newly diagnosed metastatic non-small-cell lung cancer: a cost-effectiveness analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33209600/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "34086039",
+          "title": "Pembrolizumab Plus Concurrent Chemoradiation Therapy in Patients With Unresectable, Locally Advanced, Stage III Non-Small Cell Lung Cancer: The Phase 2 KEYNOTE-799 Nonrandomized Trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34086039/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "32997195",
+          "title": "Morphological, immune and genetic features in biopsy sample associated with the efficacy of pembrolizumab in patients with non-squamous non-small cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32997195/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "TMB"
+          ]
+        },
+        {
+          "id": "33745093",
+          "title": "A cost-effectiveness analysis of pembrolizumab with or without chemotherapy for the treatment of patients with metastatic, non-squamous non-small cell lung cancer and high PD-L1 expression in Switzerland.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33745093/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "33291810",
+          "title": "A Matching-Adjusted Indirect Comparison of Pembrolizumab + Chemotherapy vs. Nivolumab + Ipilimumab as First-Line Therapies in Patients with PD-L1 TPS ≥1% Metastatic NSCLC.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33291810/",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "33469803",
+          "title": "A Review of Cost-Effectiveness Studies of Pembrolizumab Regimens for the Treatment of Advanced Non-small Cell Lung Cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33469803/",
+          "hints": [
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "32511721",
+          "title": "Association of Programmed Cell Death Ligand 1 Expression Status With Receipt of Immune Checkpoint Inhibitors in Patients With Advanced Non-Small Cell Lung Cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32511721/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "35101883",
+          "title": "Continuation of Pembrolizumab with Additional Chemotherapy after Progression with PD-1/PD-L1 Inhibitor Monotherapy in Patients with Advanced NSCLC: A Randomized, Placebo-Controlled Phase II Study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35101883/",
+          "hints": [
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "31138727",
+          "title": "Amplifying Outcomes: Checkpoint Inhibitor Combinations in First-Line Non-Small Cell Lung Cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31138727/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "TMB"
+          ]
+        },
+        {
+          "id": "33231285",
+          "title": "Randomized clinical trial of pembrolizumab vs chemotherapy for previously untreated Chinese patients with PD-L1-positive locally advanced or metastatic non-small-cell lung cancer: KEYNOTE-042 China Study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33231285/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "34455068",
+          "title": "Programmed Death-Ligand 1 Tumor Proportion Score and Overall Survival From First-Line Pembrolizumab in Patients With Nonsquamous Versus Squamous NSCLC.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34455068/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "33162330",
+          "title": "Steroid Use Independently Predicts for Poor Outcomes in Patients With Advanced NSCLC and High PD-L1 Expression Receiving First-Line Pembrolizumab Monotherapy.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33162330/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "32774467",
+          "title": "Choosing the best first-line therapy: NSCLC with no actionable oncogenic driver.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32774467/",
+          "hints": [
+            "PD-L1",
+            "1L",
+            "TMB"
+          ]
+        },
+        {
+          "id": "35945127",
+          "title": "Association Between Survival and Very High Versus High PD-L1 Expression in Patients Receiving Pembrolizumab as First-line Treatment for Advanced Non-Small Cell Lung Cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35945127/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "35670103",
+          "title": "Very high PD-L1 expression as a prognostic indicator of overall survival among patients with advanced non-small cell lung cancer receiving anti-PD-(L)1 monotherapies in routine practice.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35670103/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "41171069",
+          "title": "Comparative real-world survival of first-line atezolizumab, nivolumab, and pembrolizumab in older patients with metastatic non-small cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41171069/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "36338754",
+          "title": "EGFR mutations and high PD-L1 expression of lung squamous cell carcinoma patients achieving pCR following neoadjuvant immuno-chemotherapy: Case report.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36338754/",
+          "hints": [
+            "Escamoso",
+            "PD-L1"
+          ]
+        },
+        {
+          "id": "35101885",
+          "title": "FDA Approval Summary: Pembrolizumab, Atezolizumab, and Cemiplimab-rwlc as Single Agents for First-Line Treatment of Advanced/Metastatic PD-L1-High NSCLC.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35101885/",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "42449582",
+          "title": "Induction Chemoimmunotherapy Followed by Consolidative Hypofractionated Radiotherapy for Unresectable Locally Advanced NSCLC: A Real-World Outcomes Analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42449582/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "41581413",
+          "title": "Efficacy of pembrolizumab plus pemetrexed in older patients with non-squamous NSCLC according to PD-L1 expression status: Results from the CJLSG1901 study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41581413/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "42927854",
+          "title": "Pembrolizumab with or without platinum-based chemotherapy as first-line treatment in advanced NSCLC expressing PD-L1 ≥50%: the PERSEE randomized phase III trial (GFPC 01-2020).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42927854/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "32843385",
+          "title": "Complete response with anti-PD-L1 antibody following progression on anti-PD-1 antibody in advanced non-small cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32843385/",
+          "hints": [
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "42148146",
+          "title": "Case Report: Long-term survival in advanced PD-L1-high squamous cell lung cancer following severe immune-related cardiotoxicity.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42148146/",
+          "hints": [
+            "Escamoso",
+            "PD-L1"
+          ]
+        },
+        {
+          "id": "31392549",
+          "title": "Efficacy and safety of pembrolizumab as first-line therapy in advanced non-small cell lung cancer with at least 50% PD-L1 positivity: a multicenter retrospective cohort study (HOPE-001).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31392549/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "32313723",
+          "title": "Identifying optimal first-line interventions for advanced non-small cell lung carcinoma according to PD-L1 expression: a systematic review and network meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32313723/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "33014787",
+          "title": "Pembrolizumab in a Patient With Heavily Pre-Treated Squamous Cell Thymic Carcinoma and Cardiac Impairment: A Case Report and Literature Review.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33014787/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "35777264",
+          "title": "Efficacy outcomes and prognostic factors from real-world patients with advanced non-small-cell lung cancer treated with first-line chemoimmunotherapy: The Spinnaker retrospective study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35777264/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "34104227",
+          "title": "Selection of optimal first-line immuno-related therapy based on specific pathological characteristics for patients with advanced driver-gene wild-type non-small cell lung cancer: a systematic review and network meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34104227/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "38705835",
+          "title": "Completion of Pembrolizumab in Advanced Non-Small Cell Lung Cancer-Real World Outcomes After Two Years of Therapy (COPILOT).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38705835/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "36090639",
+          "title": "A retrospective study for prognostic significance of type II diabetes mellitus and hemoglobin A1c levels in non-small cell lung cancer patients treated with pembrolizumab.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36090639/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "39830771",
+          "title": "Radiomicsmetabolic signature profiles for advanced non-small cell lung cancer with chemoimmunotherapy by reflecting biological function and survival.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39830771/",
+          "hints": [
+            "Escamoso",
+            "PD-L1"
+          ]
+        },
+        {
+          "id": "34589422",
+          "title": "An Indirect Comparison Between Nivolumab + Ipilimumab + Two Cycles of Chemotherapy vs. Pembrolizumab + Chemotherapy as First-Line Treatment for Metastatic Non-Small Cell Lung Cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34589422/",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "36725772",
+          "title": "Study protocol of KeyPemls-004: A phase 2 study of pembrolizumab in combination with plinabulin and docetaxel in previously treated patients with metastatic non-small cell lung cancer and progressive disease (PD) after immunotherapy (PD-1/PD-L1 inhibitor) alone or in combination with platinum-doublet chemotherapy.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36725772/",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "DOR"
+          ]
+        },
+        {
+          "id": "36323057",
+          "title": "Impact of KRAS G12C mutation in patients with advanced non-squamous non-small cell lung cancer treated with first-line pembrolizumab monotherapy.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36323057/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "35004282",
+          "title": "Case Report: Tumor Microenvironment Characteristics in a Patient With HER2 Mutant Lung Squamous Cell Carcinoma Harboring High PD-L1 Expression Who Presented Hyperprogressive Disease.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35004282/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "34307144",
+          "title": "A Network Meta-Analysis of Cancer Immunotherapies Versus Chemotherapy for First-Line Treatment of Patients With Non-Small Cell Lung Cancer and High Programmed Death-Ligand 1 Expression.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34307144/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "38489861",
+          "title": "Real-world outcomes of Italian patients with advanced non-squamous lung cancer treated with first-line pembrolizumab plus platinum-pemetrexed.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38489861/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "37951954",
+          "title": "Dostarlimab or pembrolizumab plus chemotherapy in previously untreated metastatic non-squamous non-small cell lung cancer: the randomized PERLA phase II trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37951954/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "30144837",
+          "title": "Tissue and Blood Biomarkers in Lung Cancer: A Review.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30144837/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "41816410",
+          "title": "First-line therapies with maintenance regimens for driver gene-negative advanced non-small cell lung cancer (NSCLC): a systematic review and network meta-analysis of 61 randomized trials.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41816410/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L"
+          ]
+        },
+        {
+          "id": "36789638",
+          "title": "Real-world maintenance therapy and survival outcomes for pembrolizumab plus pemetrexed and platinum for non-small-cell lung cancer in USA.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36789638/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "35082679",
+          "title": "Cost-Effectiveness of Pembrolizumab Plus Chemotherapy Versus Pembrolizumab Monotherapy in Metastatic Non-Squamous and Squamous NSCLC Patients With PD-L1 Expression ≥ 50.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35082679/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "39448966",
+          "title": "Spartalizumab in combination with platinum-doublet chemotherapy with or without canakinumab in patients with PD-L1-unselected, metastatic NSCLC.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39448966/",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "41367554",
+          "title": "Comparative effectiveness and safety of systemic therapies for treatment-naïve, PD-L1 expression <1% advanced NSCLC: a systematic review and network meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41367554/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "41105229",
+          "title": "[Treatment of metastatic non-small cell lung cancer].",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41105229/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1"
+          ]
+        },
+        {
+          "id": "35619841",
+          "title": "Prolonged Response of Metastatic Programmed Death-Ligand 1 (PD-L1) Negative Basaloid Squamous Cell Carcinoma of the Lung to Maintenance Immunotherapy.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35619841/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "41892201",
+          "title": "Comparative Efficacy and Safety of First-Line Immune Checkpoint Inhibitors Plus Chemotherapy with or Without Bevacizumab in Advanced Non-Squamous Non-Small Cell Lung Carcinoma.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41892201/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L"
+          ]
+        },
+        {
+          "id": "39916352",
+          "title": "Comparative Effectiveness of First-Line Pembrolizumab vs. Chemotherapy in aNSCLC: A Norwegian Population-Based Cohort Study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39916352/",
+          "hints": [
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "38833966",
+          "title": "Clinical characteristic and survival outcomes of patients with advanced NSCLC according to KRAS mutational status in the French real-life ESME cohort.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38833966/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L"
+          ]
+        },
+        {
+          "id": "34156285",
+          "title": "First-line pembrolizumab with or without platinum doublet chemotherapy in non-small-cell lung cancer patients with PD-L1 expression ≥50.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34156285/",
+          "hints": [
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "38893141",
+          "title": "Use of Different Anti-PD-1 Checkpoint Combination Strategies for First-Line Advanced NSCLC Treatment-The Experience of Ion Chiricuță Oncology Institute.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38893141/",
+          "hints": [
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "38772808",
+          "title": "Brief Report on Global Clinician Practices in the First-Line Management of Metastatic Non-Small Cell Lung Cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38772808/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "34377604",
+          "title": "Elevated Eosinophil Count Following Pembrolizumab Treatment for Non-Small Cell Lung Cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34377604/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "34774004",
+          "title": "The relationship between blood-based tumor mutation burden level and efficacy of PD-1/PD-L1 inhibitors in advanced non-small cell lung cancer: a systematic review and meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34774004/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "40200362",
+          "title": "Re-do robot-assisted salvage lobectomy after esophagectomy with gastric pull-up reconstruction: a case report.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40200362/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "40613596",
+          "title": "Benzodiazepines interfere with the efficacy of pembrolizumab-based cancer immunotherapy. Results of a nationwide cohort study including over 50,000 participants with advanced lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40613596/",
+          "hints": [
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "41383151",
+          "title": "A phase III placebo-controlled study of eftilagimod alfa plus pembrolizumab and chemotherapy in metastatic non-small cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41383151/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "DOR"
+          ]
+        },
+        {
+          "id": "37390616",
+          "title": "Phase I/II Trial of Carboplatin, Nab-paclitaxel, and Pembrolizumab for Advanced Non-Small Cell Lung Cancer: Hoosier Cancer Research Network LUN13-175.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37390616/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "41619000",
+          "title": "Comparison of real-world efficacy and safety of nivolumab plus ipilimumab or pembrolizumab combined with platinum-based chemotherapy as first-line treatment for advanced non-small cell lung cancer in a German population.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41619000/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "39071547",
+          "title": "The efficacy outcomes in non-small cell lung cancer patients treated with PD axis inhibitor agents - a population-based study of the Vojvodina region.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39071547/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "28434399",
+          "title": "The next generation of immunotherapy: keeping lung cancer in check.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28434399/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "36849264",
+          "title": "A Phase I/II Study of Necitumumab Plus Pembrolizumab, Nab-Paclitaxel, and Carboplatin for Previously Untreated Advanced Squamous Non-Small Cell Lung Cancer Study: (NEJ048A/NEXUS).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36849264/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "33376433",
+          "title": "Serum Tumor Marker Dynamics as Predictive Biomarkers in NSCLC Chemo-Immunotherapy and Mono-Immunotherapy Maintenance: A Registry-Based Descriptive Study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33376433/",
+          "hints": [
+            "PD-L1"
+          ]
+        },
+        {
+          "id": "39610029",
+          "title": "Conversion therapy with chemoimmunotherapy induced pCR in a stage IV lung squamous cell carcinoma patient harboring EGFR exon 20 insertion.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39610029/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab",
+            "Taxano"
+          ]
+        },
+        {
+          "id": "33832284",
+          "title": "The influence of STK11 mutation on acquired resistance to immunotherapy in advanced non-small cell lung cancer with Lynch syndrome: a case report and literature review.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33832284/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "36389713",
+          "title": "A systematic review and network meta-analysis of first-line immune checkpoint inhibitor combination therapies in patients with advanced non-squamous non-small cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36389713/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "38748829",
+          "title": "Cemiplimab (Libtayo): CADTH Reimbursement Recommendation: Indication: First-line treatment of adult patients with non–small cell lung cancer (NSCLC) expressing PD-L1 (Tumour Proportion Score [TPS] ≥ 50%), as determined by a validated test, with no EGFR, ALK, or ROS1 aberrations, who have locally advanced NSCLC who are not candidates for surgical resection or definitive chemoradiation, or metastatic NSCLC",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38748829/",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "1L"
+          ]
+        },
+        {
+          "id": "40351934",
+          "title": "Durable Response to Pembrolizumab With Chemotherapy in EGFR-Mutated Squamous Cell Lung Cancer: A Case Report.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40351934/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "38400933",
+          "title": "Toripalimab, a therapeutic monoclonal anti-PD-1 antibody with high binding affinity to PD-1 and enhanced potency to activate human T cells.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38400933/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "41775108",
+          "title": "Real-world outcomes of pembrolizumab-chemotherapy combination in metastatic non-small cell lung cancer by age and sex: A national population-based study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41775108/",
+          "hints": [
+            "Metástasis",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "37056385",
+          "title": "Prognostic Model of Baseline Medications plus Neutrophil-to-lymphocyte Ratio in Patients with Advanced Non-small-cell Lung Cancer Receiving Immune Checkpoint Inhibitor plus Platinum Doublet: A Multicenter Retrospective Study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37056385/",
+          "hints": [
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "38464519",
+          "title": "Prognostic impact of clinical factors for immune checkpoint inhibitor with or without chemotherapy in older patients with non-small cell lung cancer and PD-L1 TPS ≥ 50.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38464519/",
+          "hints": [
+            "Escamoso",
+            "PD-L1"
+          ]
+        },
+        {
+          "id": "36895931",
+          "title": "Pembrolizumab plus pemetrexed-carboplatin combination in first-line treatment of advanced non-squamous non-small cell lung cancer: a multicenter real-life study (CAP29).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36895931/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "38774326",
+          "title": "Comparative efficacy of immune checkpoint inhibitors combined with chemotherapy in patients with advanced driver-gene negative non-small cell lung cancer: A systematic review and network meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38774326/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "38473356",
+          "title": "Exploring the Efficacy of Pembrolizumab in Combination with Carboplatin and Weekly Paclitaxel for Frail Patients with Advanced Non-Small-Cell Lung Cancer: A Key Investigative Study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38473356/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "36748406",
+          "title": "Sintilimab plus chemotherapy for first-line treatment of advanced or metastatic nonsquamous non-small-cell lung cancer: network meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36748406/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Taxano"
+          ]
+        },
+        {
+          "id": "39054462",
+          "title": "Pembrolizumab with platinum-based chemotherapy with or without epacadostat as first-line treatment for metastatic non-small cell lung cancer: a randomized, partially double-blind, placebo-controlled phase II study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39054462/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "32266275",
+          "title": "Immunotherapy: From Advanced NSCLC to Early Stages, an Evolving Concept.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32266275/",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "34657171",
+          "title": "First-line treatment options for advanced non-small cell lung cancer patients with PD-L1 ≥ 50%: a systematic review and network meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/34657171/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "41881050",
+          "title": "Comparable Effectiveness of Weight-Based and Fixed-Dose Pembrolizumab in Non-Small Cell Lung Cancer: Insights From a National Real-World Cohort.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41881050/",
+          "hints": [
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "36523992",
+          "title": "Comparison of the efficacy and safety in the treatment strategies between chemotherapy combined with antiangiogenic and with immune checkpoint inhibitors in advanced non-small cell lung cancer patients with negative PD-L1 expression: A network meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36523992/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "35192053",
+          "title": "Interim analysis of the efficiency and safety of neoadjuvant PD-1 inhibitor (sintilimab) combined with chemotherapy (nab-paclitaxel and carboplatin) in potentially resectable stage IIIA/IIIB non-small cell lung cancer: a single-arm, phase 2 trial.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35192053/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "37612622",
+          "title": "Network meta-analysis of first-line immune checkpoint inhibitor therapy in advanced non-squamous non-small cell lung cancer patients with PD-L1 expression ≥ 50.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37612622/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "37841212",
+          "title": "Comparison of the profiles of first-line PD-1/PD-L1 inhibitors for advanced NSCLC lacking driver gene mutations: a systematic review and Bayesian network meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37841212/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "42947053",
+          "title": "Trends in treatment and survival of stage IV non-squamous NSCLC from 2010 to 2022.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42947053/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "42791035",
+          "title": "METLUNG: plasma metabolomic profiling identifies metabolomic signatures associated with immunotherapy outcomes in non-small cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42791035/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L"
+          ]
+        },
+        {
+          "id": "38601759",
+          "title": "A real-world retrospective, observational study of first-line pembrolizumab plus chemotherapy for metastatic non-squamous non-small cell lung cancer with PD-L1 tumor proportion score < 50% (PEMBROREAL).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38601759/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "37749594",
+          "title": "Neoadjuvant sintilimab combined with chemotherapy in resectable locally advanced non-small cell lung cancer: case series and literature review.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37749594/",
+          "hints": [
+            "Escamoso"
+          ]
+        },
+        {
+          "id": "35311347",
+          "title": "Indirect comparison of sintilimab and other PD-L1 inhibitors for first-line treatment of non-squamous non-small-cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35311347/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "36776373",
+          "title": "Tumor regression rate, PD-L1 expression, pembrolizumab/nab-paclitaxel-based regimens, squamous cell carcinoma, and comorbidities were independently associated with efficacy of neoadjuvant chemoimmunotherapy in non-small cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36776373/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab",
+            "Taxano"
+          ]
+        },
+        {
+          "id": "36669321",
+          "title": "Long-term comparative efficacy and safety of nivolumab plus ipilimumab relative to other first-line therapies for advanced non-small-cell lung cancer: A systematic literature review and network meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36669321/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "42285782",
+          "title": "[Translated article] Real world outcomes of first-line pembrolizumab in metastatic non-small-cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42285782/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "27563659",
+          "title": "Toxicity management of immunotherapy for patients with metastatic melanoma.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27563659/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "38725635",
+          "title": "First-line immunotherapy efficacy in advanced squamous non-small cell lung cancer with PD-L1 expression ≥50%: a network meta-analysis of randomized controlled trials.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38725635/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "37202730",
+          "title": "Clinical benefit of pembrolizumab in treatment of first line non-small cell lung cancer: a systematic review and meta-analysis of clinical characteristics.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37202730/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "40535092",
+          "title": "Comparative effectiveness of pembrolizumab-chemotherapy versus chemotherapy with/without bevacizumab in unresectable, locally advanced or metastatic non-small cell lung cancer: a Chinese multicenter real-world analysis emphasizing PD-L1-negative populations.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40535092/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "42047228",
+          "title": "Predictive Value of Circulating Tumor Cells in Neoadjuvant Chemoimmunotherapy for Non-Small Cell Lung Cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42047228/",
+          "hints": [
+            "PD-L1"
+          ]
+        },
+        {
+          "id": "36761964",
+          "title": "When tissue is not the only issue: Poorly differentiated lung squamous-cell carcinoma with adrenal, costochondral, and cardiac metastases - case report.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36761964/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "42130626",
+          "title": "The efficacy and safety of four different PD-1 checkpoint inhibitors in advanced non-small cell lung cancer: a real-world retrospective study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42130626/",
+          "hints": [
+            "Escamoso",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "41294897",
+          "title": "Radiation Recall Pneumonitis with Pneumocystis jirovecii Superinfection and Treatment Induced Hyponatremia in a Patient with Non-Small-Cell Lung Cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41294897/",
+          "hints": [
+            "Escamoso",
+            "PD-L1"
+          ]
+        },
+        {
+          "id": "36007281",
+          "title": "Impact of immune checkpoint inhibitors on the management of locally advanced or metastatic non-small cell lung cancer in real-life practice in patients initiating treatment between 2015 and 2018 in France and Germany.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36007281/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "41724817",
+          "title": "Phase 1 Study of INBRX-105, a TNFRSF9 (4-1BB) and PD-L1 Bispecific Antibody, in Patients with Select Solid Tumors.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41724817/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "42870820",
+          "title": "Exploratory study to evaluate the combined effect of CBM588: Clostridium butyricum in platinum plus pemetrexed with pembrolizumab for non-small cell lung cancer-protocol of MIYABRO study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42870820/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "33973887",
+          "title": "Intrapatient Tumor Heterogeneity in IHC Interpretation Using PD-L1 IHC 22C3 pharmDx.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33973887/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "42646554",
+          "title": "Impact of Angiotensin-Converting Enzyme Inhibitors (ACEIs) on the Efficacy of Immunotherapy in Metastatic NSCLC.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42646554/",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "1L"
+          ]
+        },
+        {
+          "id": "42797353",
+          "title": "Long-Term Survival Heterogeneity Across PD-L1-Defined Subgroups in Pembrolizumab-Treated Non-Small-Cell Lung Cancer: A Model-Based Analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42797353/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "42077146",
+          "title": "Outcomes of first-line chemo-immunotherapy in advanced non-squamous NSCLC according to KRAS status: An Italian real-world study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42077146/",
+          "hints": [
+            "Escamoso",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "40533655",
+          "title": "Overcoming therapeutic resistance in driver-negative NSCLC: Immunomodulatory mechanisms and clinical efficacy of Camrelizumab-chemotherapy combination in a real-world cohort.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40533655/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "TMB"
+          ]
+        },
+        {
+          "id": "32681403",
+          "title": "Immune Checkpoint Inhibitors for Patients Aged ≥ 75 Years with Advanced Cancer in First- and Second-Line Settings: A Meta-Analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32681403/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "40647486",
+          "title": "TTF-1 Negativity Predicts Poor Outcomes in Advanced Non-Squamous NSCLC Also in the Immunotherapy Era: A Multicenter Cohort Study and Meta-Analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40647486/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L"
+          ]
+        },
+        {
+          "id": "42041734",
+          "title": "First-Line Pembrolizumab Monotherapy for Advanced Non-Small Cell Lung Cancer: A Multicenter Real-World Study from Vietnam.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42041734/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "36674722",
+          "title": "Efficacy of Dabrafenib and Trametinib in a Patient with Squamous-Cell Carcinoma, with Mutation p.D594G in BRAF and p.R461* in NF1 Genes-A Case Report with Literature Review.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36674722/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "43129032",
+          "title": "Baseline angiotensin receptor blocker-based regimens and first-line chemoimmunotherapy outcomes in patients with hypertension and advanced non-small cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43129032/",
+          "hints": [
+            "1L"
+          ]
+        },
+        {
+          "id": "40943961",
+          "title": "Evaluating the Predictive Value of Clinical Factors for Pembrolizumab Efficacy and Safety in Advanced NSCLC with High PD-L1 Expression (TPS ≥ 50%).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40943961/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "39912814",
+          "title": "Cost-effectiveness of cemiplimab plus chemotherapy vs pembrolizumab plus chemotherapy as first-line treatment for advanced non-small cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39912814/",
+          "hints": [
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "42140743",
+          "title": "Phase I trial of CJRB-101 plus pembrolizumab in patients with metastatic non-small cell lung cancer, head and neck squamous cell carcinoma and melanoma.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42140743/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "42665428",
+          "title": "Pneumonitis in Older Patients With Non-squamous Non-small Cell Lung Cancer Treated With Pembrolizumab and Pemetrexed.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42665428/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "39482992",
+          "title": "Impact of TTF-1 Expression on the Prognostic Prediction of Patients with Non-Small Cell Lung Cancer with PD-L1 Expression Levels of 1% to 49%, Treated with Chemotherapy vs. Chemoimmunotherapy: A Multicenter, Retrospective Study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39482992/",
+          "hints": [
+            "Escamoso",
+            "PD-L1"
+          ]
+        },
+        {
+          "id": "40252090",
+          "title": "Clinical characteristics and survival outcomes of long-term responders for advanced nonsmall cell lung cancer patients with first-line PD-1/PD-L1 inhibitors: a multicenter retrospective study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40252090/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "41825178",
+          "title": "Increased detection of NRG1 fusions in non-squamous non-small cell lung cancer using combined DNA and RNA sequencing in a real-world cohort.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41825178/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "TMB"
+          ]
+        },
+        {
+          "id": "39952082",
+          "title": "Five-year efficacy and safety of pembrolizumab as first-line treatment in patients with non-small cell lung cancer with PD-L1 tumor proportion score ≥50 %: A multicenter observational study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39952082/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "39889466",
+          "title": "Comparative analysis of first-line treatment in NSCLC including unresectable stage III (IIIB/IIIC) and stage IV with low PD-L1 expression: Clinical trial eligible versus ineligible patients.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39889466/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L"
+          ]
+        },
+        {
+          "id": "41483952",
+          "title": "Multicenter Real-World Data on First-Line Chemoimmunotherapy in Patients With Advanced Non-Small Cell Lung Cancer and Performance Status 2: WJOG18424L.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41483952/",
+          "hints": [
+            "Metástasis",
+            "1L"
+          ]
+        },
+        {
+          "id": "42851470",
+          "title": "Neoadjuvant serplulimab combined with chemotherapy in locally advanced driver gene-negative squamous NSCLC: a multicenter observational study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42851470/",
+          "hints": [
+            "Escamoso"
+          ]
+        },
+        {
+          "id": "42552404",
+          "title": "Predictive value of TTF-1 expression for stratifying outcomes between dual ICI and chemoimmunotherapy in patients with PD-L1-negative NSCLC.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42552404/",
+          "hints": [
+            "Escamoso",
+            "PD-L1"
+          ]
+        },
+        {
+          "id": "38749728",
+          "title": "Efficacy and Safety of First-line Pembrolizumab Plus Platinum and Pemetrexed in Elderly Patients with Non-squamous Non-small-cell Lung Cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38749728/",
+          "hints": [
+            "Escamoso",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "37592826",
+          "title": "Real-world treatment patterns and clinical outcomes after introduction of immune checkpoint inhibitors: Results from a retrospective chart review of patients with advanced/metastatic non-small cell lung cancer in the EU5.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37592826/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "DOR"
+          ]
+        },
+        {
+          "id": "42207389",
+          "title": "Pooled survival and cost-effectiveness analysis of immune checkpoint inhibitors-based for metastatic non-small-cell lung cancer with PD-L1 lower than 1.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42207389/",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "38246791",
+          "title": "Pembrolizumab Plus Chemotherapy Per PD-L1 Stratum In Patients With Metastatic Non-Small Cell Lung Cancer: Real-World Effectiveness Versus Trial Efficacy.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38246791/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "40762199",
+          "title": "Real-world PD-L1 testing, fi rst-line therapy for advanced NSCLC, and fi rst-line pembrolizumab monotherapy utilization and outcomes for metastatic NSCLC in the Czech Republic.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40762199/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "36420773",
+          "title": "A phase 2 trial of chemotherapy plus pembrolizumab in patients with advanced non-small cell lung cancer previously treated with a PD-1 or PD-L1 inhibitor: Big Ten Cancer Research Consortium BTCRC-LUN15-029.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36420773/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "38727837",
+          "title": "Camrelizumab plus famitinib in previously chemo-immunotherapy treated patients with advanced NSCLC: results from an open-label multicenter phase 2 basket study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38727837/",
+          "hints": [
+            "DOR"
+          ]
+        },
+        {
+          "id": "36249794",
+          "title": "Identifying optimal PD-1/PD-L1 inhibitors in first-line treatment of patients with advanced squamous non-small cell lung cancer in China: Updated systematic review and network meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36249794/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "42279052",
+          "title": "PD-L1 Expression as a Predictor of Time to Progression in Metastatic Non-Small Cell Lung Cancer Treated with Immune Checkpoint Inhibitors: A Retrospective Single-Center Study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42279052/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "42014283",
+          "title": "Real world outcomes of first-line pembrolizumab in metastatic non-small-cell lung cancer.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42014283/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "39431352",
+          "title": "Comparative efficacy of chemo-immunotherapy combination regimens in the frontline setting for NSCLC based on reconstructed patient data.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39431352/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "41916832",
+          "title": "[Real-life first-line systemic treatments for metastatic non-small cell lung cancer (mNSCLC) - Data from the KBP-2020-CPHG cohort].",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41916832/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "38344113",
+          "title": "Crossing the River by Feeling the Stones: Experiences with PD-1 Inhibitors in Geriatric Oncology People, a Case Report and Literature Review.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38344113/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "40100476",
+          "title": "Ki-67 expression in anti-programmed cell death protein-1 antibody-bound CD8+ T cells as a predictor of clinical benefit.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40100476/",
+          "hints": [
+            "Escamoso",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "42723904",
+          "title": "First-line pembrolizumab plus chemotherapy versus bevacizumab plus chemotherapy in response and survival outcomes in PD-L1-negative advanced non-squamous NSCLC: a retrospective comparative cohort study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42723904/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "42512269",
+          "title": "Feasibility Study of Intratumoral NRF2 Expression as a Predictive Biomarker for the Effectiveness of Immunotherapy in Patients with Non-Small Cell Lung Cancer Treated with PD-1 Inhibitor.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42512269/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "43094069",
+          "title": "TTF-1 and PD-L1 interplay as prognostic biomarkers in first-line metastatic lung adenocarcinoma: a multicentre real-world study.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43094069/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L"
+          ]
+        },
+        {
+          "id": "42633086",
+          "title": "Nivolumab after recurrent pembrolizumab-associated hepatotoxicity in PD-L1-high metastatic squamous non-small cell lung cancer: a case report.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42633086/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "39932839",
+          "title": "Pembrolizumab plus Pemetrexed and Platinum in Metastatic Non-Squamous Non-Small Cell Lung Cancer: A Real-Life Study at a Portuguese Centre.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39932839/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "40550073",
+          "title": "Immune checkpoint inhibitors combined with targeted therapy for long-term survival in advanced pulmonary squamous cell carcinoma after first-line failure: A case report and literature review.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40550073/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "42187584",
+          "title": "Clinical Outcomes and Immune-Related Adverse Events in Metastatic Non-Squamous NSCLC Treated with First-Line Pembrolizumab-Chemotherapy: A Real-World Study from Serbia.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42187584/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "43134714",
+          "title": "Baseline Prognosis and Treatment Benefit From First-Line Immunotherapy Strategies in Advanced Solid Tumors: A Multicohort Target Trial Emulation.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43134714/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "42889044",
+          "title": "Unexpected Pericardial Cytology in a Patient With Primary Squamous Cell Carcinoma of the Lung: Emphasizing the Need for Advanced Molecular Characterization of Tumors.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42889044/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab",
+            "Carboplatino",
+            "TMB"
+          ]
+        },
+        {
+          "id": "40688094",
+          "title": "A stage IV lung squamous cell cancer patient with brain metastases, high PD-L1 & TMB, achieves pCR and long-term survival after immune-chemotherapy and radical surgery: a case report and literature review.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40688094/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab",
+            "TMB"
+          ]
+        },
+        {
+          "id": "43121578",
+          "title": "First-Line Serplulimab versus Other Anti-PD-(L)1 Inhibitors Combined with Chemotherapy for Squamous Non-Small Cell Lung Cancer: A Benefit-Risk Assessment via Matching-Adjusted Indirect Comparison Analysis Using Individual Patient Data.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43121578/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "40114962",
+          "title": "Comparative outcomes of first-line PD-1/PD-L1 inhibitors plus chemotherapy for advanced squamous non-small cell lung cancer: a systematic review and network meta-analysis of randomized clinical trials.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40114962/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "DOR"
+          ]
+        },
+        {
+          "id": "42433235",
+          "title": "Atypical type D extended sleeve resection after neoadjuvant chemoimmunotherapy in a 69-year-old man with locally advanced lung cancer and a tracheobronchial branching anomaly: a case report.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42433235/",
+          "hints": [
+            "Escamoso",
+            "PD-L1"
+          ]
+        },
+        {
+          "id": "42740780",
+          "title": "First-line pembrolizumab for advanced and metastatic non-small cell lung cancer with a PD-L1 TPS ≥ 50% at a Portuguese centre.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42740780/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "41836426",
+          "title": "Immune checkpoint inhibitor-related encephalitis overlapping with hyperprogression in metastatic lung cancer: a case report.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41836426/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "42246395",
+          "title": "Treatments for metastatic non-small cell lung cancer: a pathways pilot with systematic review, evidence synthesis and economic model.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42246395/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "40693728",
+          "title": "Pneumonitis induced by immune checkpoint inhibitors: a systematic review.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40693728/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "42930190",
+          "title": "Immunotherapy in Liver Transplant Recipients with Advanced Solid Malignancies: A Three-Patient Case Series.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42930190/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "41595192",
+          "title": "Why Cemiplimab? Defining a Unique Therapeutic Niche in First-Line Non-Small-Cell Lung Cancer with Ultra-High PD-L1 Expression and Squamous Histology.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41595192/",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "42317330",
+          "title": "Effect of histology on the efficacy of first-line immune checkpoint inhibitors in advanced non-small cell lung cancer: a systematic review and network meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42317330/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "41720325",
+          "title": "Efficacy of immune checkpoint inhibitors in the first line therapy of non-squamous non-small cell lung cancer: A systematic review and network meta-analysis.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41720325/",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        }
+      ],
+      "calls": [
+        {
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28NSCLC%5Btiab%5D+OR+%22non-small+cell+lung%22%5Btiab%5D+OR+LUSC%5Btiab%5D%29+AND+%28advanced%5Btiab%5D+OR+metastatic%5Btiab%5D+OR+%22stage+IV%22%5Btiab%5D%29+AND+%28pembrolizumab%5Btiab%5D+OR+chemoimmunotherapy%5Btiab%5D%29+AND+%28squamous%5Btiab%5D+OR+%22KEYNOTE-407%22%5Btiab%5D+OR+%22platinum-doublet%22%5Btiab%5D%29+AND+%28PD-L1%5Btiab%5D+OR+%22duration+of+response%22%5Btiab%5D+OR+%22real-world%22%5Btiab%5D+OR+TMB%5Btiab%5D%29&sort=relevance&retmode=json&retmax=500",
+          "sha256": "1a9d476024f772f2699400e60122c4ff4a131ce83b3a16841d6256dc0b9f7c77"
+        },
+        {
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=30280635%2C40057343%2C30955977%2C38451530%2C36775193%2C40469302%2C27745820%2C38185589%2C41104445%2C41457351%2C33096027%2C38642841%2C39469838%2C32599071%2C33591635%2C31179053%2C38791905%2C32035514%2C26576187%2C35414591%2C41035637%2C26957612%2C30268469%2C30879776%2C28761384%2C32853681%2C40632461%2C35008255%2C31741764%2C30304963%2C31432705%2C31117034%2C34098842%2C35073727%2C30612418%2C39355159%2C29195503%2C36443091%2C28416123%2C30712477%2C28806116%2C27557830%2C34880448%2C29191596%2C35692748%2C26588948%2C41510120%2C40673096%2C30976658%2C41360425&retmode=xml",
+          "sha256": "69059eab02b792c1025258cd059f7d50be877d721fcbcf3cfac5fc1b702b8ded"
+        },
+        {
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40310569%2C40611329%2C27499991%2C31990617%2C30670923%2C33807509%2C34584860%2C29156447%2C35129371%2C40959419%2C30188231%2C40592198%2C35739333%2C30618738%2C30509312%2C32686615%2C40382877%2C34707736%2C27267211%2C40549122%2C30649973%2C40498298%2C39104255%2C34315390%2C25991832%2C27857838%2C31463119%2C34607222%2C31943163%2C30642550%2C39907049%2C32820489%2C29129441%2C33183972%2C32462958%2C30954906%2C30618179%2C30069355%2C29476608%2C29411536%2C36755804%2C34746886%2C32066459%2C37589215%2C32720019%2C31619231%2C38310035%2C41825453%2C28210151%2C27571538&retmode=xml",
+          "sha256": "c424d0c3fcc104719beab56aa03e395a8bbff9e1636b0bb1d4925d6543a1c104"
+        },
+        {
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42256417%2C37129893%2C25823918%2C30542036%2C31214620%2C31326706%2C31512526%2C31531842%2C34265431%2C32606944%2C41209621%2C32877435%2C35045806%2C28428947%2C30113497%2C28129007%2C38999206%2C30832704%2C35863963%2C41082893%2C34382365%2C36322815%2C31319971%2C26412670%2C41486797%2C37099174%2C32114283%2C31383957%2C33892408%2C32178474%2C33238795%2C32914866%2C36033444%2C40650694%2C33209600%2C34086039%2C32997195%2C33745093%2C33291810%2C33469803%2C32511721%2C35101883%2C31138727%2C33231285%2C34455068%2C33162330%2C32774467%2C35945127%2C35670103%2C41171069&retmode=xml",
+          "sha256": "a89accc38653f468c90dc502fdefb35ea20fd192fdfa9273d71e749e74672aa5"
+        },
+        {
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=36338754%2C35101885%2C42449582%2C41581413%2C42927854%2C32843385%2C42148146%2C31392549%2C32313723%2C33014787%2C35777264%2C34104227%2C38705835%2C36090639%2C39830771%2C34589422%2C36725772%2C36323057%2C35004282%2C34307144%2C38489861%2C37951954%2C30144837%2C41816410%2C36789638%2C35082679%2C39448966%2C41367554%2C41105229%2C35619841%2C41892201%2C39916352%2C38833966%2C34156285%2C38893141%2C38772808%2C34377604%2C34774004%2C40200362%2C40613596%2C41383151%2C37390616%2C41619000%2C39071547%2C28434399%2C36849264%2C33376433%2C39610029%2C33832284%2C36389713&retmode=xml",
+          "sha256": "504c208afb7e6e800f2dfb3d99294a25a9f58053c897937435b13f3e561c9635"
+        },
+        {
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=40351934%2C38400933%2C41775108%2C37056385%2C38464519%2C36895931%2C38774326%2C38473356%2C36748406%2C39054462%2C32266275%2C34657171%2C41881050%2C36523992%2C35192053%2C37612622%2C38748829%2C37841212%2C42947053%2C42791035%2C38601759%2C37749594%2C35311347%2C36776373%2C36669321%2C42285782%2C27563659%2C38725635%2C37202730%2C40535092%2C42047228%2C36761964%2C42130626%2C41294897%2C36007281%2C41724817%2C42870820%2C33973887%2C42646554%2C42797353%2C42077146%2C40533655%2C32681403%2C40647486%2C42041734%2C36674722%2C43129032%2C40943961%2C39912814%2C42140743&retmode=xml",
+          "sha256": "8b8467879798e14969e5c930301907dd8330df47a7285084eb1ed138892f75c5"
+        },
+        {
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42665428%2C39482992%2C40252090%2C41825178%2C39952082%2C39889466%2C41483952%2C42851470%2C42552404%2C38749728%2C37592826%2C42207389%2C38246791%2C40762199%2C36420773%2C38727837%2C36249794%2C42279052%2C42014283%2C39431352%2C41916832%2C38344113%2C40100476%2C42723904%2C42512269%2C43094069%2C42633086%2C39932839%2C40550073%2C42187584%2C43134714%2C42889044%2C40688094%2C43121578%2C40114962%2C42433235%2C42740780%2C41836426%2C42246395%2C40693728%2C42930190%2C41595192%2C42317330%2C41720325&retmode=xml",
+          "sha256": "3cae40054377c5d84edbc9f3c8d8488198c6cef0040f6454d79b2695720c8141"
+        }
+      ]
+    },
+    {
+      "source": "ClinicalTrials.gov",
+      "query": "(NSCLC OR \"non-small cell lung\") AND squamous AND pembrolizumab AND (carboplatin OR paclitaxel) AND (metastatic OR advanced)",
+      "total": 133,
+      "records": [
+        {
+          "id": "NCT05751187",
+          "title": "Pembrolizumab Plus Bevacizumab and Chemotherapy for Non-Squamous NSCLC Patients",
+          "url": "https://clinicaltrials.gov/study/NCT05751187",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT04698681",
+          "title": "NGS Screening Protocol to Detect Mutation of KEAP1 or NRF2/NFE2L2 Genes for the KEAPSAKE (CX-839-014) Trial",
+          "url": "https://clinicaltrials.gov/study/NCT04698681",
+          "hints": []
+        },
+        {
+          "id": "NCT05687266",
+          "title": "Phase III, Open-label, First-line Study of Dato-DXd in Combination With Durvalumab and Carboplatin for Advanced NSCLC Without Actionable Genomic Alterations",
+          "url": "https://clinicaltrials.gov/study/NCT05687266",
+          "hints": [
+            "Escamoso",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT06045767",
+          "title": "T-Cell Repertoire Sequencing: Assessing Pembrolizumab Efficacy in Advanced Non-small Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT06045767",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "NCT04216316",
+          "title": "Testing the Addition of an Anti-cancer Drug, Berzosertib (M6620, VX-970), to the Usual Treatments (Carboplatin and Gemcitabine) and to Pembrolizumab for Patients With Advanced Squamous Cell Non-small Cell Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT04216316",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT05258279",
+          "title": "Lenvatinib in Combination With Carboplatin Pemetrexed and Pembrolizumab for NSCLC With EGFR Mutations",
+          "url": "https://clinicaltrials.gov/study/NCT05258279",
+          "hints": [
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT04736173",
+          "title": "Study Evaluating Effectiveness and Safety of Zimberelimab and Domvanalimab in Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT04736173",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT07715396",
+          "title": "Addition of Platinum-based Chemotherapy to Tislelizumab in PD-L1high Metastatic Non-small Cell Lung Cancer With a High Tumor Burden",
+          "url": "https://clinicaltrials.gov/study/NCT07715396",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT06896890",
+          "title": "Cisplatin (CIS) Administered As Dry Powder for Inhalation (DPI) in Patients with Stage IV Non-Small Cell Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT06896890",
+          "hints": [
+            "Metástasis",
+            "1L",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT03976323",
+          "title": "Study of Pembrolizumab With Maintenance Olaparib or Maintenance Pemetrexed in First-line (1L) Metastatic Nonsquamous Non-Small-Cell Lung Cancer (NSCLC) (MK-7339-006, KEYLYNK-006)",
+          "url": "https://clinicaltrials.gov/study/NCT03976323",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT06899126",
+          "title": "Study of Trastuzumab Deruxtecan, Pembrolizumab, and Platinum-based Chemotherapy in First-line HER2 Overexpressing Non-small Cell Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT06899126",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "NCT04060342",
+          "title": "GB1275 Monotherapy and in Combination With an Anti-PD1 Antibody in Patients With Specified Advanced Solid Tumors or in Combination With Standard of Care in Patients With Metastatic Pancreatic Adenocarcinoma",
+          "url": "https://clinicaltrials.gov/study/NCT04060342",
+          "hints": [
+            "Metástasis",
+            "Pembrolizumab",
+            "Taxano",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT05691829",
+          "title": "Immunotherapy With Non-Ablative Radiation in Previously Untreated Patients With Stage IV NSCLC",
+          "url": "https://clinicaltrials.gov/study/NCT05691829",
+          "hints": [
+            "Metástasis",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "NCT02710396",
+          "title": "Genetic Predictors of Benefit to Pembrolizumab",
+          "url": "https://clinicaltrials.gov/study/NCT02710396",
+          "hints": [
+            "Escamoso",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT06047379",
+          "title": "Safety and Efficacy of NEO212 in Patients With Astrocytoma IDH-mutant, Glioblastoma IDH-wildtype or Brain Metastasis",
+          "url": "https://clinicaltrials.gov/study/NCT06047379",
+          "hints": [
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT04717375",
+          "title": "Study of SAR444881 Administered Alone and in Combination With Other Therapeutics in Participants With Advanced Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT04717375",
+          "hints": [
+            "Metástasis",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT07889232",
+          "title": "Tocilizumab Combined With First-Line Chemo-Immunotherapy in Metastatic Non-Small Cell Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT07889232",
+          "hints": [
+            "Metástasis",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "NCT04332367",
+          "title": "Carboplatin, Taxane And Ramucirumab for Patients With NSCLC After Pemetrexed or Pembrolizumab Maintenance",
+          "url": "https://clinicaltrials.gov/study/NCT04332367",
+          "hints": [
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT04547504",
+          "title": "PEmbRolizumab verSus chEmotherapy and pEmbrolizumab in Non-small-cell Lung Cancers (NSCLC) With PDL1 ≥ 50 %",
+          "url": "https://clinicaltrials.gov/study/NCT04547504",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT07877584",
+          "title": "PD-1 Blockade Alone Versus in Combination With Chemotherapy as First Line Therapy in Females With Advanced NSCLC & PD-L1 Expression ≥50%",
+          "url": "https://clinicaltrials.gov/study/NCT07877584",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT05469178",
+          "title": "A Clinical Study of Bemcentinib With Standard of Care Chemoimmunotherapy in Untreated Advanced/Metastatic Non-small Cell Lung Cancer Patients With a Mutation in the STK11 Gene",
+          "url": "https://clinicaltrials.gov/study/NCT05469178",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT06151574",
+          "title": "Beamion LUNG-2: A Study to Test Whether Zongertinib (BI 1810631) Helps People With Advanced Non-small Cell Lung Cancer With HER2 Mutations Compared With Standard Treatment",
+          "url": "https://clinicaltrials.gov/study/NCT06151574",
+          "hints": [
+            "Metástasis",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT07915037",
+          "title": "Evaluation of the Effect of Time of Administration on the Activity on First Line of Pembrolizumab in Association With Carboplatin-pemetrexed in Metastatic Non-squamous Lung Cancer. A Randomised Multicenter Phase III Trial",
+          "url": "https://clinicaltrials.gov/study/NCT07915037",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT03515837",
+          "title": "Study of Pemetrexed + Platinum Chemotherapy With or Without Pembrolizumab (MK-3475) in Adults With Tyrosine Kinase Inhibitor- (TKI)-Resistant Epidermal Growth Factor Receptor- (EGFR)-Mutated Metastatic Non-squamous Non-small Cell Lung Cancer (NSCLC) (MK-3475-789/KEYNOTE-789)",
+          "url": "https://clinicaltrials.gov/study/NCT03515837",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT07020221",
+          "title": "A Phase 1/2 Study of VS-7375 in Patients With KRAS G12D-Mutated Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT07020221",
+          "hints": [
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT06028633",
+          "title": "Efficacy and Safety of Nab-paclitaxel-Lenvatinib-Pembrolizumab as Second-line Treatment in Advanced NSCLC Patients",
+          "url": "https://clinicaltrials.gov/study/NCT06028633",
+          "hints": [
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT03918278",
+          "title": "A Study of MK-0482 as Monotherapy and in Combination With Pembrolizumab (MK-3475) in Participants With Advanced Solid Tumors (MK-0482-001)",
+          "url": "https://clinicaltrials.gov/study/NCT03918278",
+          "hints": [
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT04194944",
+          "title": "A Study of Selpercatinib (LY3527723) in Participants With Advanced or Metastatic RET Fusion-Positive Non-Small Cell Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT04194944",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT07318883",
+          "title": "A Phase II/III Clinical Study to Evaluate HLX07 in Combination With Serplulimab and Chemotherapy Versus Placebo in Combination With Serplulimab or Pembrolizumab and Chemotherapy as First-Line Treatment in Advanced Squamous Non-Small Cell Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT07318883",
+          "hints": [
+            "Escamoso",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT04967417",
+          "title": "Pembrolizumab With Standard Cytotoxic Chemotherapy in Treatment Naive NSCLC Patients With Asymptomatic Brain Metastases",
+          "url": "https://clinicaltrials.gov/study/NCT04967417",
+          "hints": [
+            "Metástasis",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT07090499",
+          "title": "A Study to Learn About the Study Medicine Called PF-08046876 in People With Advanced Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT07090499",
+          "hints": [
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT07486817",
+          "title": "Beamion 44: A Study to Test How Well Zongertinib is Tolerated by People With Advanced Non-small Cell Lung Cancer With HER2 Mutations When Given in Combination With Chemotherapy With or Without Pembrolizumab",
+          "url": "https://clinicaltrials.gov/study/NCT07486817",
+          "hints": [
+            "Escamoso",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT05775289",
+          "title": "A Study of Tobemstomig Plus Platinum-Based Chemotherapy vs Pembrolizumab Plus Platinum-Based Chemotherapy in Participants With Previously Untreated Non-Small Cell Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT05775289",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT03396445",
+          "title": "Study of Boserolimab (MK-5890) as Monotherapy and in Combination With Pembrolizumab (MK-3475) in Adults With Advanced Solid Tumors (MK-5890-001)",
+          "url": "https://clinicaltrials.gov/study/NCT03396445",
+          "hints": [
+            "Escamoso",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT06731907",
+          "title": "A Study of Pembrolizumab With or Without Chemotherapy in Combination With Additional Treatments for Advanced Non-Small Cell Lung Cancer (NSCLC) (MK-3475-01G/KEYMAKER U01)",
+          "url": "https://clinicaltrials.gov/study/NCT06731907",
+          "hints": [
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT05555732",
+          "title": "Datopotamab Deruxtecan (Dato-DXd) and Pembrolizumab With or Without Platinum Chemotherapy in 1L Non-Small Cell Lung Cancer (TROPION-Lung07)",
+          "url": "https://clinicaltrials.gov/study/NCT05555732",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT05107674",
+          "title": "A Study of NX-1607 in Adults With Advanced Malignancies",
+          "url": "https://clinicaltrials.gov/study/NCT05107674",
+          "hints": [
+            "Pembrolizumab",
+            "Taxano",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT03823625",
+          "title": "An Open-label, Randomized, Parallel, Non Comparative, Phase II Trial of Nivolumab Plus Ipilimumab Versus Platinum-based Chemotherapy Plus Nivolumab in Chemonaive Metastatic or Recurrent Squamous-Cell Lung Cancer (SqLC)",
+          "url": "https://clinicaltrials.gov/study/NCT03823625",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT02220894",
+          "title": "Study of Pembrolizumab (MK-3475) Versus Platinum-Based Chemotherapy for Participants With Programmed Cell Death-Ligand 1 (PD-L1)-Positive Advanced or Metastatic Non-Small Cell Lung Cancer (MK-3475-042/KEYNOTE-042)",
+          "url": "https://clinicaltrials.gov/study/NCT02220894",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT07777822",
+          "title": "Study of Pembrolizumab + Pemetrexed + Platinum Chemotherapy With or Without Zoldonrasib as First Line Treatment in Metastatic Non-squamous RAS G12D-Mutated NSCLC",
+          "url": "https://clinicaltrials.gov/study/NCT07777822",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT06754644",
+          "title": "A Study to Evaluate Efficacy, and Safety of QL2107 Plus Chemo and Compare With Keytruda in Participants With IV nqNSCLC",
+          "url": "https://clinicaltrials.gov/study/NCT06754644",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT04581824",
+          "title": "Efficacy Comparison of Dostarlimab Plus Chemotherapy Versus Pembrolizumab Plus Chemotherapy in Participants With Metastatic Non-squamous Non-small Cell Lung Cancer (NSCLC)",
+          "url": "https://clinicaltrials.gov/study/NCT04581824",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT07061379",
+          "title": "Patient Reported Outcome Measurements (PROMs) Impact on Clinical Outcome in firsT Line settIng Non- Small-Cell Lung Cancer (NSCLC) According to Chemo- Immunotherapy reGimen",
+          "url": "https://clinicaltrials.gov/study/NCT07061379",
+          "hints": [
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT06772623",
+          "title": "Study to Evaluate Adverse Events and Efficacy of Intravenous (IV) Telisotuzumab Adizutecan in Combination With a PD-1 Immune Checkpoint Inhibitor in Adult Participants With Advanced or Metastatic Non-Squamous NSCLC With No Prior Treatment for Advanced Disease, and No Actionable Genomic Alterations",
+          "url": "https://clinicaltrials.gov/study/NCT06772623",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT07098988",
+          "title": "Trial Investigating Visugromab in Combination With Immunochemotherapy in 1L Treatment of Participants With Metastatic NSCLC",
+          "url": "https://clinicaltrials.gov/study/NCT07098988",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT04153734",
+          "title": "Pembrolizumab + Platinum Doublets Without Radiation for Programmed Death-ligand 1 (PD-L1) ≥50% Locally Advanced NSCLC",
+          "url": "https://clinicaltrials.gov/study/NCT04153734",
+          "hints": [
+            "PD-L1",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT06788912",
+          "title": "Pembrolizumab (MK-3475) Plus Investigational Agents in Resectable Non-small Cell Lung Cancer (NSCLC) (MK-3475-01E/KEYMAKER-U01)",
+          "url": "https://clinicaltrials.gov/study/NCT06788912",
+          "hints": [
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT03645928",
+          "title": "Study of Autologous Tumor Infiltrating Lymphocytes in Patients With Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT03645928",
+          "hints": [
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT06422143",
+          "title": "Pembrolizumab With or Without Maintenance Sacituzumab Tirumotecan (Sac-TMT; MK-2870) in Metastatic Squamous Non-small Cell Lung Cancer (NSCLC) [MK-2870-023]",
+          "url": "https://clinicaltrials.gov/study/NCT06422143",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT05226598",
+          "title": "Study of Pembrolizumab/Vibostolimab Coformulation (MK-7684A) in Combination With Chemotherapy Versus Pembrolizumab Plus Chemotherapy in Participants With Metastatic Non-Small Cell Lung Cancer (MK-7684A-007/KEYVIBE-007)",
+          "url": "https://clinicaltrials.gov/study/NCT05226598",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT03875092",
+          "title": "A Study of Carboplatin-Paclitaxel/Nab-Paclitaxel Chemotherapy With or Without Pembrolizumab (MK-3475) in Adults With First Line Metastatic Squamous Non-small Cell Lung Cancer (MK-3475-407/KEYNOTE-407)-China Extension Study",
+          "url": "https://clinicaltrials.gov/study/NCT03875092",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT06032052",
+          "title": "Single-drug Chemotherapy Plus Immunotherapy in Metastatic Non-small Cell Lung Cancer Elderly Patients",
+          "url": "https://clinicaltrials.gov/study/NCT06032052",
+          "hints": [
+            "Metástasis",
+            "1L",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT06793215",
+          "title": "A Study Evaluating the Efficacy and Safety of Divarasib and Pembrolizumab Versus Pembrolizumab and Pemetrexed and Carboplatin or Cisplatin in Participants With Previously Untreated, KRAS G12C-Mutated, Advanced or Metastatic Non-Squamous Non-Small Cell Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT06793215",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT06212752",
+          "title": "A Study of Subcutaneous (SC) Pembrolizumab Coformulated With Berahyaluronidase Alfa (MK-3475A) vs Intravenous Pembrolizumab in Adult Participants With Metastatic Non-small Cell Lung Cancer (NSCLC) (MK-3475A-D77)-Japan Extension",
+          "url": "https://clinicaltrials.gov/study/NCT06212752",
+          "hints": [
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT04094909",
+          "title": "Rh-endostatin Combined With Chemotherapy and Pembrolizumab for Advanced NSCLC",
+          "url": "https://clinicaltrials.gov/study/NCT04094909",
+          "hints": [
+            "Metástasis",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "NCT06561685",
+          "title": "A Study of LY4050784 in Participants With Advanced or Metastatic Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT06561685",
+          "hints": [
+            "Metástasis",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT02578680",
+          "title": "Study of Pemetrexed+Platinum Chemotherapy With or Without Pembrolizumab (MK-3475) in Participants With First Line Metastatic Nonsquamous Non-small Cell Lung Cancer (MK-3475-189/KEYNOTE-189)",
+          "url": "https://clinicaltrials.gov/study/NCT02578680",
+          "hints": [
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT06246110",
+          "title": "A Phase 2 Study of EIK1001 in Combo With Pembrolizumab and Chemotherapy in Patients With Stage 4 NSCLC",
+          "url": "https://clinicaltrials.gov/study/NCT06246110",
+          "hints": [
+            "Metástasis",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT05298423",
+          "title": "Study of Pembrolizumab/Vibostolimab (MK-7684A) in Combination With Concurrent Chemoradiotherapy Followed by Pembrolizumab/Vibostolimab Versus Concurrent Chemoradiotherapy Followed by Durvalumab in Participants With Stage III Non-small Cell Lung Cancer (MK-7684A-006)",
+          "url": "https://clinicaltrials.gov/study/NCT05298423",
+          "hints": [
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT04956692",
+          "title": "Study of Pembrolizumab (MK-3475) Subcutaneous (SC) Versus Pembrolizumab Intravenous (IV) Administered With Platinum Doublet Chemotherapy in Participants With Metastatic Squamous or Nonsquamous Non-Small Cell Lung Cancer (NSCLC) (MK-3475-A86)",
+          "url": "https://clinicaltrials.gov/study/NCT04956692",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT05937906",
+          "title": "Clinical Trial Evaluating the Safety and Efficacy of Chemoimmunotherapy Plus Short Course of Mek Inhibitor in First Line of Treatment of Metastatic Non Squamous Non Small Cell Lung Adenocarcinoma With PDL1 < 50 %.",
+          "url": "https://clinicaltrials.gov/study/NCT05937906",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT05722015",
+          "title": "A Study of Subcutaneous (SC) Pembrolizumab Coformulated With Berahyaluronidase Alfa (MK-3475A) vs Intravenous Pembrolizumab in Adult Participants With Metastatic Non-small Cell Lung Cancer (NSCLC) (MK-3475A-D77)",
+          "url": "https://clinicaltrials.gov/study/NCT05722015",
+          "hints": [
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT02376699",
+          "title": "Safety Study of SEA-CD40 in Cancer Patients",
+          "url": "https://clinicaltrials.gov/study/NCT02376699",
+          "hints": [
+            "Pembrolizumab",
+            "Taxano",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT03793179",
+          "title": "Testing the Timing of Pembrolizumab Alone or With Chemotherapy as First Line Treatment and Maintenance in Non-small Cell Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT03793179",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT05144698",
+          "title": "RAPA-201 Therapy of Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT05144698",
+          "hints": [
+            "Metástasis",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT07744698",
+          "title": "Metronomic Oral Paclitaxel Plus PD-1/ PD-L1 Inhibitor Maintenance in Advanced Lung Cancer (PULSE Study)",
+          "url": "https://clinicaltrials.gov/study/NCT07744698",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Taxano",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT07122687",
+          "title": "IBI363 Combined With Chemotherapy or Pembrolizumab Combined With Chemotherapy as Neoadjuvant Therapy in Resectable Stage IB-III Non-Squamous Non-Small Cell Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT07122687",
+          "hints": [
+            "Escamoso",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT05255302",
+          "title": "De-escalation Immunotherapy mAintenance Duration Trial for Stage IV Lung Cancer Patients With Disease Control After Chemo-immunotherapy Induction",
+          "url": "https://clinicaltrials.gov/study/NCT05255302",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "NCT06939595",
+          "title": "A Study to Compare Effects and Safety of CT-P51 and Keytruda in Patients With Previously Untreated Metastatic Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT06939595",
+          "hints": [
+            "Metástasis",
+            "1L"
+          ]
+        },
+        {
+          "id": "NCT03329950",
+          "title": "A Study of CDX-1140 (CD40) as Monotherapy or in Combination in Patients With Advanced Malignancies",
+          "url": "https://clinicaltrials.gov/study/NCT03329950",
+          "hints": [
+            "Pembrolizumab",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT06008093",
+          "title": "A Study to Investigate the Efficacy of Durvalumab Plus Tremelimumab in Combination With Chemotherapy Compared With Pembrolizumab in Combination With Chemotherapy in Metastatic NSCLC Patients With Non-squamous Histology Who Have Mutations and/or Co-mutations in STK11, KEAP1, or KRAS",
+          "url": "https://clinicaltrials.gov/study/NCT06008093",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT04267848",
+          "title": "Testing the Addition of a Type of Drug Called Immunotherapy to the Usual Chemotherapy Treatment for Non-small Cell Lung Cancer, an ALCHEMIST Treatment Trial (Chemo-IO [ACCIO])",
+          "url": "https://clinicaltrials.gov/study/NCT04267848",
+          "hints": [
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT02142738",
+          "title": "Study of Pembrolizumab (MK-3475) Compared to Platinum-Based Chemotherapies in Participants With Metastatic Non-Small Cell Lung Cancer (MK-3475-024/KEYNOTE-024)",
+          "url": "https://clinicaltrials.gov/study/NCT02142738",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT06692738",
+          "title": "A Global Phase III Study of Rilvegostomig or Pembrolizumab Plus Chemotherapy for First-Line Treatment of Locally Advanced or Metastatic Squamous Non-small Cell Lung Cancer (NSCLC)",
+          "url": "https://clinicaltrials.gov/study/NCT06692738",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT03564691",
+          "title": "Study of MK-4830 as Monotherapy and in Combination With Pembrolizumab (MK-3475) in Participants With Advanced Solid Tumors (MK-4830-001)",
+          "url": "https://clinicaltrials.gov/study/NCT03564691",
+          "hints": [
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT06627647",
+          "title": "A Global Phase III Study of Rilvegostomig or Pembrolizumab Plus Chemotherapy for First-Line Treatment of Locally Advanced or Metastatic Non-Squamous NSCLC",
+          "url": "https://clinicaltrials.gov/study/NCT06627647",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT02439450",
+          "title": "A Study of Combination Therapies With Viagenpumatucel-L (HS-110) in Patients With Non-Small Cell Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT02439450",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "NCT05791097",
+          "title": "Study of Efficacy and Safety of Ociperlimab in Combination With Tislelizumab and Platinum-based Doublet Chemotherapy as First-line Treatment for Participants With Locally Advanced or Metastatic NSCLC.",
+          "url": "https://clinicaltrials.gov/study/NCT05791097",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT07756645",
+          "title": "A Study to Assess Intravenous ABBV-1480 Combined With Chemotherapy Versus Pembrolizumab Combined With Chemotherapy for the First Line Treatment of Locally Advanced/Metastatic Non-Small Cell Lung Cancer in Adult Participants",
+          "url": "https://clinicaltrials.gov/study/NCT07756645",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT07073183",
+          "title": "Safety and Tolerability of CVHNLC Plus Pembrolizumab in Patients With Squamous Non Small-Cell Lung Cancer (sqNSCLC)",
+          "url": "https://clinicaltrials.gov/study/NCT07073183",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT07392073",
+          "title": "Peripheral Blood ETASTs for Predicting Efficacy of Chemoimmunotherapy in NSCLC",
+          "url": "https://clinicaltrials.gov/study/NCT07392073",
+          "hints": [
+            "PD-L1",
+            "TMB"
+          ]
+        },
+        {
+          "id": "NCT04524689",
+          "title": "Tusamitamab Ravtansine (SAR408701) in Combination With Pembrolizumab and Tusamitamab Ravtansine (SAR408701) in Combination With Pembrolizumab and Platinum-based Chemotherapy With or Without Pemetrexed in Patients With NSQ NSCLC",
+          "url": "https://clinicaltrials.gov/study/NCT04524689",
+          "hints": [
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT06253871",
+          "title": "A Phase 1/2 Study of IAM1363 in HER2 Cancers",
+          "url": "https://clinicaltrials.gov/study/NCT06253871",
+          "hints": [
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT03976362",
+          "title": "A Study of Pembrolizumab (MK-3475) With or Without Maintenance Olaparib in First-line Metastatic Squamous Non-small Cell Lung Cancer (NSCLC, MK-7339-008/KEYLYNK-008)",
+          "url": "https://clinicaltrials.gov/study/NCT03976362",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT03559049",
+          "title": "Rucaparib and Pembrolizumab for Maintenance Therapy in Stage IV Non-Squamous Non-Small Cell Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT03559049",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT06236438",
+          "title": "Study to Evaluate Adverse Events, Optimal Dose, and Change in Disease Activity, With Livmoniplimab in Combination With Budigalimab Plus Chemotherapy Versus IV Infused Pembrolizumab Plus Chemotherapy in Adult Participants With Untreated Metastatic Non-Squamous Non-Small Cell Lung Cancer (NSCLC)",
+          "url": "https://clinicaltrials.gov/study/NCT06236438",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT04165070",
+          "title": "KEYMAKER-U01 Substudy 01A: Efficacy and Safety Study of Pembrolizumab (MK-3475) With or Without Chemotherapy When Used With Investigational Agents in Treatment-naïve Participants With Stage IV Non-small Cell Lung Cancer (NSCLC) (MK-3475-01A/KEYMAKER-U01A)",
+          "url": "https://clinicaltrials.gov/study/NCT04165070",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT06364917",
+          "title": "DISCERN: Dual Versus Single ICB in PDL-1 Negative NSCLC",
+          "url": "https://clinicaltrials.gov/study/NCT06364917",
+          "hints": [
+            "PD-L1",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT07845786",
+          "title": "Zanzalintinib and Pembrolizumab in First-Line Maintenance for Metastatic Squamous Non-Small Cell Lung Cancer (NSCLC)",
+          "url": "https://clinicaltrials.gov/study/NCT07845786",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT06711900",
+          "title": "A Study of SKB264 in Combination With Pembrolizumab Versus Chemotherapy in Combination With Pembrolizumab as First-Line Treatment for PD-L1 Negative Patients With Locally Advanced or Metastatic Non-Squamous Non-Small Cell Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT06711900",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT07285434",
+          "title": "Clinical Study of the Therapeutic Effectiveness of In-silico-Designed, Machine Learning Inspired, and Quantum-molecularly Coupled Personalized Neoantigenic Vaccines Microlyvaq™ in Patients With Advanced Non-small Cell Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT07285434",
+          "hints": [
+            "Escamoso",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT07178795",
+          "title": "A Study of BL-M07D1 vs Pembrolizumab-platinum Chemotherapy in First-line Treatment of HER2-mutant Advanced or Metastatic Non-squamous NSCLC",
+          "url": "https://clinicaltrials.gov/study/NCT07178795",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT05222087",
+          "title": "PRIME_LUNG: Primary Radiotherapy In MEtastatic Lung Cancer - A Pilot Study",
+          "url": "https://clinicaltrials.gov/study/NCT05222087",
+          "hints": [
+            "Metástasis"
+          ]
+        },
+        {
+          "id": "NCT07360132",
+          "title": "Phase III Clinical Study of HB0025 Combined With Chemotherapy Versus Pembrolizumab Combined With Chemotherapy for the First-Line Treatment of Advanced Squamous Non-Small Cell Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT07360132",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT06348199",
+          "title": "A Study to Compare the Efficacy, Safety, Pharmacokinetics, and Immunogenicity Between SB27 and Keytruda in Subjects With Metastatic Non-squamous Non-small Cell Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT06348199",
+          "hints": [
+            "Escamoso",
+            "Metástasis"
+          ]
+        },
+        {
+          "id": "NCT05098132",
+          "title": "Study of STK-012 Alone and With Other Treatments in Patients With Advanced Lung Cancer and Other Cancers",
+          "url": "https://clinicaltrials.gov/study/NCT05098132",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT06847334",
+          "title": "A Study to Compare the Efficacy, Safety, Immunogenicity, and Pharmacokinetic Profile of HLX17 Vs. Keytruda® in the First-Line Treatment of Advanced Non-squamous Non-small Cell Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT06847334",
+          "hints": [
+            "Escamoso",
+            "1L",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT07524257",
+          "title": "Phase 3 Study of Nogapendekin Alfa Inbakicept Plus Standard of Care vs Standard of Care in First-Line Advanced or Metastatic NSCLC",
+          "url": "https://clinicaltrials.gov/study/NCT07524257",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT03850444",
+          "title": "Study of Pembrolizumab (MK-3475) Versus Platinum-Based Chemotherapy for Participants With Programmed Cell Death-Ligand 1 (PD-L1)-Positive Advanced or Metastatic Non-Small Cell Lung Cancer (MK-3475-042/KEYNOTE-042)-China Extension Study",
+          "url": "https://clinicaltrials.gov/study/NCT03850444",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT02591615",
+          "title": "Optimal Sequencing of Pembrolizumab (MK-3475) and Standard Platinum-based Chemotherapy in First-Line NSCLC",
+          "url": "https://clinicaltrials.gov/study/NCT02591615",
+          "hints": [
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT04297605",
+          "title": "Study of Pembrolizumab and Single Agent Chemotherapy as First Line Treatment for Patients With Locally Advanced or Metastatic Non-small Cell Lung Cancer With Eastern Cooperative Oncology Group (ECOG) Performance Status of 2",
+          "url": "https://clinicaltrials.gov/study/NCT04297605",
+          "hints": [
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Taxano"
+          ]
+        },
+        {
+          "id": "NCT04619797",
+          "title": "A Study of Tiragolumab in Combination With Atezolizumab Plus Pemetrexed and Carboplatin/Cisplatin Versus Pembrolizumab Plus Pemetrexed and Carboplatin/Cisplatin in Participants With Previously Untreated Advanced Non-Squamous Non-Small Cell Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT04619797",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT06311721",
+          "title": "A Study to Compare ABP 234 and Keytruda® (Pembrolizumab) in Participants With Advanced or Metastatic Non-squamous Non-Small Cell Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT06311721",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "Pembrolizumab",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT06731413",
+          "title": "Reduced CT + Anti-PD-1 as First Line Tx in Vulnerable Older Adults w/Adv <50% PD-L1 Non-Small Cell Lung Cancer (NSCLC)",
+          "url": "https://clinicaltrials.gov/study/NCT06731413",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "1L"
+          ]
+        },
+        {
+          "id": "NCT05403554",
+          "title": "A Study of NI-1801 in Patients with Mesothelin Expressing Solid Cancers",
+          "url": "https://clinicaltrials.gov/study/NCT05403554",
+          "hints": [
+            "Metástasis",
+            "Pembrolizumab",
+            "Taxano",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT04198766",
+          "title": "Study of INBRX-106 and INBRX-106 in Combination With Pembrolizumab (Keytruda®) in Subjects With Locally Advanced or Metastatic Solid Tumors (Hexavalent OX40 Agonist)",
+          "url": "https://clinicaltrials.gov/study/NCT04198766",
+          "hints": [
+            "Metástasis",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT04222972",
+          "title": "A Study of Pralsetinib Versus Standard of Care for First-Line Treatment of Advanced Non-Small Cell Lung Cancer (NSCLC)",
+          "url": "https://clinicaltrials.gov/study/NCT04222972",
+          "hints": [
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT04265534",
+          "title": "KEAPSAKE: A Study of Telaglenastat (CB-839) With Standard-of-Care Chemoimmunotherapy in 1L KEAP1/NRF2-Mutated, Nonsquamous NSCLC",
+          "url": "https://clinicaltrials.gov/study/NCT04265534",
+          "hints": [
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT03846310",
+          "title": "A Study to Evaluate Immunotherapy Combinations in Participants With Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT03846310",
+          "hints": [
+            "Escamoso",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT06687369",
+          "title": "A Study to Compare Pharmacokinetics, Efficacy, Safety, and Immunogenicity of MB12 (Proposed Pembrolizumab Biosimilar) to Keytruda® in Non-small Cell Lung Cancer (BENITO Study)",
+          "url": "https://clinicaltrials.gov/study/NCT06687369",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT06159790",
+          "title": "A Study to Compare Efficacy, Safety, and Immunogenicity of GME751 and EU-authorized Keytruda in Adult Participants With Untreated Metastatic Non-squamous Non-small Cell Lung Cancer (NSCLC)",
+          "url": "https://clinicaltrials.gov/study/NCT06159790",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "NCT07221474",
+          "title": "A Study of Intismeran Autogene (V940)/Placebo + Pembrolizumab and Chemotherapy in Metastatic Squamous Non-Small Cell Lung Cancer (V940-013)",
+          "url": "https://clinicaltrials.gov/study/NCT07221474",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT07730021",
+          "title": "A Study of ASP388B Given by Itself and With Standard Therapies in Participants With Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT07730021",
+          "hints": [
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT02775435",
+          "title": "A Study of Carboplatin-Paclitaxel/Nab-Paclitaxel Chemotherapy With or Without Pembrolizumab (MK-3475) in Adults With First Line Metastatic Squamous Non-small Cell Lung Cancer (MK-3475-407/KEYNOTE-407)",
+          "url": "https://clinicaltrials.gov/study/NCT02775435",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT06840782",
+          "title": "First-line Immunotherapy-based Standard of Care and Local Ablative Treatments for Oligometastatic Non-small Cell Lung Cancer Patients.",
+          "url": "https://clinicaltrials.gov/study/NCT06840782",
+          "hints": [
+            "1L"
+          ]
+        },
+        {
+          "id": "NCT06875310",
+          "title": "A Study of Adagrasib Plus Pembrolizumab Plus Chemotherapy vs. Placebo Plus Pembrolizumab Plus Chemotherapy in Participants With Previously Untreated Non-squamous Non-small Cell Lung Cancer With KRAS G12C Mutation (KRYSTAL-4)",
+          "url": "https://clinicaltrials.gov/study/NCT06875310",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT04253964",
+          "title": "Pilot Study of Performance Status 2 vs. Performance Status 0-1 Non-small Cell Lung Cancer Patients Treated With Chemo/Immunotherapy",
+          "url": "https://clinicaltrials.gov/study/NCT04253964",
+          "hints": [
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT03950674",
+          "title": "Study of Pemetrexed+Platinum Chemotherapy With or Without Pembrolizumab (MK-3475) in Participants With First Line Metastatic Nonsquamous Non-small Cell Lung Cancer (MK-3475-189/KEYNOTE-189)-Japan Extension Study",
+          "url": "https://clinicaltrials.gov/study/NCT03950674",
+          "hints": [
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT05048797",
+          "title": "A Study to Investigate the Efficacy and Safety of Trastuzumab Deruxtecan as the First Treatment Option for Unresectable, Locally Advanced/Metastatic Non-Small Cell Lung Cancer With HER2 Mutations",
+          "url": "https://clinicaltrials.gov/study/NCT05048797",
+          "hints": [
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT03774732",
+          "title": "PD-1 Inhibitor and Chemotherapy With Concurrent Irradiation at Varied Tumour Sites in Advanced Non-small Cell Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT03774732",
+          "hints": [
+            "Escamoso",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab"
+          ]
+        },
+        {
+          "id": "NCT06384352",
+          "title": "Safety,Tolerability, Pharmacokinetics, and Efficacy of YL211 in Patients With Advanced Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT06384352",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT06726265",
+          "title": "Study of Eftilagimod Alfa (Efti) in Combination With Pembrolizumab and Chemotherapy Versus Placebo in Combination With Pembrolizumab and Chemotherapy in Participants With Metastatic Non-Small Cell Lung Cancer (NSCLC) (TACTI-004)",
+          "url": "https://clinicaltrials.gov/study/NCT06726265",
+          "hints": [
+            "Metástasis",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT04993677",
+          "title": "A Study of SEA-CD40 Given With Other Drugs in Cancers",
+          "url": "https://clinicaltrials.gov/study/NCT04993677",
+          "hints": [
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT07545486",
+          "title": "Ablative Therapy of Oligometastatic Tumor After Response to Conventional First Line Treatment",
+          "url": "https://clinicaltrials.gov/study/NCT07545486",
+          "hints": [
+            "Metástasis",
+            "1L",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT05502237",
+          "title": "Zimberelimab and Domvanalimab in Combination With Chemotherapy Versus Pembrolizumab With Chemotherapy in Patients With Untreated Metastatic Non-Small Cell Lung Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT05502237",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT03631199",
+          "title": "Study of Efficacy and Safety of Pembrolizumab Plus Platinum-based Doublet Chemotherapy With or Without Canakinumab in Previously Untreated Locally Advanced or Metastatic Non-squamous and Squamous NSCLC Subjects",
+          "url": "https://clinicaltrials.gov/study/NCT03631199",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT04389632",
+          "title": "A Study of Sigvotatug Vedotin in Advanced Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT04389632",
+          "hints": [
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT05984277",
+          "title": "A Global Study of Volrustomig (MEDI5752) Plus Chemotherapy Versus Pembrolizumab Plus Chemotherapy for Participants With Metastatic Non-small Cell Lung Cancer.",
+          "url": "https://clinicaltrials.gov/study/NCT05984277",
+          "hints": [
+            "Metástasis",
+            "PD-L1",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT06463665",
+          "title": "Efficacy & Safety of Olvimulogene Nanivacirepvec & Platinum-doublet + Physician's Choice of Immune Checkpoint Inhibitor Compared to Docetaxel in NSCL Cancer",
+          "url": "https://clinicaltrials.gov/study/NCT06463665",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT03485209",
+          "title": "Efficacy and Safety Study of Tisotumab Vedotin for Patients With Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT03485209",
+          "hints": [
+            "Pembrolizumab",
+            "Carboplatino",
+            "DOR"
+          ]
+        },
+        {
+          "id": "NCT04452214",
+          "title": "A Study of the Safety and Tolerance of CAN04 and Pembrolizumab in Combination With and Without Carboplatin and Pemetrexed in Subjects With Solid Tumors",
+          "url": "https://clinicaltrials.gov/study/NCT04452214",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "Pembrolizumab",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT05613413",
+          "title": "A Pilot Phase II Study of Maintenance Cabozantinib Plus Pembrolizumab for Patients With Metastatic Squamous Non-Small Cell Lung Cancer (sqNSCLC)",
+          "url": "https://clinicaltrials.gov/study/NCT05613413",
+          "hints": [
+            "Escamoso",
+            "Metástasis",
+            "1L",
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        },
+        {
+          "id": "NCT06312137",
+          "title": "A Study to Assess Efficacy and Safety of Pembrolizumab With or Without Sacituzumab Tirumotecan (MK- 2870) in Adult Participants With Resectable Non Small Cell Lung Cancer (NSCLC) Not Achieving Pathological Complete Response (pCR) (MK-2870-019)",
+          "url": "https://clinicaltrials.gov/study/NCT06312137",
+          "hints": [
+            "Pembrolizumab",
+            "Taxano",
+            "Carboplatino"
+          ]
+        }
+      ],
+      "calls": [
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies?query.term=%28NSCLC+OR+%22non-small+cell+lung%22%29+AND+squamous+AND+pembrolizumab+AND+%28carboplatin+OR+paclitaxel%29+AND+%28metastatic+OR+advanced%29&countTotal=true&pageSize=200&fields=NCTId%2CBriefTitle%2CBriefSummary%2CInterventionName%2CPrimaryOutcomeMeasure%2CSecondaryOutcomeMeasure",
+          "sha256": "358e4675a4959fb4772d531ebfeccea901e085f7d0a7eb35a5f496e13f6b578e"
+        }
+      ]
+    },
+    {
+      "source": "cBioPortal",
+      "query": "\\bNSCLC\\b|\\bLUSC\\b|lung squamous|non.small cell lung|squamous cell lung",
+      "total": 15,
+      "records": [
+        {
+          "id": "bm_nsclc_mskcc_2023",
+          "title": "Non-Small Cell Lung Cancer Brain Metastasis (MSK, Nat Commun 2023)",
+          "url": "https://www.cbioportal.org/study/summary?id=bm_nsclc_mskcc_2023",
+          "hints": []
+        },
+        {
+          "id": "lusc_tcga",
+          "title": "Lung Squamous Cell Carcinoma (TCGA, Firehose Legacy)",
+          "url": "https://www.cbioportal.org/study/summary?id=lusc_tcga",
+          "hints": [
+            "Escamoso"
+          ]
+        },
+        {
+          "id": "nsclc_mskcc_2015",
+          "title": "Non-Small Cell Lung Cancer (MSK, Science 2015)",
+          "url": "https://www.cbioportal.org/study/summary?id=nsclc_mskcc_2015",
+          "hints": []
+        },
+        {
+          "id": "nsclc_ctdx_msk_2022",
+          "title": "Metastatic Non-Small Cell Lung Cancer (MSK, Nature Medicine 2022)",
+          "url": "https://www.cbioportal.org/study/summary?id=nsclc_ctdx_msk_2022",
+          "hints": [
+            "Metástasis"
+          ]
+        },
+        {
+          "id": "nsclc_tcga_broad_2016",
+          "title": "Pan-Lung Cancer (TCGA, Nat Genet 2016)",
+          "url": "https://www.cbioportal.org/study/summary?id=nsclc_tcga_broad_2016",
+          "hints": []
+        },
+        {
+          "id": "nsclc_unito_2016",
+          "title": "Non-Small Cell Lung Cancer (University of Turin, Lung Cancer 2017)",
+          "url": "https://www.cbioportal.org/study/summary?id=nsclc_unito_2016",
+          "hints": []
+        },
+        {
+          "id": "nsclc_tracerx_2017",
+          "title": "Non-Small Cell Lung Cancer (TRACERx, NEJM & Nature 2017)",
+          "url": "https://www.cbioportal.org/study/summary?id=nsclc_tracerx_2017",
+          "hints": []
+        },
+        {
+          "id": "nsclc_pd1_msk_2018",
+          "title": "Non-Small Cell Lung Cancer (MSK, J Clin Oncol 2018)",
+          "url": "https://www.cbioportal.org/study/summary?id=nsclc_pd1_msk_2018",
+          "hints": []
+        },
+        {
+          "id": "nsclc_mskcc_2018",
+          "title": "Non-Small Cell Lung Cancer (MSK, Cancer Cell 2018)",
+          "url": "https://www.cbioportal.org/study/summary?id=nsclc_mskcc_2018",
+          "hints": []
+        },
+        {
+          "id": "lusc_tcga_gdc",
+          "title": "Lung Squamous Cell Carcinoma (TCGA GDC, 2025)",
+          "url": "https://www.cbioportal.org/study/summary?id=lusc_tcga_gdc",
+          "hints": [
+            "Escamoso"
+          ]
+        },
+        {
+          "id": "lusc_cptac_gdc",
+          "title": "Lung Squamous Cell Carcinoma (CPTAC GDC, 2025)",
+          "url": "https://www.cbioportal.org/study/summary?id=lusc_cptac_gdc",
+          "hints": [
+            "Escamoso"
+          ]
+        },
+        {
+          "id": "lusc_cptac_2021",
+          "title": "Lung Squamous Cell Carcinoma (CPTAC, Cell 2021)",
+          "url": "https://www.cbioportal.org/study/summary?id=lusc_cptac_2021",
+          "hints": [
+            "Escamoso"
+          ]
+        },
+        {
+          "id": "lusc_tcga_pub",
+          "title": "Lung Squamous Cell Carcinoma (TCGA, Nature 2012)",
+          "url": "https://www.cbioportal.org/study/summary?id=lusc_tcga_pub",
+          "hints": [
+            "Escamoso"
+          ]
+        },
+        {
+          "id": "alk_msk_2026",
+          "title": "Non-Small Cell Lung Cancer (MSK, 2026)",
+          "url": "https://www.cbioportal.org/study/summary?id=alk_msk_2026",
+          "hints": []
+        },
+        {
+          "id": "lusc_tcga_pan_can_atlas_2018",
+          "title": "Lung Squamous Cell Carcinoma (TCGA, PanCancer Atlas)",
+          "url": "https://www.cbioportal.org/study/summary?id=lusc_tcga_pan_can_atlas_2018",
+          "hints": [
+            "Escamoso"
+          ]
+        }
+      ],
+      "calls": [
+        {
+          "url": "https://www.cbioportal.org/api/studies?projection=SUMMARY&pageSize=10000",
+          "sha256": "7697a19a009f549d8b9561b925a248e723a4e5636bb834ddb55aff202c6307fb"
+        }
+      ]
+    }
+  ]
+}

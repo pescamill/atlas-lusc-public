@@ -14,6 +14,23 @@ npm run verify
 
 El comando `datos` descarga el [suplemento de Ravi y cols.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10181943/#associated-data) de unos 194 MiB y comprueba su SHA-256. Queda en `.local/`, fuera de Git. `verify` comprueba tipos, ejecuta las pruebas de datos, genera la web con `npm run build` y prueba la aplicación. El indicador `private` del paquete previene una publicación accidental en npm.
 
+## Motor de descubrimiento
+
+Con la captura incluida, los siguientes comandos consultan el índice y ejecutan las reglas de la web, sin conexiones externas.
+
+```sh
+npm run screen
+npm run screen -- DOR publicada
+npm run screen -- NCT03631199
+```
+
+Para producir un corte nuevo tras preparar el proyecto, ejecuta `npm run discover` y después `npm run verify`. El primer comando **sustituye la captura local**. Revisa los cambios, las fichas y las cifras de control antes de publicar. Las fuentes remotas pueden cambiar. La web busca dentro de una versión congelada y no tiene actualización automática.
+
+- [harvest.py](discovery/harvest.py) recupera hasta 500 referencias de PubMed por relevancia, hasta 200 ensayos y hasta 10.000 estudios del catálogo de cBioPortal. La búsqueda en este último filtra el nombre y el tipo de cáncer. El código conserva identificadores, títulos, URL, indicadores de texto y huellas. Los resúmenes y textos completos de las respuestas de las API se procesan en memoria.
+- [audit.py](discovery/audit.py) comprueba los identificadores y los desenlaces de cada ensayo. Busca DOR y variantes de «duration of response» en el título de las medidas de resultados. Comprueba estado, cifra y denominador. Lee los diccionarios clínicos, repite la [auditoría MSK](discovery/msk.py) y calcula la disponibilidad conjunta en SU2C. El programa se detiene si hay discrepancias de cobertura. Una captura sin su auditoría correspondiente bloquea la compilación.
+- [evidence.ts](src/evidence.ts) mantiene la revisión por fuente separada de la prioridad de lectura automática. El cribado de [screen.ts](src/screen.ts) no autoriza una fuente por coincidencia textual. Se requiere acceso, variables documentadas y un recuento verificado en la intersección. Las pruebas fijan controles de esta versión que se deben reevaluar en cada nueva revisión.
+- [discover.ts](src/discover.ts) permite cambiar la pregunta, buscar y marcar referencias, evaluar datos autorizados en la pestaña y exportar recuentos. La página solo guarda identificadores de las marcas y las entradas del cuaderno en el navegador.
+
 ## Cómo llega la evidencia a la web
 
 1. [trial.ts](src/trial.ts) contiene la transcripción de cifras agregadas de [Novello y cols.](https://doi.org/10.1200/JCO.22.01990), tabla A2 y figuras 1 y 2A. El visor genera sus propias representaciones.

@@ -38,7 +38,11 @@ try {
     await p.setViewportSize({ width, height });
     assert.equal(await p.locator("header").count(), 1);
     const overflows = await p.evaluate(() =>
-      [...document.querySelectorAll("nav,button,h1,h2,a,table,div:not(#feedback,#selection-status),p,ol,span,li,.panel")]
+      [
+        ...document.querySelectorAll(
+          "nav,button,h1,h2,a,table,div:not(#feedback,#selection-status),p,ol,span,li,.panel",
+        ),
+      ]
         .filter((el) => {
           const r = el.getBoundingClientRect();
           return (
@@ -60,6 +64,38 @@ try {
     for (const v of results.violations) issues.push([v.id, v.nodes.map((n) => n.target)]);
   }
   await p.goto(url);
+  await p.waitForSelector("#ready");
+  assert.match(await p.innerText("#ready"), /0 de 14/);
+  await audit();
+  for (const w of [320, 390, 768, 1024, 1440]) await screen("investigar", w);
+  await p.selectOption("#question", "coverage");
+  assert.match(await p.innerText("#ready"), /2 de 14/);
+  await p.check("#needtmb");
+  assert.match(await p.innerText("#ready"), /1 de 14/);
+  await p.uncheck("#needtmb");
+  await p.click("[data-mode=index]");
+  await p.fill("#words", "NCT03631199");
+  await p.click("[data-mark=NCT03631199]");
+  await p.check("#marked");
+  assert.match(await p.innerText("#hits"), /DOR publicada/);
+  await audit();
+  for (const w of [320, 390, 768, 1440]) await screen("buscar", w);
+  const [fileList] = await Promise.all([p.waitForEvent("download"), p.click("[data-engine=export]")]);
+  const exportText = await readFile(await fileList.path(), "utf8");
+  assert.match(exportText, /NCT03631199/);
+  assert.doesNotMatch(exportText, /NCT04956692/);
+  await p.click("[data-mode=file]");
+  await audit();
+  await p.click("[data-act=import]");
+  const synthetic =
+    "row_id,stage,tps_pct,line,regimen,smoking,response,dor_months,dor_event,tmb_available\n111,IV,0,1,407,,PR,30,0,1";
+  await p
+    .locator("#file")
+    .setInputFiles({ name: "fiction.csv", mimeType: "text/csv", buffer: Buffer.from(synthetic) });
+  await p.waitForSelector(".registry .tally");
+  assert.match(await p.innerText(".tally"), /Duración observada > 24 meses\s*1/);
+  await p.click("[data-act=forget]");
+  await p.click("nav [data-act=trial]");
   await p.waitForSelector(".response");
   assert.equal(await p.locator("input,textarea,form,iframe").count(), 0);
   await audit();

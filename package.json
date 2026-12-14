@@ -1,12 +1,14 @@
 {
   "name": "atlas-lusc-public",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "private": true,
   "type": "module",
   "engines": {
     "node": ">=22.18"
   },
   "scripts": {
+    "discover": "python3 -m discovery.harvest && python3 -m discovery.audit && npm run screen",
+    "screen": "node discovery/run.mjs",
     "datos": "python3 auditoria/su2c.py --download",
     "build": "node build.mjs",
     "check": "tsc --noEmit && biome lint --error-on-warnings src tests build.mjs",

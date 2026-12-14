@@ -16,7 +16,32 @@ if (
 ) {
   throw Error("Verificar los agregados antes de publicar.");
 }
-const define = { SU2C_SUMMARY: JSON.stringify(summary) };
+const index = JSON.parse(readFileSync("discovery/index.json", "utf8"));
+const checks = JSON.parse(readFileSync("discovery/checks.json", "utf8"));
+if (index.at !== checks.indexAt || checks.su2c.sha256 !== dataset.digest)
+  throw Error("Repetir la auditoría del índice.");
+const catalog = {
+  at: index.at,
+  runs: index.runs.map(({ source, query, total, records }) => ({
+    source,
+    query,
+    total,
+    records: records.map(({ id, url, title, hints }) => {
+      if (
+        !/^https:\/\/(pubmed\.ncbi\.nlm\.nih\.gov|clinicaltrials\.gov|www\.cbioportal\.org)\//.test(url)
+      )
+        throw Error("Enlace externo inesperado.");
+      return { id, url, title, hints };
+    }),
+  })),
+};
+const define = {
+  SU2C_SUMMARY: JSON.stringify(summary),
+  DISCOVERY_DATA: JSON.stringify({
+    index: catalog,
+    checks: { dictionaries: checks.dictionaries, trials: checks.trials },
+  }),
+};
 const bundle = await build({
   entryPoints: ["src/app.ts"],
   bundle: true,
@@ -28,7 +53,11 @@ const bundle = await build({
   define,
 });
 for (const input of Object.keys(bundle.metafile.inputs)) {
-  if (input !== "<define:SU2C_SUMMARY>" && !/^src\/[a-z]+\.ts$/.test(input))
+  if (
+    input !== "<define:DISCOVERY_DATA>" &&
+    input !== "<define:SU2C_SUMMARY>" &&
+    !/^src\/[a-z]+\.ts$/.test(input)
+  )
     throw Error(`Entrada no prevista · ${input}`);
 }
 const code = bundle.outputFiles[0].text.replace(/<\/script/gi, "<\\/script");
@@ -39,14 +68,17 @@ const fonts = ["inter", "source-serif-4"].map((name) => {
   const license = readFileSync(`${base}/LICENSE`, "utf8");
   return `/* ${license} */\n@font-face{font-family:"${name}";font-weight:300 800;font-style:normal;font-display:swap;src:url(data:font/woff2;base64,${font}) format("woff2")}`;
 });
-const css = readFileSync("src/app.css", "utf8") + readFileSync("src/visor.css", "utf8");
+const css =
+  readFileSync("src/app.css", "utf8") +
+  readFileSync("src/visor.css", "utf8") +
+  readFileSync("src/discover.css", "utf8");
 const title = "Investigación en cáncer pulmonar escamoso";
 const page = `<!doctype html>
 <html lang="es"><head><meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-${hash}'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta name="description" content="Explora KEYNOTE-407 y SU2C-MARK, compara resultados por PD-L1 y guarda tus análisis en el navegador.">
+<meta name="description" content="Busca cohortes, verifica su viabilidad e investiga respuestas excepcionales en cáncer pulmonar escamoso metastásico con PD-L1 negativo.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23006e65' rx='10'/%3E%3Cpath fill='white' d='M18 8Q9 9 6 29Q6 35 18 29ZM22 8Q31 9 34 29Q34 35 22 29Z'/%3E%3C/svg%3E">
 <title>ATLAS LUSC · ${title}</title>
 <style>${fonts.join("\n")}\n${css}</style>

@@ -1,0 +1,1651 @@
+{
+  "indexAt": "2026-12-14T21:10:12+00:00",
+  "su2c": {
+    "sha256": "7d99a326b06859d6d0c8b0ff6eeef9aee62cdc214af366d04f7f5ff6f6f666d9",
+    "squamous": {
+      "n": 77,
+      "tps": 38,
+      "tmb": 57,
+      "both": 30,
+      "evaluableWithTmb": 57,
+      "evaluable": 73,
+      "responders": 31
+    },
+    "initialIV": {
+      "n": 29,
+      "tps": 16,
+      "tmb": 20,
+      "both": 12,
+      "evaluableWithTmb": 20,
+      "evaluable": 28,
+      "responders": 14
+    }
+  },
+  "msk": [
+    {
+      "study": "nsclc_pd1_msk_2018",
+      "people": 240,
+      "field": "ONCOTREE_CODE",
+      "squamous": 34,
+      "oncotree_lusc": 34,
+      "oncotree_luad": 186,
+      "discordant_binary_histology": null,
+      "score_field": "PDL1_SCORE",
+      "squamous_pdl1_known": 12,
+      "squamous_pdl1_lt1": 4,
+      "eligible_for_primary": false,
+      "fingerprints": {
+        "SAMPLE": "ad910bb1bdba00879889f1bc8ae5bdbe69666d17fb14b2aed155da79f0866359"
+      }
+    },
+    {
+      "study": "nsclc_mskcc_2018",
+      "people": 75,
+      "field": "HISTOLOGY",
+      "squamous": 16,
+      "oncotree_lusc": 0,
+      "oncotree_luad": 75,
+      "discordant_binary_histology": 16,
+      "score_field": "PDL1_EXP",
+      "squamous_pdl1_known": 15,
+      "squamous_pdl1_lt1": 4,
+      "eligible_for_primary": false,
+      "fingerprints": {
+        "SAMPLE": "b4d5b396ac98a478149393a9ecbaab745ae6f697ad13649351480d3d435843ea",
+        "PATIENT": "7836899f66466cea708b6a053137ec415378f0611d011afb305865651c5c2203"
+      }
+    }
+  ],
+  "trials": {
+    "NCT05751187": {
+      "sharing": null,
+      "updated": "2026-03-11",
+      "dor": []
+    },
+    "NCT04698681": {
+      "sharing": null,
+      "updated": "2023-03-13",
+      "dor": []
+    },
+    "NCT05687266": {
+      "sharing": "YES",
+      "updated": "2026-10-09",
+      "dor": []
+    },
+    "NCT06045767": {
+      "sharing": null,
+      "updated": "2024-06-03",
+      "dor": []
+    },
+    "NCT04216316": {
+      "sharing": "YES",
+      "updated": "2026-11-18",
+      "dor": []
+    },
+    "NCT05258279": {
+      "sharing": "NO",
+      "updated": "2026-07-29",
+      "dor": []
+    },
+    "NCT04736173": {
+      "sharing": "YES",
+      "updated": "2026-10-19",
+      "dor": []
+    },
+    "NCT07715396": {
+      "sharing": "NO",
+      "updated": "2026-12-10",
+      "dor": []
+    },
+    "NCT06896890": {
+      "sharing": "UNDECIDED",
+      "updated": "2025-03-26",
+      "dor": []
+    },
+    "NCT03976323": {
+      "sharing": "YES",
+      "updated": "2026-09-28",
+      "dor": []
+    },
+    "NCT06899126": {
+      "sharing": "YES",
+      "updated": "2026-11-18",
+      "dor": []
+    },
+    "NCT04060342": {
+      "sharing": "NO",
+      "updated": "2022-08-18",
+      "dor": []
+    },
+    "NCT05691829": {
+      "sharing": "YES",
+      "updated": "2025-07-29",
+      "dor": []
+    },
+    "NCT02710396": {
+      "sharing": "NO",
+      "updated": "2023-07-24",
+      "dor": []
+    },
+    "NCT06047379": {
+      "sharing": null,
+      "updated": "2026-12-02",
+      "dor": []
+    },
+    "NCT04717375": {
+      "sharing": "YES",
+      "updated": "2026-09-29",
+      "dor": [
+        {
+          "status": "POSTED",
+          "participants": {
+            "Part 2: Sub-Part 2A: Stage 1 Cohort C1: SAR444881 10 mg/kg + Cetuximab": 1,
+            "Part 2: Sub-Part 2A: Stage 1 Cohort E1: SAR444881 10 mg/kg + Cetuximab": 0,
+            "Part 2: Sub-Part 2B: Stage 1 Cohort D1: SAR444881 10 mg/kg": 0
+          },
+          "numeric": false,
+          "period": "From first dose of study treatment administration (Day 1) up to maximum exposure of study treatment, i.e., approximately 36 weeks for Cohort C1, 25 weeks for Cohort E1 and 33 weeks for Cohort D1"
+        }
+      ]
+    },
+    "NCT07889232": {
+      "sharing": "NO",
+      "updated": "2026-12-14",
+      "dor": []
+    },
+    "NCT04332367": {
+      "sharing": "NO",
+      "updated": "2026-11-06",
+      "dor": []
+    },
+    "NCT04547504": {
+      "sharing": "YES",
+      "updated": "2025-09-17",
+      "dor": []
+    },
+    "NCT07877584": {
+      "sharing": "UNDECIDED",
+      "updated": "2026-10-16",
+      "dor": []
+    },
+    "NCT05469178": {
+      "sharing": "NO",
+      "updated": "2025-10-29",
+      "dor": []
+    },
+    "NCT06151574": {
+      "sharing": "YES",
+      "updated": "2026-10-01",
+      "dor": []
+    },
+    "NCT07915037": {
+      "sharing": "UNDECIDED",
+      "updated": "2026-11-04",
+      "dor": []
+    },
+    "NCT03515837": {
+      "sharing": "YES",
+      "updated": "2024-11-22",
+      "dor": [
+        {
+          "status": "POSTED",
+          "participants": {
+            "Pembro + Pemetrexed + Chemo": 245,
+            "Placebo + Pemetrexed + Chemo": 246
+          },
+          "numeric": true,
+          "period": "Up to ~51 months"
+        }
+      ]
+    },
+    "NCT07020221": {
+      "sharing": "NO",
+      "updated": "2026-11-25",
+      "dor": []
+    },
+    "NCT06028633": {
+      "sharing": "NO",
+      "updated": "2023-09-13",
+      "dor": []
+    },
+    "NCT03918278": {
+      "sharing": "YES",
+      "updated": "2025-06-25",
+      "dor": []
+    },
+    "NCT04194944": {
+      "sharing": "YES",
+      "updated": "2026-10-21",
+      "dor": [
+        {
+          "status": "POSTED",
+          "participants": {
+            "Selpercatinib (TRT A)": 108,
+            "Pemetrexed and Platinum With Pembrolizumab (TRT B)": 54
+          },
+          "numeric": true,
+          "period": "Date of CR or PR to Date of Disease Progression or Death Due to Any Cause Up to 31 Months"
+        },
+        {
+          "status": "POSTED",
+          "participants": {
+            "Selpercatinib (TRT A)": 133,
+            "Pemetrexed and Platinum With or Without Pembrolizumab (TRT B)": 64
+          },
+          "numeric": true,
+          "period": "Date of CR or PR to Date of Disease Progression or Death Due to Any Cause Up to 31 Months"
+        },
+        {
+          "status": "POSTED",
+          "participants": {
+            "Selpercatinib (TRT A)": 17,
+            "Pemetrexed and Platinum With Pembrolizumab (TRT B)": 12
+          },
+          "numeric": false,
+          "period": "Date of Intracranial CR or PR to Date of CNS Progression or Death Due to Any Cause Up to 31 Months"
+        },
+        {
+          "status": "POSTED",
+          "participants": {
+            "Selpercatinib (TRT A)": 21,
+            "Pemetrexed and Platinum With or Without Pembrolizumab (TRT B)": 13
+          },
+          "numeric": true,
+          "period": "Date of Intracranial CR or PR to Date of CNS Progression or Death Due to Any Cause Up to 31 Months"
+        },
+        {
+          "status": "NOT_POSTED",
+          "participants": {},
+          "numeric": false,
+          "period": "Date of Intracranial CR or PR to Date of CNS Progression or Death Due to Any Cause Up to 31 Months"
+        },
+        {
+          "status": "NOT_POSTED",
+          "participants": {},
+          "numeric": false,
+          "period": "Date of Intracranial CR or PR to Date of CNS Progression or Death Due to Any Cause Up to 31 Months"
+        }
+      ]
+    },
+    "NCT07318883": {
+      "sharing": "NO",
+      "updated": "2026-01-06",
+      "dor": []
+    },
+    "NCT04967417": {
+      "sharing": "NO",
+      "updated": "2025-05-09",
+      "dor": [
+        {
+          "status": "POSTED",
+          "participants": {
+            "Non-squamous Cell Carcinoma": 11,
+            "Squamous Cell Carcinoma": 0
+          },
+          "numeric": true,
+          "period": "Up to 30 months."
+        }
+      ]
+    },
+    "NCT07090499": {
+      "sharing": "NO",
+      "updated": "2026-12-11",
+      "dor": []
+    },
+    "NCT07486817": {
+      "sharing": "NO",
+      "updated": "2026-12-03",
+      "dor": []
+    },
+    "NCT05775289": {
+      "sharing": "YES",
+      "updated": "2026-07-20",
+      "dor": [
+        {
+          "status": "POSTED",
+          "participants": {
+            "Pembro + Chemotherapy": 42,
+            "Tobe + Chemotherapy": 37
+          },
+          "numeric": false,
+          "period": "From the first occurrence of a confirmed objective response to disease progression or death from any cause (whichever occurs first) (up to approximately 15 months)"
+        }
+      ]
+    },
+    "NCT03396445": {
+      "sharing": "YES",
+      "updated": "2025-11-05",
+      "dor": []
+    },
+    "NCT06731907": {
+      "sharing": "YES",
+      "updated": "2026-10-16",
+      "dor": []
+    },
+    "NCT05555732": {
+      "sharing": "YES",
+      "updated": "2026-11-10",
+      "dor": []
+    },
+    "NCT05107674": {
+      "sharing": "NO",
+      "updated": "2026-12-10",
+      "dor": []
+    },
+    "NCT03823625": {
+      "sharing": "UNDECIDED",
+      "updated": "2020-03-25",
+      "dor": []
+    },
+    "NCT02220894": {
+      "sharing": "YES",
+      "updated": "2026-06-25",
+      "dor": []
+    },
+    "NCT07777822": {
+      "sharing": null,
+      "updated": "2026-12-02",
+      "dor": []
+    },
+    "NCT06754644": {
+      "sharing": null,
+      "updated": "2025-06-10",
+      "dor": []
+    },
+    "NCT04581824": {
+      "sharing": "YES",
+      "updated": "2025-08-08",
+      "dor": []
+    },
+    "NCT07061379": {
+      "sharing": "UNDECIDED",
+      "updated": "2025-09-03",
+      "dor": []
+    },
+    "NCT06772623": {
+      "sharing": "YES",
+      "updated": "2026-11-24",
+      "dor": []
+    },
+    "NCT07098988": {
+      "sharing": "NO",
+      "updated": "2026-12-03",
+      "dor": []
+    },
+    "NCT04153734": {
+      "sharing": "NO",
+      "updated": "2019-11-06",
+      "dor": []
+    },
+    "NCT06788912": {
+      "sharing": "YES",
+      "updated": "2026-11-30",
+      "dor": []
+    },
+    "NCT03645928": {
+      "sharing": null,
+      "updated": "2026-05-15",
+      "dor": []
+    },
+    "NCT06422143": {
+      "sharing": "YES",
+      "updated": "2026-11-27",
+      "dor": []
+    },
+    "NCT05226598": {
+      "sharing": "YES",
+      "updated": "2026-09-11",
+      "dor": [
+        {
+          "status": "POSTED",
+          "participants": {
+            "MK-7684A + Chemotherapy": 0,
+            "Pembrolizumab + Chemotherapy": 0
+          },
+          "numeric": false,
+          "period": "Up to approximately 29 months"
+        }
+      ]
+    },
+    "NCT03875092": {
+      "sharing": "YES",
+      "updated": "2024-10-01",
+      "dor": [
+        {
+          "status": "POSTED",
+          "participants": {
+            "Pembrolizumab + Chemotherapy": 65,
+            "Chemotherapy": 60
+          },
+          "numeric": true,
+          "period": "Up to approximately 30 months"
+        }
+      ]
+    },
+    "NCT06032052": {
+      "sharing": "YES",
+      "updated": "2024-03-15",
+      "dor": []
+    },
+    "NCT06793215": {
+      "sharing": "YES",
+      "updated": "2026-12-07",
+      "dor": []
+    },
+    "NCT06212752": {
+      "sharing": "YES",
+      "updated": "2026-08-26",
+      "dor": [
+        {
+          "status": "NOT_POSTED",
+          "participants": {},
+          "numeric": false,
+          "period": "Up to ~59 months"
+        }
+      ]
+    },
+    "NCT04094909": {
+      "sharing": "NO",
+      "updated": "2020-02-07",
+      "dor": []
+    },
+    "NCT06561685": {
+      "sharing": "NO",
+      "updated": "2026-11-10",
+      "dor": []
+    },
+    "NCT02578680": {
+      "sharing": "YES",
+      "updated": "2024-09-20",
+      "dor": [
+        {
+          "status": "POSTED",
+          "participants": {
+            "Pembrolizumab+Pemetrexed+Platinum Chemotherapy Followed by Pembrolizumab+Pemetrexed": 195,
+            "Control": 39
+          },
+          "numeric": true,
+          "period": "Up to approximately 21 months"
+        }
+      ]
+    },
+    "NCT06246110": {
+      "sharing": null,
+      "updated": "2026-05-28",
+      "dor": []
+    },
+    "NCT05298423": {
+      "sharing": "YES",
+      "updated": "2026-08-28",
+      "dor": []
+    },
+    "NCT04956692": {
+      "sharing": "YES",
+      "updated": "2026-10-07",
+      "dor": [
+        {
+          "status": "NOT_POSTED",
+          "participants": {},
+          "numeric": false,
+          "period": "Up to approximately 5 years"
+        }
+      ]
+    },
+    "NCT05937906": {
+      "sharing": null,
+      "updated": "2026-07-09",
+      "dor": []
+    },
+    "NCT05722015": {
+      "sharing": "YES",
+      "updated": "2026-08-26",
+      "dor": [
+        {
+          "status": "NOT_POSTED",
+          "participants": {},
+          "numeric": false,
+          "period": "Up to approximately 28 months"
+        }
+      ]
+    },
+    "NCT02376699": {
+      "sharing": null,
+      "updated": "2023-05-01",
+      "dor": []
+    },
+    "NCT03793179": {
+      "sharing": "YES",
+      "updated": "2026-12-14",
+      "dor": []
+    },
+    "NCT05144698": {
+      "sharing": "NO",
+      "updated": "2025-05-14",
+      "dor": []
+    },
+    "NCT07744698": {
+      "sharing": "UNDECIDED",
+      "updated": "2026-08-04",
+      "dor": []
+    },
+    "NCT07122687": {
+      "sharing": null,
+      "updated": "2026-07-27",
+      "dor": []
+    },
+    "NCT05255302": {
+      "sharing": "YES",
+      "updated": "2025-04-01",
+      "dor": []
+    },
+    "NCT06939595": {
+      "sharing": null,
+      "updated": "2026-11-19",
+      "dor": []
+    },
+    "NCT03329950": {
+      "sharing": null,
+      "updated": "2024-03-28",
+      "dor": []
+    },
+    "NCT06008093": {
+      "sharing": "YES",
+      "updated": "2026-11-02",
+      "dor": []
+    },
+    "NCT04267848": {
+      "sharing": "YES",
+      "updated": "2026-12-14",
+      "dor": []
+    },
+    "NCT02142738": {
+      "sharing": "YES",
+      "updated": "2022-06-13",
+      "dor": []
+    },
+    "NCT06692738": {
+      "sharing": "YES",
+      "updated": "2026-12-07",
+      "dor": []
+    },
+    "NCT03564691": {
+      "sharing": "YES",
+      "updated": "2025-10-07",
+      "dor": []
+    },
+    "NCT06627647": {
+      "sharing": "YES",
+      "updated": "2026-10-28",
+      "dor": []
+    },
+    "NCT02439450": {
+      "sharing": null,
+      "updated": "2023-09-21",
+      "dor": []
+    },
+    "NCT05791097": {
+      "sharing": "YES",
+      "updated": "2023-07-24",
+      "dor": []
+    },
+    "NCT07756645": {
+      "sharing": "YES",
+      "updated": "2026-10-20",
+      "dor": []
+    },
+    "NCT07073183": {
+      "sharing": "NO",
+      "updated": "2026-11-02",
+      "dor": []
+    },
+    "NCT07392073": {
+      "sharing": null,
+      "updated": "2026-02-06",
+      "dor": []
+    },
+    "NCT04524689": {
+      "sharing": "YES",
+      "updated": "2025-10-29",
+      "dor": [
+        {
+          "status": "POSTED",
+          "participants": {
+            "Tusamitamab Ravtansine 150 mg/m^2 + Pembrolizumab": 11,
+            "Tusamitamab Ravtansine 170 mg/m^2 + Pembrolizumab": 0,
+            "Tusamitamab Ravtansine 150 mg/m^2 + Pembrolizumab + Cisplatin/Carboplatin": 4,
+            "Tusamitamab Ravtansine 170 mg/m^2 + Pembrolizumab + Cisplatin/Carboplatin": 0,
+            "Tusamitamab Ravtansine 150 mg/m^2 + Pembrolizumab + Cisplatin/Carboplatin + Pemetrexed": 13,
+            "Tusamitamab Ravtansine 170 mg/m^2 + Pembrolizumab + Cisplatin/Carboplatin + Pemetrexed": 2
+          },
+          "numeric": true,
+          "period": "Tumor assessments performed at baseline, then every 6 weeks for first 24 weeks, and every 9 weeks thereafter, approximately 158.4 weeks (doublet), 113 weeks (triplet), and 139.9 weeks (quadruplet)"
+        }
+      ]
+    },
+    "NCT06253871": {
+      "sharing": "NO",
+      "updated": "2026-11-17",
+      "dor": []
+    },
+    "NCT03976362": {
+      "sharing": "YES",
+      "updated": "2026-02-25",
+      "dor": []
+    },
+    "NCT03559049": {
+      "sharing": null,
+      "updated": "2026-02-12",
+      "dor": []
+    },
+    "NCT06236438": {
+      "sharing": "YES",
+      "updated": "2026-10-19",
+      "dor": []
+    },
+    "NCT04165070": {
+      "sharing": "YES",
+      "updated": "2026-12-07",
+      "dor": []
+    },
+    "NCT06364917": {
+      "sharing": null,
+      "updated": "2026-06-15",
+      "dor": []
+    },
+    "NCT07845786": {
+      "sharing": "NO",
+      "updated": "2026-11-12",
+      "dor": []
+    },
+    "NCT06711900": {
+      "sharing": null,
+      "updated": "2026-07-08",
+      "dor": []
+    },
+    "NCT07285434": {
+      "sharing": "YES",
+      "updated": "2025-12-16",
+      "dor": []
+    },
+    "NCT07178795": {
+      "sharing": null,
+      "updated": "2025-11-17",
+      "dor": []
+    },
+    "NCT05222087": {
+      "sharing": "NO",
+      "updated": "2024-08-15",
+      "dor": []
+    },
+    "NCT07360132": {
+      "sharing": "UNDECIDED",
+      "updated": "2026-01-22",
+      "dor": []
+    },
+    "NCT06348199": {
+      "sharing": null,
+      "updated": "2026-10-26",
+      "dor": []
+    },
+    "NCT05098132": {
+      "sharing": "NO",
+      "updated": "2026-10-29",
+      "dor": []
+    },
+    "NCT06847334": {
+      "sharing": "NO",
+      "updated": "2025-02-26",
+      "dor": []
+    },
+    "NCT07524257": {
+      "sharing": "YES",
+      "updated": "2026-06-22",
+      "dor": []
+    },
+    "NCT03850444": {
+      "sharing": "YES",
+      "updated": "2023-09-18",
+      "dor": []
+    },
+    "NCT02591615": {
+      "sharing": "NO",
+      "updated": "2022-12-28",
+      "dor": []
+    },
+    "NCT04297605": {
+      "sharing": "UNDECIDED",
+      "updated": "2026-06-04",
+      "dor": []
+    },
+    "NCT04619797": {
+      "sharing": "YES",
+      "updated": "2026-06-03",
+      "dor": [
+        {
+          "status": "POSTED",
+          "participants": {
+            "Placebo + Pembrolizumab + Chemotherapy": 154,
+            "Tiragolumab + Atezolizumab + Chemotherapy": 135
+          },
+          "numeric": true,
+          "period": "Up to approximately 40 months"
+        }
+      ]
+    },
+    "NCT06311721": {
+      "sharing": "YES",
+      "updated": "2026-12-10",
+      "dor": []
+    },
+    "NCT06731413": {
+      "sharing": "NO",
+      "updated": "2026-06-02",
+      "dor": []
+    },
+    "NCT05403554": {
+      "sharing": "NO",
+      "updated": "2024-10-29",
+      "dor": []
+    },
+    "NCT04198766": {
+      "sharing": "NO",
+      "updated": "2026-12-02",
+      "dor": []
+    },
+    "NCT04222972": {
+      "sharing": "YES",
+      "updated": "2026-03-05",
+      "dor": [
+        {
+          "status": "POSTED",
+          "participants": {
+            "Arm A: Treatment Period- SOC": 47,
+            "Arm B: Treatment Period- Pralsetinib": 72
+          },
+          "numeric": true,
+          "period": "Up to approximately 50 months"
+        }
+      ]
+    },
+    "NCT04265534": {
+      "sharing": "NO",
+      "updated": "2022-09-21",
+      "dor": []
+    },
+    "NCT03846310": {
+      "sharing": "YES",
+      "updated": "2024-12-09",
+      "dor": []
+    },
+    "NCT06687369": {
+      "sharing": null,
+      "updated": "2026-09-10",
+      "dor": []
+    },
+    "NCT06159790": {
+      "sharing": "NO",
+      "updated": "2026-04-09",
+      "dor": []
+    },
+    "NCT07221474": {
+      "sharing": "YES",
+      "updated": "2026-11-12",
+      "dor": []
+    },
+    "NCT07730021": {
+      "sharing": "YES",
+      "updated": "2026-11-16",
+      "dor": []
+    },
+    "NCT02775435": {
+      "sharing": "YES",
+      "updated": "2024-10-08",
+      "dor": [
+        {
+          "status": "POSTED",
+          "participants": {
+            "Pembrolizumab + Chemotherapy Combo": 161,
+            "Placebo + Chemotherapy": 108
+          },
+          "numeric": true,
+          "period": "Up to approximately 19 months"
+        }
+      ]
+    },
+    "NCT06840782": {
+      "sharing": "NO",
+      "updated": "2026-11-05",
+      "dor": []
+    },
+    "NCT06875310": {
+      "sharing": "YES",
+      "updated": "2026-11-17",
+      "dor": []
+    },
+    "NCT04253964": {
+      "sharing": "NO",
+      "updated": "2026-09-25",
+      "dor": []
+    },
+    "NCT03950674": {
+      "sharing": "YES",
+      "updated": "2024-06-10",
+      "dor": [
+        {
+          "status": "POSTED",
+          "participants": {
+            "Pembrolizumab With Pemetrexed and Platinum Chemotherapy Followed by Pembrolizumab and Pemetrexed": 14,
+            "Placebo With Pemetrexed and Platinum Chemotherapy Followed by Placebo and Pemetrexed": 5
+          },
+          "numeric": true,
+          "period": "Up to approximately 31 months"
+        }
+      ]
+    },
+    "NCT05048797": {
+      "sharing": "YES",
+      "updated": "2026-10-21",
+      "dor": []
+    },
+    "NCT03774732": {
+      "sharing": null,
+      "updated": "2026-02-25",
+      "dor": []
+    },
+    "NCT06384352": {
+      "sharing": null,
+      "updated": "2026-12-14",
+      "dor": []
+    },
+    "NCT06726265": {
+      "sharing": null,
+      "updated": "2026-12-14",
+      "dor": []
+    },
+    "NCT04993677": {
+      "sharing": "NO",
+      "updated": "2025-05-11",
+      "dor": [
+        {
+          "status": "POSTED",
+          "participants": {
+            "Cohort 1: Relapsed/Refractory Melanoma": 0,
+            "Cohort 2: Uveal Melanoma": 2,
+            "Cohort 4: NSCLC, PD-L1 1-49%": 4,
+            "Cohort 5: NSCLC, PD-L1 < 1%": 2
+          },
+          "numeric": true,
+          "period": "From the first documentation of CR or PR to PD or death due to any cause or censoring, whichever occurred first (maximum up to 11.1 months)"
+        }
+      ]
+    },
+    "NCT07545486": {
+      "sharing": "UNDECIDED",
+      "updated": "2026-04-22",
+      "dor": []
+    },
+    "NCT05502237": {
+      "sharing": "NO",
+      "updated": "2026-01-30",
+      "dor": []
+    },
+    "NCT03631199": {
+      "sharing": "YES",
+      "updated": "2026-06-17",
+      "dor": [
+        {
+          "status": "POSTED",
+          "participants": {
+            "Part 1: Cohort A": 2,
+            "Part 1: Cohort B": 8,
+            "Part 1: Cohort C": 4
+          },
+          "numeric": true,
+          "period": "Up to approximately 25 months"
+        },
+        {
+          "status": "POSTED",
+          "participants": {
+            "Part 2: Canakinumab+Pembro+CTx": 146,
+            "Part 2: Placebo+Pembro+CTx": 147
+          },
+          "numeric": true,
+          "period": "Up to approximately 26 months"
+        }
+      ]
+    },
+    "NCT04389632": {
+      "sharing": "NO",
+      "updated": "2026-07-06",
+      "dor": []
+    },
+    "NCT05984277": {
+      "sharing": "YES",
+      "updated": "2026-10-09",
+      "dor": []
+    },
+    "NCT06463665": {
+      "sharing": "NO",
+      "updated": "2026-06-04",
+      "dor": []
+    },
+    "NCT03485209": {
+      "sharing": "YES",
+      "updated": "2026-07-22",
+      "dor": []
+    },
+    "NCT04452214": {
+      "sharing": "NO",
+      "updated": "2023-07-14",
+      "dor": []
+    },
+    "NCT05613413": {
+      "sharing": null,
+      "updated": "2026-01-08",
+      "dor": []
+    },
+    "NCT06312137": {
+      "sharing": "YES",
+      "updated": "2026-11-27",
+      "dor": []
+    }
+  },
+  "dictionaries": {
+    "alk_msk_2026": [
+      "CANCER_TYPE",
+      "CANCER_TYPE_DETAILED",
+      "CURRENT_AGE_DEID",
+      "CVR_TMB_COHORT_PERCENTILE",
+      "CVR_TMB_SCORE",
+      "CVR_TMB_TT_COHORT_PERCENTILE",
+      "ETHNICITY",
+      "FRACTION_GENOME_ALTERED",
+      "GENDER",
+      "GENE_PANEL",
+      "METASTATIC_SITE",
+      "MSI_SCORE",
+      "MSI_TYPE",
+      "MUTATION_COUNT",
+      "ONCOTREE_CODE",
+      "OS_MONTHS",
+      "OS_STATUS",
+      "PRIMARY_SITE",
+      "RACE",
+      "SAMPLE_CLASS",
+      "SAMPLE_COUNT",
+      "SAMPLE_COVERAGE",
+      "SAMPLE_TYPE",
+      "SEX",
+      "SMOKING_PREDICTIONS_3_CLASSES",
+      "SOMATIC_STATUS",
+      "STAGE_HIGHEST_RECORDED",
+      "TUMOR_PURITY"
+    ],
+    "bm_nsclc_mskcc_2023": [
+      "BM_OCCURENCE",
+      "BM_TO_PRIMARY_DX",
+      "CANCER_TYPE",
+      "CANCER_TYPE_DETAILED",
+      "DIAMETER_RESECTED_BM_LESION_MM",
+      "FRACTION_GENOME_ALTERED",
+      "INTRACRANIAL_DISEASE_PROGRESSION",
+      "INTRACRANIAL_DISEASE_PROGRESSION_TYPE",
+      "KPS",
+      "LINES_OF_THERAPY_PRIOR_TO_BM_RESECTION",
+      "MSI_TYPE",
+      "MUTATION_COUNT",
+      "NSCLC_SUBTYPE",
+      "NUMBER_BMS_AT_DX",
+      "ONCOTREE_CODE",
+      "OS_MONTHS",
+      "OS_STATUS",
+      "PFS_MONTHS",
+      "PFS_STATUS",
+      "PRIOR_PCI",
+      "PRIOR_TKI",
+      "PRIOR_WBRT",
+      "SAMPLE_CLASS",
+      "SAMPLE_COUNT",
+      "SAMPLE_TYPE",
+      "SEX",
+      "SMOKING_STATUS",
+      "SOMATIC_STATUS",
+      "SYMPTOM_AT_BM_DIAGNOSIS",
+      "SYSTEMIC_THERAPY_PRIOR_TO_BM_RESECTION",
+      "TISSUE_SPECIMEN_TYPE",
+      "TMB_NONSYNONYMOUS",
+      "TREATMENT_PRIOR_TO_BM_RESECTION",
+      "TYPES_OF_SYMPTOMS"
+    ],
+    "lusc_cptac_2021": [
+      "AGE",
+      "CANCER_TYPE",
+      "CANCER_TYPE_DETAILED",
+      "CDKN2A_PATHWAY_ALTERATION_STATUS",
+      "CHANNEL",
+      "CIBERSORT_ABSOLUTESCORE",
+      "CIGARETTES_PER_DAY",
+      "CIMP_STATUS_METH",
+      "CIN",
+      "COUNTRY_OF_ORIGIN",
+      "DNP_COUNT",
+      "DNP_COUNT_GG_TO_TT_OR_CC_TO_AA",
+      "ESTIMATE_IMMUNESCORE",
+      "ESTIMATE_STROMALSCORE",
+      "ESTIMATE_TUMORPURITY",
+      "ETHNICITY",
+      "EXPERIMENT",
+      "FGFR3_TACC3_FUSION",
+      "IMMUNECLUSTER",
+      "MUTATION_COUNT",
+      "MUTATION_COUNT_EXCLUDINGINDELS",
+      "MUTATION_COUNT_EXCLUDING_SILENT",
+      "NMF_SUBTYPE",
+      "NMF_SUBTYPE_CORE",
+      "NMF_SUBTYPE_MEMBERSHIP_SCORE",
+      "ONCOTREE_CODE",
+      "PACK_YEARS_SMOKED",
+      "PATHOLOGY_BASED_HISTOLOGY_ASSESSMENT",
+      "PIK3CA_PATHWAY_ALTERATION_STATUS",
+      "SAMPLE_COUNT",
+      "SECONDHAND_SMOKE",
+      "SEX",
+      "SMOKING_HISTORY",
+      "SMOKING_SCORE",
+      "SMOKING_SCORE_CATEGORY",
+      "SMOKING_SIGNATURE_COUNT",
+      "SMOKING_SIGNATURE_FRACTION",
+      "SOMATIC_STATUS",
+      "STAGE",
+      "TCGA_PAN_CAN_IMMUNE_CLUSTERING",
+      "TCGA_RNA_CLUSTER",
+      "TMB_NONSYNONYMOUS",
+      "TOTAL_MUTATION_COUNT",
+      "TOTAL_MUTATION_COUNT_PER_MB",
+      "TSNET_PURITY",
+      "XCELL_IMMUNESCORE",
+      "XCELL_MICROENVIRONMENTSCORE",
+      "XCELL_STROMASCORE"
+    ],
+    "lusc_cptac_gdc": [
+      "AGE",
+      "CANCER_TYPE",
+      "CANCER_TYPE_DETAILED",
+      "CAUSE_OF_DEATH",
+      "DAYS_TO_BIRTH",
+      "DAYS_TO_COLLECTION",
+      "DAYS_TO_DEATH",
+      "DISEASE_TYPE",
+      "ETHNICITY",
+      "MUTATION_COUNT",
+      "ONCOTREE_CODE",
+      "OS_MONTHS",
+      "OS_STATUS",
+      "PRIMARY_DIAGNOSIS",
+      "PRIMARY_SITE",
+      "PRIMARY_SITE_PATIENT",
+      "PROJECT_ID",
+      "RACE",
+      "SAMPLE_COUNT",
+      "SEX",
+      "SPECIMEN_TYPE",
+      "TMB_NONSYNONYMOUS",
+      "VITAL_STATUS"
+    ],
+    "lusc_tcga": [
+      "AGE",
+      "AJCC_CLINICAL_TUMOR_STAGE",
+      "AJCC_METASTASIS_CLINICAL_CM",
+      "AJCC_METASTASIS_PATHOLOGIC_PM",
+      "AJCC_NODES_CLINICAL_CN",
+      "AJCC_NODES_CLINICAL_CT",
+      "AJCC_NODES_PATHOLOGIC_PN",
+      "AJCC_PATHOLOGIC_TUMOR_STAGE",
+      "AJCC_STAGING_EDITION",
+      "AJCC_TUMOR_PATHOLOGIC_PT",
+      "ALK_ANALYSIS_TYPE",
+      "ALK_TRANSLOCATION_STATUS",
+      "ALK_TRANSLOCATION_VARIANT",
+      "CANCER_TYPE",
+      "CANCER_TYPE_DETAILED",
+      "CARBON_MONOXIDE_DIFFUSION_DLCO",
+      "DAYS_TO_COLLECTION",
+      "DAYS_TO_INITIAL_PATHOLOGIC_DIAGNOSIS",
+      "DAYS_TO_PATIENT_PROGRESSION_FREE",
+      "DAYS_TO_SPECIMEN_COLLECTION",
+      "DAYS_TO_TUMOR_PROGRESSION",
+      "DFS_MONTHS",
+      "DFS_STATUS",
+      "DISEASE_CODE",
+      "ECOG_SCORE",
+      "ETHNICITY",
+      "EXTRANODAL_INVOLVEMENT",
+      "FEV1_FVC_RATIO_POSTBRONCHOLIATOR",
+      "FEV1_FVC_RATIO_PREBRONCHOLIATOR",
+      "FEV1_PERCENT_REF_POSTBRONCHOLIATOR",
+      "FEV1_PERCENT_REF_PREBRONCHOLIATOR",
+      "FORM_COMPLETION_DATE",
+      "FRACTION_GENOME_ALTERED",
+      "HISTOLOGICAL_DIAGNOSIS",
+      "HISTORY_IMMUNOLOGICAL_DISEASE",
+      "HISTORY_IMMUNOLOGICAL_DISEASE_OTHER",
+      "HISTORY_NEOADJUVANT_TRTYN",
+      "HISTORY_OTHER_MALIGNANCY",
+      "HISTORY_RELEVANT_INFECTIOUS_DX",
+      "HIV_STATUS",
+      "ICD_10",
+      "ICD_O_3_HISTOLOGY",
+      "ICD_O_3_SITE",
+      "INFORMED_CONSENT_VERIFIED",
+      "INITIAL_PATHOLOGIC_DX_YEAR",
+      "IS_FFPE",
+      "KARNOFSKY_PERFORMANCE_SCORE",
+      "KRAS_GENE_ANALYSIS_INDICATOR",
+      "KRAS_MUTATION",
+      "KRAS_MUTATION_IDENTIFIED_TYPE",
+      "LATERALITY",
+      "LOCATION_LUNG_PARENCHYMA",
+      "LONGEST_DIMENSION",
+      "METHOD_OF_INITIAL_SAMPLE_PROCUREMENT",
+      "METHOD_OF_INITIAL_SAMPLE_PROCUREMENT_OTHER",
+      "METHOD_OF_SAMPLE_PROCUREMENT",
+      "MUTATION_COUNT",
+      "MUTATION_STATUS",
+      "MUTATION_TYPE",
+      "NEW_TUMOR_EVENT_AFTER_INITIAL_TREATMENT",
+      "NUMBER_OF_LYMPHNODES_POSITIVE_BY_IHC",
+      "OCT_EMBEDDED",
+      "ONCOTREE_CODE",
+      "OS_MONTHS",
+      "OS_STATUS",
+      "OTHER_METHOD_OF_SAMPLE_PROCUREMENT",
+      "OTHER_PATIENT_ID",
+      "OTHER_SAMPLE_ID",
+      "PATHOLOGY_REPORT_FILE_NAME",
+      "PATHOLOGY_REPORT_UUID",
+      "PERFORMANCE_STATUS_TIMING",
+      "PHARMACEUTICAL_TX_ADJUVANT",
+      "POS_LYMPH_NODE_LOCATION",
+      "PRIMARY_SITE_OTHER",
+      "PRIMARY_SITE_PATIENT",
+      "PROJECT_CODE",
+      "PROSPECTIVE_COLLECTION",
+      "PULMONARY_FUNCTION_TEST_INDICATOR",
+      "RACE",
+      "RADIATION_TREATMENT_ADJUVANT",
+      "RESIDUAL_TUMOR",
+      "RETROSPECTIVE_COLLECTION",
+      "SAMPLE_COUNT",
+      "SAMPLE_INITIAL_WEIGHT",
+      "SAMPLE_TYPE",
+      "SAMPLE_TYPE_ID",
+      "SEX",
+      "SHORTEST_DIMENSION",
+      "SITE_OF_TUMOR_TISSUE",
+      "SMOKING_PACK_YEARS",
+      "SMOKING_YEAR_STARTED",
+      "SMOKING_YEAR_STOPPED",
+      "SOMATIC_STATUS",
+      "SPECIMEN_CURRENT_WEIGHT",
+      "SPECIMEN_FREEZING_METHOD",
+      "SPECIMEN_SECOND_LONGEST_DIMENSION",
+      "STAGE_OTHER",
+      "TARGETED_MOLECULAR_THERAPY",
+      "TIME_BETWEEN_CLAMPING_AND_FREEZING",
+      "TIME_BETWEEN_EXCISION_AND_FREEZING",
+      "TISSUE_SOURCE_SITE",
+      "TMB_NONSYNONYMOUS",
+      "TOBACCO_SMOKING_HISTORY_INDICATOR",
+      "TREATMENT_OUTCOME_FIRST_COURSE",
+      "TUMOR_STATUS",
+      "VIAL_NUMBER"
+    ],
+    "lusc_tcga_gdc": [
+      "AGE",
+      "AJCC_STAGING_EDITION",
+      "BIOPSY_SITE",
+      "CANCER_TYPE",
+      "CANCER_TYPE_DETAILED",
+      "DAYS_LAST_FOLLOWUP",
+      "DAYS_TO_BIRTH",
+      "DAYS_TO_DEATH",
+      "DFS_MONTHS",
+      "DFS_STATUS",
+      "DISEASE_TYPE",
+      "ETHNICITY",
+      "FRACTION_GENOME_ALTERED",
+      "ICD_10",
+      "IS_FFPE",
+      "MORPHOLOGY",
+      "MUTATION_COUNT",
+      "ONCOTREE_CODE",
+      "OS_MONTHS",
+      "OS_STATUS",
+      "OTHER_PATIENT_ID",
+      "OTHER_SAMPLE_ID",
+      "PATH_M_STAGE",
+      "PATH_N_STAGE",
+      "PATH_STAGE",
+      "PATH_T_STAGE",
+      "PRIMARY_DIAGNOSIS",
+      "PRIMARY_SITE_PATIENT",
+      "PRIOR_MALIGNANCY",
+      "PRIOR_TREATMENT",
+      "PROJECT_ID",
+      "PROJECT_NAME",
+      "PROJECT_STATE",
+      "RACE",
+      "SAMPLE_COUNT",
+      "SAMPLE_TYPE",
+      "SAMPLE_TYPE_ID",
+      "SEX",
+      "SMOKER_YEARS",
+      "SMOKING_PACK_YEARS",
+      "TMB_NONSYNONYMOUS",
+      "VITAL_STATUS",
+      "YEAR_OF_DIAGNOSIS"
+    ],
+    "lusc_tcga_pan_can_atlas_2018": [
+      "AGE",
+      "AJCC_PATHOLOGIC_TUMOR_STAGE",
+      "AJCC_STAGING_EDITION",
+      "ANEUPLOIDY_SCORE",
+      "BUFFA_HYPOXIA_SCORE",
+      "CANCER_TYPE",
+      "CANCER_TYPE_ACRONYM",
+      "CANCER_TYPE_DETAILED",
+      "DAYS_LAST_FOLLOWUP",
+      "DAYS_TO_BIRTH",
+      "DAYS_TO_INITIAL_PATHOLOGIC_DIAGNOSIS",
+      "DFS_MONTHS",
+      "DFS_STATUS",
+      "DSS_MONTHS",
+      "DSS_STATUS",
+      "ETHNICITY",
+      "FORM_COMPLETION_DATE",
+      "FRACTION_GENOME_ALTERED",
+      "GENETIC_ANCESTRY_LABEL",
+      "GRADE",
+      "HISTORY_NEOADJUVANT_TRTYN",
+      "ICD_10",
+      "ICD_O_3_HISTOLOGY",
+      "ICD_O_3_SITE",
+      "INFORMED_CONSENT_VERIFIED",
+      "IN_PANCANPATHWAYS_FREEZE",
+      "MSI_SCORE_MANTIS",
+      "MSI_SENSOR_SCORE",
+      "MUTATION_COUNT",
+      "NEW_TUMOR_EVENT_AFTER_INITIAL_TREATMENT",
+      "ONCOTREE_CODE",
+      "OS_MONTHS",
+      "OS_STATUS",
+      "OTHER_PATIENT_ID",
+      "PATH_M_STAGE",
+      "PATH_N_STAGE",
+      "PATH_T_STAGE",
+      "PERSON_NEOPLASM_CANCER_STATUS",
+      "PFS_MONTHS",
+      "PFS_STATUS",
+      "PRIMARY_LYMPH_NODE_PRESENTATION_ASSESSMENT",
+      "PRIOR_DX",
+      "RACE",
+      "RADIATION_THERAPY",
+      "RAGNUM_HYPOXIA_SCORE",
+      "SAMPLE_COUNT",
+      "SAMPLE_TYPE",
+      "SEX",
+      "SOMATIC_STATUS",
+      "SUBTYPE",
+      "TBL_SCORE",
+      "TISSUE_PROSPECTIVE_COLLECTION_INDICATOR",
+      "TISSUE_RETROSPECTIVE_COLLECTION_INDICATOR",
+      "TISSUE_SOURCE_SITE",
+      "TISSUE_SOURCE_SITE_CODE",
+      "TMB_NONSYNONYMOUS",
+      "TUMOR_TISSUE_SITE",
+      "TUMOR_TYPE",
+      "WEIGHT",
+      "WINTER_HYPOXIA_SCORE"
+    ],
+    "lusc_tcga_pub": [
+      "AGE",
+      "CANCER_TYPE",
+      "CANCER_TYPE_DETAILED",
+      "CLIN_M_STAGE",
+      "CLIN_N_STAGE",
+      "CLIN_T_STAGE",
+      "FRACTION_GENOME_ALTERED",
+      "MUTATION_COUNT",
+      "NONSENSE_MUTATION",
+      "NONSILENT_PER_MB",
+      "ONCOTREE_CODE",
+      "SAMPLE_COUNT",
+      "SAMPLE_TYPE",
+      "SEX",
+      "SMOKING_HISTORY",
+      "SMOKING_PACK_YEARS",
+      "SNAPSHOT_MUTATIONS",
+      "SOMATIC_STATUS",
+      "TMB_NONSYNONYMOUS"
+    ],
+    "msk_chord_2024": [
+      "ADRENAL_GLANDS",
+      "BONE",
+      "CANCER_TYPE",
+      "CANCER_TYPE_DETAILED",
+      "CLINICAL_GROUP",
+      "CLINICAL_SUMMARY",
+      "CNS_BRAIN",
+      "CURRENT_AGE_DEID",
+      "DIAGNOSIS_DESCRIPTION",
+      "ETHNICITY",
+      "FRACTION_GENOME_ALTERED",
+      "GENDER",
+      "GENE_PANEL",
+      "GLEASON_FIRST_REPORTED",
+      "GLEASON_HIGHEST_REPORTED",
+      "GLEASON_SAMPLE_LEVEL",
+      "HER2",
+      "HISTORY_OF_PDL1",
+      "HR",
+      "ICD_O_HISTOLOGY_DESCRIPTION",
+      "INTRA_ABDOMINAL",
+      "LIVER",
+      "LUNG",
+      "LYMPH_NODES",
+      "METASTATIC_SITE",
+      "MSI_COMMENT",
+      "MSI_SCORE",
+      "MSI_TYPE",
+      "MUTATION_COUNT",
+      "NUM_ICDO_DX",
+      "ONCOTREE_CODE",
+      "OS_MONTHS",
+      "OS_STATUS",
+      "OTHER",
+      "PATHOLOGICAL_GROUP",
+      "PDL1_POSITIVE",
+      "PLEURA",
+      "PRIMARY_SITE",
+      "PRIOR_MED_TO_MSK",
+      "RACE",
+      "REPRODUCTIVE_ORGANS",
+      "SAMPLE_CLASS",
+      "SAMPLE_COUNT",
+      "SAMPLE_COVERAGE",
+      "SAMPLE_TYPE",
+      "SMOKING_PREDICTIONS_3_CLASSES",
+      "SOMATIC_STATUS",
+      "STAGE_HIGHEST_RECORDED",
+      "TMB_NONSYNONYMOUS",
+      "TUMOR_PURITY"
+    ],
+    "nsclc_ctdx_msk_2022": [
+      "AGE_AT_SEQ_REPORTED_YEARS",
+      "AGE_CURRENT",
+      "AGE_GT_MEDIAN",
+      "CANCER_TYPE",
+      "CANCER_TYPE_DETAILED",
+      "ETHNICITY",
+      "EXTRAPULMONARY",
+      "FRACTION_GENOME_ALTERED",
+      "GENE_PANEL",
+      "HISTOLOGY",
+      "METABOLIC_TUMOR_VOL",
+      "METASTATIC_SITE",
+      "MSI_SCORE",
+      "MSI_TYPE",
+      "MUTATION_COUNT",
+      "ONCOTREE_CODE",
+      "OS_MONTHS",
+      "OS_STATUS",
+      "PATIENT_DISPLAY_NAME",
+      "PRIMARY_SITE",
+      "PRIOR_TREATMENT",
+      "RACE",
+      "SAMPLE_CLASS",
+      "SAMPLE_COUNT",
+      "SAMPLE_TYPE",
+      "SEX",
+      "SITE",
+      "SMOKING_STATUS",
+      "STAGE_AT_DRAW",
+      "SUCCESSFUL_CTDX_LUNG",
+      "TMB_NONSYNONYMOUS",
+      "TUMOR_PURITY"
+    ],
+    "nsclc_mskcc_2015": [
+      "AGE_CURRENT",
+      "CANCER_TYPE",
+      "CANCER_TYPE_DETAILED",
+      "DOSAGE",
+      "DURABLE_CLINICAL_BENEFIT",
+      "HISTOLOGY",
+      "MEAN_TARGET_COVERAGE_NORMAL",
+      "MEAN_TARGET_COVERAGE_TUMOR",
+      "MOLECULAR_SMOKING_SIGNATURE",
+      "MUTATION_COUNT",
+      "NEOANTIGEN_BURDEN",
+      "NONSYNONYMOUS_MUTATION_BURDEN",
+      "ONCOTREE_CODE",
+      "OVERALL_RESPONSE",
+      "PDL1_EXPRESSION",
+      "PFS_MONTHS",
+      "PFS_STATUS",
+      "PRIOR_TREATMENT_OF_CYTOTOXIC_CHEMOTHERAPY",
+      "SAMPLE_CLASS",
+      "SAMPLE_COLLECTION_SOURCE",
+      "SAMPLE_COUNT",
+      "SAMPLE_TYPE",
+      "SEX",
+      "SMOKER_PACK_YEARS",
+      "SMOKING_HISTORY",
+      "SOMATIC_STATUS",
+      "TISSUE_SOURCE_SITE",
+      "TMB_NONSYNONYMOUS",
+      "TOTAL_EXONIC_MUTATION_BURDEN",
+      "TREATMENT_SCHEDULE"
+    ],
+    "nsclc_mskcc_2018": [
+      "AGE_YRS",
+      "BEST_OVERALL_RESPONSE",
+      "CANCER_TYPE",
+      "CANCER_TYPE_DETAILED",
+      "DURABLE_CLINICAL_BENEFIT",
+      "ECOG_PERFORMANCE_STATUS",
+      "HISTOLOGY",
+      "HLA_A1_ALLELE",
+      "HLA_A2_ALLELES",
+      "HLA_B1_ALLELES",
+      "HLA_B2_ALLELES",
+      "HLA_C1_ALLELES",
+      "HLA_C2_ALLELES",
+      "MUTATION_COUNT",
+      "NONSYNONYMOUS_MUTATION_BURDEN",
+      "ONCOTREE_CODE",
+      "PDL1_EXP",
+      "PFS_MONTHS",
+      "PFS_STATUS",
+      "PREDICTED_NEOANTIGEN_BURDEN",
+      "SAMPLE_COUNT",
+      "SEX",
+      "SMOKING_STATUS",
+      "SOMATIC_STATUS",
+      "TMB_NONSYNONYMOUS"
+    ],
+    "nsclc_pd1_msk_2018": [
+      "AGE",
+      "CANCER_TYPE",
+      "CANCER_TYPE_DETAILED",
+      "DURABLE_CLINICAL_BENEFIT",
+      "FGA",
+      "FRACTION_GENOME_ALTERED",
+      "GENE_PANEL",
+      "IRB",
+      "LINES_OF_TX",
+      "MUTATION_COUNT",
+      "MUTATION_RATE",
+      "ONCOTREE_CODE",
+      "PDL1_SCORE",
+      "PFS_MONTHS",
+      "PFS_STATUS",
+      "SAMPLE_COUNT",
+      "SEX",
+      "SMOKER",
+      "SOMATIC_STATUS",
+      "TMB_NONSYNONYMOUS",
+      "TREATMENT_TYPE"
+    ],
+    "nsclc_tcga_broad_2016": [
+      "AGE",
+      "AGE_AT_SURGERY",
+      "CANCER_TYPE",
+      "CANCER_TYPE_DETAILED",
+      "DAYS_TO_DEATH",
+      "DAYS_TO_LAST_FOLLOWUP",
+      "FRACTION_GENOME_ALTERED",
+      "HISTORY_NEOADJUVANT_TRTYN",
+      "HISTORY_OTHER_MALIGNANCY",
+      "MUTATION_COUNT",
+      "M_STAGE",
+      "N_STAGE",
+      "ONCOTREE_CODE",
+      "OS_MONTHS",
+      "OS_STATUS",
+      "SAMPLE_COUNT",
+      "SEX",
+      "SMOKING_HISTORY",
+      "SMOKING_PACK_YEARS",
+      "SOMATIC_STATUS",
+      "STAGE",
+      "TMB_NONSYNONYMOUS",
+      "T_STAGE"
+    ],
+    "nsclc_tracerx_2017": [
+      "ADJUVANT_TX",
+      "AGE",
+      "CANCER_TYPE",
+      "CANCER_TYPE_DETAILED",
+      "CFDNA_INPUT_NG",
+      "CT_SLICE_SPACING",
+      "ECOG_SCORE",
+      "ETHNICITY",
+      "GENOME_DOUBLED",
+      "HISTOLOGY",
+      "KI_67",
+      "LNI",
+      "MARGIN_STATUS",
+      "MUTATION_COUNT",
+      "ONCOTREE_CODE",
+      "PERCENTAGE_NECROSIS",
+      "PET_TBR",
+      "PLEURAL_INVASION",
+      "RFS_MONTHS",
+      "RFS_STATUS",
+      "SAMPLE_CLASS",
+      "SAMPLE_COLLECTION_TIMEPOINT",
+      "SAMPLE_COUNT",
+      "SAMPLE_TYPE",
+      "SEX",
+      "SMOKING_HISTORY",
+      "SMOKING_PACK_YEARS",
+      "SOMATIC_STATUS",
+      "TMB_NONSYNONYMOUS",
+      "TUMOR_SIZE",
+      "TUMOR_STAGE",
+      "TUMOR_VOLUME",
+      "UBIQUITOUS_ASSAY_PANEL",
+      "VASCULAR_INVASION"
+    ],
+    "nsclc_unito_2016": [
+      "CANCER_TYPE",
+      "CANCER_TYPE_DETAILED",
+      "MUTATION_COUNT",
+      "ONCOTREE_CODE",
+      "SAMPLE_COUNT"
+    ]
+  },
+  "requests": [
+    {
+      "url": "https://clinicaltrials.gov/api/v2/studies?query.term=%28NSCLC+OR+%22non-small+cell+lung%22%29+AND+squamous+AND+pembrolizumab+AND+%28carboplatin+OR+paclitaxel%29+AND+%28metastatic+OR+advanced%29&countTotal=true&pageSize=200",
+      "sha256": "8740c8fcfde3aee5bd177950421133cfaa7129a86561c04e756505db6aeeb88e"
+    },
+    {
+      "url": "https://www.cbioportal.org/api/studies/nsclc_pd1_msk_2018/clinical-data?clinicalDataType=SAMPLE&pageSize=10000",
+      "sha256": "a922d196efc7d60c18a0ad1ce554753e5e2586b1f0b964a724a80787a3d931f6"
+    },
+    {
+      "url": "https://www.cbioportal.org/api/studies/nsclc_mskcc_2018/clinical-data?clinicalDataType=SAMPLE&pageSize=10000",
+      "sha256": "5019d19d692f0e3f1231f5a7ccafb19f6904a94f4b0925486facd6dcbaf39bd5"
+    },
+    {
+      "url": "https://www.cbioportal.org/api/studies/nsclc_mskcc_2018/clinical-data?clinicalDataType=PATIENT&pageSize=10000",
+      "sha256": "20ed523fd96e735529b7a535bfddd54cf3bd8839a5289b129634816048c6f3cb"
+    },
+    {
+      "url": "https://www.cbioportal.org/api/studies/alk_msk_2026/clinical-attributes",
+      "sha256": "e62f24e823b65ae4d5e12bda7bfefdc1ee484170b1ee02cfff871e3963491a23"
+    },
+    {
+      "url": "https://www.cbioportal.org/api/studies/bm_nsclc_mskcc_2023/clinical-attributes",
+      "sha256": "76cd24ef0c8f2199c078ec981b0199d5578c0f8699805d05a335792f89e75de3"
+    },
+    {
+      "url": "https://www.cbioportal.org/api/studies/lusc_cptac_2021/clinical-attributes",
+      "sha256": "b3a190716c0af6c5466c3181efaba543feda4cacb82fde582b169cc8d10361b6"
+    },
+    {
+      "url": "https://www.cbioportal.org/api/studies/lusc_cptac_gdc/clinical-attributes",
+      "sha256": "4c8dea2a308564bb609a8b2217d84f5d992b0efc5b18182eedf1e4684f618036"
+    },
+    {
+      "url": "https://www.cbioportal.org/api/studies/lusc_tcga/clinical-attributes",
+      "sha256": "6a346c2a31df81db3d8e2e7b40abdac3ddeaaf5fe0aff0627a10665e51f14984"
+    },
+    {
+      "url": "https://www.cbioportal.org/api/studies/lusc_tcga_gdc/clinical-attributes",
+      "sha256": "285c7362ee91ed7454ef8f029a11250cedaa6a4ec4b5d20057092d14bc79e851"
+    },
+    {
+      "url": "https://www.cbioportal.org/api/studies/lusc_tcga_pan_can_atlas_2018/clinical-attributes",
+      "sha256": "a66f16c97c8b408cb088de25d3d31662fe7a70b8bc4eff501c848329bd926e57"
+    },
+    {
+      "url": "https://www.cbioportal.org/api/studies/lusc_tcga_pub/clinical-attributes",
+      "sha256": "911dc2a37808056a5e1af0e81eed55f04af255c851a0cd520b8f9e3406d4c255"
+    },
+    {
+      "url": "https://www.cbioportal.org/api/studies/msk_chord_2024/clinical-attributes",
+      "sha256": "23ba40121d1c3304dabf4b4710619351e19d00661b8c9b847bf619b5602a8e3a"
+    },
+    {
+      "url": "https://www.cbioportal.org/api/studies/nsclc_ctdx_msk_2022/clinical-attributes",
+      "sha256": "fd64066b8e1554be94d464e344155889b45bd6c394410c1fa4ea553222f69df7"
+    },
+    {
+      "url": "https://www.cbioportal.org/api/studies/nsclc_mskcc_2015/clinical-attributes",
+      "sha256": "7672cca5c96ca0c9a005d62c7e5f0081a9ffe33b64033716087a64cc7fc56ad1"
+    },
+    {
+      "url": "https://www.cbioportal.org/api/studies/nsclc_mskcc_2018/clinical-attributes",
+      "sha256": "b30a307748227dc4fe0a5d495f7670802b5c7e762c8493b1f0454ecfbec293be"
+    },
+    {
+      "url": "https://www.cbioportal.org/api/studies/nsclc_pd1_msk_2018/clinical-attributes",
+      "sha256": "8fb995f9b6e7092b812586bdaaae5df100f8ae01834de24b56048993718b78e6"
+    },
+    {
+      "url": "https://www.cbioportal.org/api/studies/nsclc_tcga_broad_2016/clinical-attributes",
+      "sha256": "b4b0fa5929be8da18305a0e2223fcc351390f3e6634ea1e8eb747beea71bc3a3"
+    },
+    {
+      "url": "https://www.cbioportal.org/api/studies/nsclc_tracerx_2017/clinical-attributes",
+      "sha256": "e6931335769d283b412e3fa66a5afd3513e86d9594b823a4100a99fc40bac8f3"
+    },
+    {
+      "url": "https://www.cbioportal.org/api/studies/nsclc_unito_2016/clinical-attributes",
+      "sha256": "43bb3f97954f7ced3227ba8030c1831414571f3624b5c238fa949206e733a23d"
+    }
+  ],
+  "at": "2026-12-14T21:18:04+00:00"
+}

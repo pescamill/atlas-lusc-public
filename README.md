@@ -2,11 +2,19 @@
 
 **[Abrir ATLAS LUSC en el navegador →](https://pescamill.github.io/atlas-lusc-public/)**
 
-Explora la respuesta al tratamiento en cáncer pulmonar escamoso desde el teléfono o la computadora. La aplicación ya incluye los resultados publicados y los resúmenes de la cohorte. Para empezar solo necesitas el enlace, sin cuenta, instalación ni descargas.
+ATLAS LUSC v0.4 permite investigar qué fuentes sirven para estudiar respuestas excepcionales en cáncer pulmonar escamoso metastásico con PD-L1 negativo. Funciona en el navegador sin cuenta ni instalación.
 
-[![Pantalla de ATLAS LUSC con el ensayo KEYNOTE-407 y los accesos a Cohortes, Cuaderno y Fuentes](visor.png)](https://pescamill.github.io/atlas-lusc-public/)
+**[Leer los hallazgos del 14 de diciembre de 2026](INVESTIGACION.md)** · Se indexaron 442 registros y se revisaron 14 fuentes en detalle. KEYNOTE-407 y CANOPY-1 son las primeras opciones para solicitar datos. La pregunta principal sigue abierta.
 
-## Cómo empezar
+[![Cribado de estudios en ATLAS LUSC](visor.png)](https://pescamill.github.io/atlas-lusc-public/#investigar)
+
+## Investigar
+
+1. Elige la pregunta en **Viabilidad**. Compara los requisitos con los campos disponibles en cada estudio y exporta la matriz con sus referencias.
+2. En **Buscar registros**, prueba `DOR publicada`, `PDL1_SCORE` o un identificador. Marca los candidatos y exporta la selección. La búsqueda usa una captura fechada de PubMed, ClinicalTrials.gov y cBioPortal. Las marcas permanecen en ese navegador.
+3. En **Evaluar mi cohorte**, importa un CSV autorizado para separar respuestas observadas de más de 24 meses, eventos tempranos, censuras y duraciones ausentes. Solo se exportan recuentos.
+
+## Consultar y guardar análisis
 
 1. En [Resultados](https://pescamill.github.io/atlas-lusc-public/#total/dor), cambia el nivel de PD-L1 y el desenlace. **Datos y método** muestra las cifras, el corte del estudio y sus limitaciones.
 2. En [Cohortes](https://pescamill.github.io/atlas-lusc-public/#cohortes), combina filtros de SU2C-MARK o pulsa **Pregunta del proyecto** para reproducir el recuento paso a paso.

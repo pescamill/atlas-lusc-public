@@ -73,7 +73,7 @@ const upload = (content) =>
     .locator("#file")
     .setInputFiles({ name: "test.csv", mimeType: "text/csv", buffer: Buffer.from(content) });
 try {
-  await page.goto(url);
+  await page.goto(`${url}#total/dor`);
   await page.getByRole("heading", { name: "¿Cuánto dura la respuesta?" }).waitFor();
   await accessibility("initial");
   for (const w of [320, 390, 768, 1024, 1440, 1920]) await screen("evidencia", w);
