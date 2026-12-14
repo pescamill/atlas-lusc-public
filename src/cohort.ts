@@ -47,7 +47,7 @@ type Person = {
   pfs: Follow | null;
 };
 export type Dataset = { kind: "su2c" | "local"; total: number; rows: Person[]; digest: string };
-type Step = { label: string; n: number; missing: number };
+export type Step = { label: string; n: number; missing: number };
 export function select(data: Dataset, q: Query) {
   let rows = data.rows;
   const steps: Step[] = [
@@ -267,7 +267,7 @@ export function analyze(data: Dataset, query: Query) {
           ]),
         ];
   const report: Report = {
-    title: `${local ? "CSV local" : "SU2C-MARK"} · ${rows.length} de ${data.total}`,
+    title: `${local ? "CSV en el navegador" : "SU2C-MARK"} · ${rows.length} de ${data.total}`,
     context:
       steps
         .slice(2)
@@ -300,7 +300,7 @@ export function analyze(data: Dataset, query: Query) {
         ? "Sin estimación de duración. Se requieren personas elegibles, respuesta confirmada y seguimiento."
         : "Kaplan–Meier con IC del 95 % de Greenwood (log-log). Los faltantes se excluyen del cálculo correspondiente. Resultados exploratorios, sin inferencia individual.",
     ],
-    source: `${local ? "CSV local" : `Ravi et al. Nat Genet (2023), tablas S1 y S5 · ${supplement}`} · SHA-256 ${data.digest}`,
+    source: `${local ? "CSV en el navegador" : `Ravi et al. Nat Genet (2023), tablas S1 y S5 · ${supplement}`} · SHA-256 ${data.digest}`,
   };
   return {
     steps,

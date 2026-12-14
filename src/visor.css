@@ -1,4 +1,4 @@
-#feedback:not(:empty) {
+#selection-status {
   position: absolute;
   inset: auto;
   overflow: hidden;
@@ -13,15 +13,6 @@
 footer a {
   font-size: 12px;
   white-space: nowrap;
-}
-header .refs {
-  min-width: 120px;
-  display: flex;
-  justify-content: flex-end;
-}
-header .refs a {
-  font-size: 14px;
-  gap: 6px;
 }
 .project {
   grid-template-columns: 1fr 1fr;
@@ -101,13 +92,6 @@ header .refs a {
     grid-template-columns: 1fr;
     gap: 16px;
   }
-  header .refs {
-    min-width: auto;
-  }
-  nav {
-    justify-content: center;
-    gap: 30px;
-  }
 }
 @media (max-width: 600px) {
   .project .panel:not(.detail) {
@@ -149,5 +133,120 @@ header .refs a {
   }
   .next b {
     padding-left: 27px;
+  }
+}
+
+.project-link {
+  color: var(--teal);
+  font-size: 14px;
+  font-weight: 600;
+}
+.project-link[aria-current] {
+  background: var(--mint);
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+.share {
+  display: flex;
+  align-items: end;
+  gap: 10px;
+  margin: 18px 0;
+}
+.share label {
+  flex: 1;
+  min-width: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+.share input {
+  padding: 10px 8px;
+  border-radius: 8px;
+  border: 1px solid #c9d5d4;
+  margin: 6px 0 0;
+  height: 42px;
+  font-size: 13px;
+}
+.share .btn {
+  height: 42px;
+}
+.results > .explain {
+  margin-bottom: 20px;
+}
+.results > .zero {
+  padding-top: 8px;
+}
+.rates-table td:nth-child(2) {
+  color: var(--teal);
+  font-weight: 650;
+}
+@media (max-width: 970px) {
+  nav {
+    gap: 16px;
+  }
+}
+@media (max-width: 850px) {
+  nav {
+    gap: 12px;
+  }
+}
+@media (max-width: 600px) {
+  nav {
+    gap: 4px;
+  }
+  .project-link {
+    font-size: 13px;
+  }
+  .project-link svg {
+    width: 15px;
+  }
+  .toolbar .actions {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 375px) {
+  nav button {
+    font-size: 11.5px;
+  }
+  .share {
+    display: grid;
+  }
+  .share .btn {
+    width: fit-content;
+  }
+}
+
+.filter-panel summary {
+  padding: 18px 24px;
+  font-size: 17px;
+}
+.filter-panel summary span {
+  font-size: 13px;
+  background: var(--mint);
+  color: var(--teal);
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+.filter-panel .criteria {
+  padding-top: 0;
+}
+.filter-panel .criteria label:first-of-type {
+  margin-top: 0;
+}
+@media (max-width: 850px) {
+  .filter-panel summary {
+    padding: 16px 18px;
+    font-size: 15px;
+  }
+  .filter-panel .criteria {
+    padding-top: 4px;
+  }
+  .filter-panel .criteria label {
+    margin-top: 12px;
+  }
+}
+@media (max-width: 375px) {
+  .criteria label:has([data-filter="regimen"]) {
+    grid-column: auto;
+    grid-row: auto;
   }
 }

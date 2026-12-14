@@ -226,3 +226,51 @@ test("Los intervalos de las tasas y el HR de cada panel son distintos", async ()
   assert.deepEqual(evidence("neg", "os").rows.at(-1).slice(1), ["0,83 (0,61–1,13)", "Referencia"]);
   assert.deepEqual(evidence("total", "pfs").rows.at(-2).slice(1), ["6,9–15,6 %", "1,4–7,1 %"]);
 });
+
+test("Las 4320 selecciones web reproducen la auditoría sin distribuir registros individuales", async () => {
+  const { aggregate, publishedAnalysis, minimum } = await import("../src/aggregate.ts");
+  const { analyze, filters } = await import("../src/cohort.ts");
+  const data = aggregate(source);
+  assert.deepEqual(Object.keys(data), ["kind", "digest", "total", "steps", "paths", "stats"]);
+  assert.equal(data.paths.length, 4320);
+  assert.equal(data.digest, source.digest);
+  assert.doesNotMatch(
+    JSON.stringify(data),
+    /"(rows|time|curve|event|smoking|tps|pfs|response|stage|regimen|dor|line)":/,
+  );
+  assert.throws(() => aggregate(parseCsv(`${header}\n${valid}`)));
+  const funnel = select(source, initial).steps;
+  let published = 0;
+  function visit(q, ks) {
+    if (ks.length) {
+      const [k, ...rest] = ks;
+      for (const v of Object.keys(filters[k])) visit({ ...q, [k]: v }, rest);
+      return;
+    }
+    const actual = publishedAnalysis(data, q);
+    const { rows, steps } = select(source, q);
+    assert.equal(actual.steps.length, steps.length);
+    let known = true;
+    for (const [i, s] of steps.entries()) {
+      known = known && s.label === funnel[i]?.label;
+      assert.equal(actual.steps[i].label, s.label);
+      assert.equal(actual.steps[i].n, known || s.n === 0 || s.n >= minimum ? s.n : -1);
+      assert.equal(actual.steps[i].missing, s.missing === 0 || s.missing >= minimum ? s.missing : -1);
+    }
+    if (rows.length < minimum) {
+      assert.equal(actual.stats, undefined);
+      assert.ok(!actual.report.rows.some(([name]) => name.includes("Supervivencia libre")));
+    } else {
+      published++;
+      const { evaluated, responses, tmb, n, events, estimates } = analyze(source, q);
+      assert.deepEqual(actual.stats, { evaluated, responses, tmb, n, events, estimates });
+    }
+  }
+  visit({}, Object.keys(filters));
+  assert.equal(published, 122);
+  assert.equal(Object.keys(data.stats).length, published);
+  assert.deepEqual(
+    publishedAnalysis(data, initial).steps.map((s) => s.n),
+    [393, 77, 29, 16, 3, 2, 0],
+  );
+});

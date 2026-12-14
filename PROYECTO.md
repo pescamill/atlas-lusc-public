@@ -2,7 +2,7 @@
 
 La pregunta de ATLAS LUSC es qué proporción de las personas que respondieron al tratamiento conserva la respuesta más allá de dos años. Primero hay que identificar quiénes entran en el cálculo, cuándo empieza el seguimiento y cuántas personas siguen bajo observación.
 
-[Explorar resultados](https://pescamill.github.io/atlas-lusc-public/#neg/dor) · [Usar el código y reproducir el análisis](README.md#uso-local)
+[Explorar resultados](https://pescamill.github.io/atlas-lusc-public/#neg/dor) · [Explorar la cohorte](https://pescamill.github.io/atlas-lusc-public/#cohortes)
 
 ## Población de interés
 
@@ -43,13 +43,13 @@ La auditoría de [SU2C-MARK](https://pmc.ncbi.nlm.nih.gov/articles/PMC10181943/)
 
 El último recuento describe lo registrado en `Agent_PD1`. Podrían faltar componentes del tratamiento. S1 ofrece tiempo libre de progresión y carece del inicio de respuesta necesario para estudiar su duración. La vinculación de S1 con S5 solo comprueba si hay mediciones de carga mutacional tumoral (TMB). Los dos estudios se analizan por separado.
 
-Para reproducir los recuentos, prepara la [versión local](README.md#uso-local) y ejecuta `python3 auditoria/su2c.py`.
+Para reproducir el recuento, abre [la selección del proyecto](https://pescamill.github.io/atlas-lusc-public/#cohortes?stage=IV&tps=neg&line=first&regimen=407). Quita un filtro para ver cómo cambia la cobertura. La web omite desenlaces en grupos de menos de diez participantes y agrupa los recuentos positivos pequeños, salvo la secuencia publicada arriba.
 
-## Análisis local y siguientes pasos
+## Análisis en el navegador y siguientes pasos
 
 En una cohorte autorizada se puede calcular la duración si se conocen la respuesta confirmada, el tiempo y el indicador de progresión, muerte o censura. Una persona que deja de tener seguimiento al octavo mes sin progresión contribuye ocho meses de observación. Su estado a dos años queda indeterminado. Un evento en el mes 24 no supera el umbral de 24 meses.
 
-El [cálculo local](src/cohort.ts) usa Kaplan–Meier con eventos antes de censuras en los empates, varianza de Greenwood e intervalos puntuales del 95 % con transformación log-log. Se omiten los intervalos en los extremos cero y uno. La curva no se prolonga tras agotar el seguimiento si la estimación sigue por encima de cero. Se presupone censura independiente. Los resultados con pocos casos o seguimiento incompleto requieren especial cautela.
+El [cálculo de la curva](src/cohort.ts) usa Kaplan–Meier con eventos antes de censuras en los empates, varianza de Greenwood e intervalos puntuales del 95 % con transformación log-log. Se omiten los intervalos en los extremos cero y uno. La curva no se prolonga tras agotar el seguimiento si la estimación sigue por encima de cero. Se presupone censura independiente. Los resultados con pocos casos o seguimiento incompleto requieren especial cautela.
 
 1. Obtener para el subgrupo la estimación a 24 meses con intervalo, eventos, censuras y personas en riesgo. Verificar el estadio al diagnóstico y la histología.
 2. Examinar si existen muestras basales comparables vinculadas al seguimiento. [Un análisis previo de tTMB](https://pubmed.ncbi.nlm.nih.gov/36793385/) estudió supervivencia global y libre de progresión. La duración entre respondedores de este subgrupo es otra pregunta.

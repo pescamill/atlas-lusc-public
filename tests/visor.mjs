@@ -1,4 +1,3 @@
-import { createServer } from "node:http";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { mkdir, readFile, readdir } from "node:fs/promises";
@@ -19,7 +18,7 @@ assert.ok(js);
 assert.ok(html.includes(`'sha256-${createHash("sha256").update(js).digest("base64")}'`));
 assert.doesNotMatch(
   js,
-  /localStorage|indexedDB|fetch\(|XMLHttpRequest|sendBeacon|SU2C_DATA|\.xlsx|row_id|type="file"/,
+  /indexedDB|fetch\(|XMLHttpRequest|sendBeacon|SU2C_DATA|\.xlsx|Harmonized_SU2C_|SU2CLC[0-9]+/,
 );
 const browser = await chromium.launch({ channel: "chrome" });
 try {
@@ -39,7 +38,7 @@ try {
     await p.setViewportSize({ width, height });
     assert.equal(await p.locator("header").count(), 1);
     const overflows = await p.evaluate(() =>
-      [...document.querySelectorAll("nav,button,h1,h2,a,table,div:not(#feedback),p,ol,span,li,.panel")]
+      [...document.querySelectorAll("nav,button,h1,h2,a,table,div:not(#feedback,#selection-status),p,ol,span,li,.panel")]
         .filter((el) => {
           const r = el.getBoundingClientRect();
           return (
@@ -73,6 +72,7 @@ try {
       assert.equal((await p.innerText(".count")).trim(), `${n} participantes`);
       if (m === "dor") assert.equal(await p.locator(".matrix circle").count(), n);
       else assert.equal(await p.locator(".bar").count(), 10);
+      await p.click('[data-act="export"]');
       const [download] = await Promise.all([p.waitForEvent("download"), p.click('[data-act="csv"]')]);
       assert.equal(await readFile(await download.path(), "utf8"), csv([evidence(g, m)]));
       await p.reload();
@@ -84,7 +84,7 @@ try {
   await audit();
   await p.click("summary");
   await screen("tabla", 320);
-  await p.click('nav [data-route="proyecto"]');
+  await p.click("[data-act=project]");
   await audit();
   assert.deepEqual(await p.locator(".counts b").allTextContents(), [
     "393",
@@ -108,7 +108,8 @@ try {
   await p.evaluate(() => {
     window.print = () => {};
   });
-  await p.click('[data-act="pdf"]');
+  await p.click('[data-act="export"]');
+  await p.click('[data-act="print"]');
   const print = await p.locator(".print-report article").textContent();
   assert.ok(print.includes("Población completa") && print.includes("10.1200/JCO.22.01990"));
   await p.emulateMedia({ media: "print" });
@@ -117,28 +118,52 @@ try {
   assert.equal(pdf.toString("latin1").match(/\/Type\s*\/Page\b/g)?.length, 1);
   assert.deepEqual(issues, []);
 
-  // Test the actual browser download against a loopback-only static server.
-  const server = createServer((req, res) => {
-    if (!["/atlas-lusc-public/", "/atlas-lusc-public/index.html"].includes(req.url)) {
-      res.writeHead(404).end();
-      return;
-    }
-    res.writeHead(200, { "Content-Type": "text/html; charset=utf-8" }).end(html);
+  // Exercise the HTTPS application in an isolated browser, with no live service.
+  const site = "https://pescamill.github.io/atlas-lusc-public/";
+  const web = await context.newPage();
+  web.setDefaultTimeout(5000);
+  const requests = [];
+  await web.route("**/*", (r) => {
+    if (r.request().url() === site)
+      return r.fulfill({ body: html, contentType: "text/html; charset=utf-8" });
+    requests.push(r.request().url());
+    return r.abort();
   });
-  await new Promise((ok, fail) => server.once("error", fail).listen(0, "127.0.0.1", ok));
-  try {
-    const site = `http://127.0.0.1:${server.address().port}/atlas-lusc-public/`;
-    const web = await browser.newPage({ acceptDownloads: true });
-    web.setDefaultTimeout(5000);
-    await web.goto(site);
-    const [offline] = await Promise.all([web.waitForEvent("download"), web.click("footer [download]")]);
-    assert.equal(await readFile(await offline.path(), "utf8"), html);
-    await web.close();
-  } finally {
-    server.close();
-  }
+  await web.goto(`${site}#cohortes`);
+  await web.waitForSelector(".rates-table");
+  assert.match(await web.innerText(".results"), /29 de 393/);
+  await web.selectOption('[data-filter="tmb"]', "yes");
+  assert.match(await web.innerText(".results"), /20 de 393/);
+  await web.click('[data-act="export"]');
+  const shared = await web.inputValue(".share input");
+  assert.equal(shared, `${site}#cohortes?stage=IV&tmb=yes`);
+  await web.keyboard.press("Escape");
+  await web.click('[data-act="save"]');
+  await web.fill("textarea", "Nota de prueba");
+  await web.reload();
+  assert.equal(await web.inputValue("textarea"), "Nota de prueba");
+  await web.click("[data-open]");
+  assert.equal(web.url(), shared);
+  await web.click("[data-act=import]");
+  const rows =
+    "row_id,stage,tps_pct,line,regimen,smoking,response,dor_months,dor_event,tmb_available\n919919,IV,1,1,407,former,PR,25,1,1";
+  await web
+    .locator("#file")
+    .setInputFiles({ name: "prueba.csv", mimeType: "text/csv", buffer: Buffer.from(rows) });
+  await web.waitForSelector("[data-act=forget]");
+  await web.selectOption('[data-filter="stage"]', "IV");
+  assert.equal(web.url(), `${site}#archivo`);
+  assert.equal((await web.evaluate(() => JSON.stringify(localStorage))).includes("919919"), false);
+  await web.click('[data-act="export"]');
+  assert.equal(await web.locator(".share").count(), 0);
+  await web.keyboard.press("Escape");
+  await web.click("[data-act=forget]");
+  assert.equal(await web.locator("[data-act=local]").count(), 0);
+  await web.goto(`${site}#cohortes?stage=constructor&tps=__proto__`);
+  await web.getByText("77 de 393", { exact: true }).waitFor();
+  assert.deepEqual(requests, []);
   console.log(
-    "PASS · visor sin red, 12 selecciones y CSV, historial, PDF, proyecto, descarga, accesibilidad y 5 anchos.",
+    "PASS · 12 enlaces y CSV, historial, PDF, cinco anchos, accesibilidad, cohortes, cuaderno y CSV sin envío.",
   );
 } finally {
   await browser.close();

@@ -1,30 +1,22 @@
+import { type Source, type Published, keys, cohortReport } from "./aggregate.ts";
+import { project, repo } from "./project.ts";
 import { printReport } from "./print.ts";
-import {
-  type Dataset,
-  type Query,
-  all,
-  initial,
-  iv,
-  filters,
-  template,
-  parseCsv,
-  analyze,
-} from "./cohort.ts";
-import { type Group, type Metric, evidence, scope, metrics } from "./trial.ts";
+import { type Dataset, type Query, all, initial, iv, filters, template, parseCsv } from "./cohort.ts";
+import { type Group, type Metric, evidence, scope, metrics, labels } from "./trial.ts";
 import { type Entry, type Route, storageKey, csv, markdown } from "./notebook.ts";
-import { esc, icon, logo, trialView, analysisActions, download } from "./view.ts";
+import { esc, icon, logo, trialView, analysisActions, download, link, title } from "./view.ts";
 import { explorer, guide } from "./explorer.ts";
 import { library, notebook } from "./library.ts";
 
-declare const SU2C_DATA: Dataset;
-const source = SU2C_DATA;
-const nav = { trial: "Evidencia", cohort: "Cohortes", book: "Cuaderno", sources: "Fuentes" };
-type Page = keyof typeof nav;
+declare const SU2C_SUMMARY: Published;
+const source = SU2C_SUMMARY;
+const nav = { trial: "Resultados", cohort: "Cohortes", book: "Cuaderno", sources: "Fuentes" };
+type Page = keyof typeof nav | "project" | "missing";
 let page: Page = "trial",
-  group: Group = "neg",
+  group: Group = "total",
   metric: Metric = "dor";
 let imported: Dataset | undefined;
-let data = source,
+let data: Source = source,
   query = { ...iv };
 let entries: Entry[] = [],
   persistent = true;
@@ -42,11 +34,40 @@ function message(s: string) {
     feedback.textContent = "";
   }, 3600);
 }
+function strings(a: unknown): a is string[] {
+  return Array.isArray(a) && a.every((x) => typeof x === "string");
+}
+function validEntry(e: Entry) {
+  const r = e?.route;
+  if (
+    !r ||
+    !strings([e.title, e.context, e.source, e.note, e.when]) ||
+    !strings(e.columns) ||
+    !strings(e.limits) ||
+    !Array.isArray(e.rows) ||
+    !e.rows.every(strings)
+  )
+    return false;
+  if (r.page === "trial")
+    return (
+      typeof r.group === "string" &&
+      typeof r.metric === "string" &&
+      Object.hasOwn(labels, r.group) &&
+      Object.hasOwn(metrics, r.metric)
+    );
+  return (
+    r.page === "cohort" &&
+    typeof r.digest === "string" &&
+    /^[a-f0-9]{64}$/.test(r.digest) &&
+    r.query &&
+    keys.every((k) => typeof r.query[k] === "string" && Object.hasOwn(filters[k], r.query[k]))
+  );
+}
 try {
   const stored = localStorage.getItem(storageKey);
   if (stored) {
     const book = JSON.parse(stored);
-    if (!Array.isArray(book)) throw Error("Formato no compatible");
+    if (!Array.isArray(book) || !book.every(validEntry)) throw Error("Formato no compatible");
     entries = book;
   }
 } catch {
@@ -58,14 +79,14 @@ function persist() {
     localStorage.setItem(storageKey, JSON.stringify(entries));
   } catch {
     persistent = false;
-    message("Sin almacenamiento local. Exporta el cuaderno para conservarlo.");
+    message("Este navegador no conserva el cuaderno. Exporta una copia antes de cerrar la pestaña.");
   }
 }
 const route = (): Route =>
   page === "trial"
     ? { page: "trial", group, metric }
     : { page: "cohort", query: { ...query }, digest: data.digest };
-const report = () => (page === "trial" ? evidence(group, metric) : analyze(data, query).report);
+const report = () => (page === "trial" ? evidence(group, metric) : cohortReport(data, query));
 function saved() {
   const key = JSON.stringify(route());
   return entries.some((e) => JSON.stringify(e.route) === key);
@@ -75,7 +96,16 @@ function section() {
     case "trial":
       return (
         trialView(group, metric, analysisActions(saved())) +
-        `<button class="next panel" data-act="exact"><span>${icon("cohort")} Explorar la misma pregunta en otra fuente</span>Ir a SU2C-MARK ${icon("right")}</button>`
+        `<button class="next panel" data-act="exact"><span>${icon("cohort")} ¿Cuántos casos cumplen los criterios del proyecto?</span><b>Explorar SU2C-MARK ${icon("right")}</b></button>`
+      );
+    case "missing":
+      return (
+        title(
+          "Datos propios",
+          "Vuelve a seleccionar el archivo",
+          "El CSV solo está disponible en la pestaña donde lo abres. Tras recargar la página puedes volver a importarlo o consultar las cifras públicas.",
+        ) +
+        `<div class="actions"><button class="btn primary" data-act="import">${icon("upload")} Importar CSV</button><button class="btn" data-act="su2c">Explorar SU2C-MARK</button></div>`
       );
     case "cohort":
       return explorer(data, query, saved(), !!imported);
@@ -85,17 +115,76 @@ function section() {
         persistent,
         imported ? [imported.digest, source.digest] : [source.digest],
       );
+    case "project":
+      return project();
     case "sources":
       return library(source.digest);
   }
 }
-function render(scroll = false, focus?: string) {
+function path() {
+  if (page === "trial") return `${group}/${metric}`;
+  if (page === "project") return "proyecto";
+  if (page === "missing") return "archivo";
+  if (page === "book") return "cuaderno";
+  if (page === "sources") return "fuentes";
+  if (data.kind === "local") return "archivo";
+  const params = new URLSearchParams();
+  for (const k of keys) if (query[k] !== "all") params.set(k, query[k]);
+  return `cohortes?${params.toString() || "todos"}`;
+}
+function restore() {
+  if (modal.open) modal.close();
+  const [name, params] = location.hash.slice(1).split("?");
+  if (name === "proyecto") page = "project";
+  else if (name === "cuaderno") page = "book";
+  else if (name === "fuentes") page = "sources";
+  else if (name === "cohortes" || name === "archivo") {
+    page = "cohort";
+    if (name === "archivo" && imported) {
+      data = imported;
+      query = { ...all };
+    } else {
+      data = source;
+      query = params ? { ...all } : { ...iv };
+      const values = new URLSearchParams(params);
+      for (const k of keys) {
+        const v = values.get(k);
+        if (v && Object.hasOwn(filters[k], v)) query = { ...query, [k]: v };
+      }
+      if (name === "archivo") page = "missing";
+    }
+  } else {
+    const [g, m] = (name ?? "").split("/");
+    page = "trial";
+    group = g && Object.hasOwn(labels, g) ? (g as Group) : "total";
+    metric = m && Object.hasOwn(metrics, m) ? (m as Metric) : "dor";
+  }
+  render(true, undefined, false);
+}
+function render(scroll = false, focus?: string, sync = true) {
+  const previousFilters = root.querySelector("details.filter-panel");
+  const expanded =
+    previousFilters instanceof HTMLDetailsElement && !scroll
+      ? previousFilters.open
+      : window.matchMedia("(min-width:851px)").matches;
   const content = section();
-  document.title = `${nav[page]} · ATLAS LUSC`;
-  root.innerHTML = `<header><div class="wrap top"><button class="brand" data-act="trial" aria-label="Inicio de Atlas LUSC">${logo}<span>ATLAS <b>LUSC</b></span></button>
- <nav aria-label="Secciones">${(Object.keys(nav) as Page[]).map((key) => `<button data-act="${key}" ${page === key ? 'aria-current="page"' : ""}>${icon(key)}${nav[key]}${key === "book" && entries.length ? `<small>${entries.length}</small>` : ""}</button>`).join("")}</nav>
- <span class="status"><i></i>Uso local</span></div></header>
- <main class="wrap">${content}</main><footer class="wrap"><span>ATLAS LUSC &nbsp; / &nbsp; v0.2</span><span>Investigación de cohortes · Sin pronósticos individuales</span></footer>`;
+  const slug = path();
+  if (sync && location.hash !== `#${slug}`) history.pushState(null, "", `#${slug}`);
+  document.title = `${page === "project" ? "El proyecto" : page === "trial" ? `KEYNOTE-407 · ${scope(group)} · ${metrics[metric]}` : page === "missing" ? "Importar CSV" : nav[page]} · ATLAS LUSC`;
+  root.innerHTML = `<header><div class="wrap top"><button class="brand" data-act="home" aria-label="Inicio de ATLAS LUSC">${logo}<span>ATLAS <b>LUSC</b></span></button>
+ <nav aria-label="Secciones">${(Object.keys(nav) as (keyof typeof nav)[]).map((key) => `<button data-act="${key}" ${page === key ? 'aria-current="page"' : ""}>${icon(key)}${nav[key]}${key === "book" && entries.length ? `<small>${entries.length}</small>` : ""}</button>`).join("")}</nav>
+ <button class="project-link" data-act="project" ${page === "project" ? 'aria-current="page"' : ""}>El proyecto ${icon("right")}</button></div></header>
+ <main class="wrap">${content}</main><footer class="wrap"><span>ATLAS LUSC &nbsp; / &nbsp; v0.3</span><span>Investigación descriptiva · Sin pronósticos ni recomendaciones individuales</span>${link(repo, "Código en GitHub")}</footer>`;
+  const filterPanel = root.querySelector("details.filter-panel");
+  if (filterPanel instanceof HTMLDetailsElement) filterPanel.open = expanded;
+  const announcer = document.getElementById("selection-status");
+  if (announcer)
+    announcer.textContent =
+      page === "trial"
+        ? `${scope(group)} · ${metrics[metric]} · ${root.querySelector(".count")?.textContent}`
+        : page === "cohort"
+          ? `Selección · ${root.querySelector(".count")?.textContent}`
+          : "";
   if (scroll) {
     window.scrollTo(0, 0);
     root.querySelector("h1")?.focus({ preventScroll: true });
@@ -109,6 +198,9 @@ function dialog(heading: string, content: string) {
   modal.innerHTML = `<div class="dialogbody"><div class="between"><h2 id="dialogtitle">${heading}</h2><button class="close" data-act="close" aria-label="Cerrar">${icon("close")}</button></div>${content}</div>`;
   modal.showModal();
 }
+modal.addEventListener("close", () => {
+  if (!modal.open) modal.replaceChildren();
+});
 modal.addEventListener("click", (e) => {
   if (e.target === modal) modal.close();
 });
@@ -119,7 +211,7 @@ function exportFile(format: "csv" | "md") {
   const text =
     format === "csv"
       ? csv(items)
-      : `# ATLAS LUSC · Investigación descriptiva (v0.2)\n\n${items.map(markdown).join("\n\n---\n\n")}\n`;
+      : `# ATLAS LUSC · Investigación descriptiva (v0.3)\n\n${items.map(markdown).join("\n\n---\n\n")}\n`;
   download(`ATLAS-${base}.${format}`, text, format === "csv" ? "text/csv" : "text/markdown");
   modal.close();
 }
@@ -226,12 +318,49 @@ document.addEventListener("click", (e) => {
     if (pending)
       dialog(
         "Quitar del cuaderno",
-        `<p>Se quitarán «${esc(pending.title)}» y su nota local.</p><div class="actions"><button class="btn" data-act="close">Cancelar</button><button class="btn primary" data-act="remove">Quitar análisis</button></div>`,
+        `<p>Se quitarán «${esc(pending.title)}» y su nota en este navegador.</p><div class="actions"><button class="btn" data-act="close">Cancelar</button><button class="btn primary" data-act="remove">Quitar análisis</button></div>`,
       );
     return;
   }
   if (d.act && Object.hasOwn(nav, d.act)) return go(d.act as Page);
   switch (d.act) {
+    case "home":
+    case "subgroup":
+      group = d.act === "home" ? "total" : "neg";
+      metric = "dor";
+      go("trial");
+      break;
+    case "project":
+      go("project");
+      break;
+    case "forget":
+      imported = undefined;
+      if (data.kind === "local") {
+        data = source;
+        query = { ...iv };
+      }
+      go("cohort");
+      message("CSV cerrado. Los análisis guardados permanecen en tu cuaderno.");
+      break;
+    case "share": {
+      if (page !== "trial" && !(page === "cohort" && data.kind === "aggregate")) return;
+      const url = new URL(location.pathname, location.origin);
+      url.hash = path();
+      if (!navigator.clipboard) {
+        modal.querySelector("input")?.select();
+        break;
+      }
+      navigator.clipboard
+        .writeText(url.href)
+        .then(() => {
+          modal.close();
+          message("Enlace copiado. Solo contiene la selección pública.");
+        })
+        .catch(() => {
+          modal.querySelector("input")?.select();
+        });
+      break;
+    }
     case "close":
       modal.close();
       break;
@@ -242,6 +371,7 @@ document.addEventListener("click", (e) => {
       dialog(
         page === "book" ? "Exportar cuaderno" : "Exportar análisis",
         `<p>${page === "book" ? "Incluye los análisis guardados y tus notas." : page === "trial" ? esc(`${metrics[metric]} · ${scope(group)}`) : esc(report().context)} Se exportan cifras agregadas, método y procedencia.</p>
+   ${(page === "trial" || (page === "cohort" && data.kind === "aggregate")) && location.protocol === "https:" ? `<div class="share"><label>Enlace a esta selección<input aria-label="Enlace a esta selección" readonly value="${esc(`${location.origin}${location.pathname}#${path()}`)}"></label><button class="btn" data-act="share">Copiar enlace</button></div>` : ""}
    <div class="actions"><button class="btn primary" data-act="md">${icon("download")} Informe .md</button><button class="btn" data-act="csv">${icon("download")} Tabla .csv</button><button class="btn" data-act="print">${icon("print")} Imprimir / PDF</button></div>`,
       );
       break;
@@ -260,7 +390,7 @@ document.addEventListener("click", (e) => {
       break;
     case "reset":
       query = { ...all };
-      render(false, '[data-act="reset"]');
+      render(false, '.toolbar [data-act="reset"]');
       break;
     case "any-drug":
       query = { ...query, regimen: "all" };
@@ -297,4 +427,5 @@ document.addEventListener("click", (e) => {
       break;
   }
 });
-render();
+window.addEventListener("hashchange", restore);
+restore();

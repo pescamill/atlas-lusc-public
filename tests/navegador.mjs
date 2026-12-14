@@ -6,7 +6,7 @@ import { chromium, firefox, webkit } from "playwright";
 import AxeBuilder from "@axe-core/playwright";
 import { header } from "../src/cohort.ts";
 
-const url = pathToFileURL(resolve("ATLAS LUSC.html")).href;
+const url = pathToFileURL(resolve("docs/index.html")).href;
 const engine = process.argv[2] ?? "chrome";
 const browser =
   engine === "firefox"
@@ -37,7 +37,11 @@ async function screen(name, width) {
   const size = await page.evaluate(() => document.documentElement.scrollHeight);
   await viewport(width, Math.max(860, size));
   const issues = await page.evaluate(() =>
-    [...document.querySelectorAll("nav,button,h1,h2,main,table,p,aside,summary,textarea,div,span,label")]
+    [
+      ...document.querySelectorAll(
+        "nav,button,h1,h2,main,table,p,aside,summary,textarea,div:not(#selection-status),span,label",
+      ),
+    ]
       .filter((el) => {
         const r = el.getBoundingClientRect();
         return (
@@ -106,7 +110,8 @@ try {
   await screen("pregunta", 1280);
   await act("any-drug");
   assert.match(await body(), /2 de 393/);
-  await act("reset");
+  await click(".toolbar [data-act=reset]");
+  if (!(await page.locator("[data-filter=stage]").isVisible())) await click(".filter-panel summary");
   assert.match(await body(), /77 de 393/);
   for (const [k, v] of Object.entries({
     regimen: "nivo",
@@ -117,11 +122,15 @@ try {
   })) {
     await page.selectOption(`[data-filter=${k}]`, v);
   }
-  await act("reset");
+  await click(".toolbar [data-act=reset]");
   await page.selectOption('[data-filter="stage"]', "IV");
   assert.match(await body(), /29 de 393/);
   for (const w of [320, 390, 768, 1024, 1366]) await screen("cohorte", w);
   await accessibility("cohort");
+  await viewport(390);
+  await click(".filter-panel summary");
+  await screen("compacta", 390);
+  await accessibility("compacta");
   await act("import");
   const template = await download("template");
   assert.equal(template.trim(), header);
@@ -154,7 +163,7 @@ try {
   await act("export");
   assert.match(await download("md"), /Verificar seguimiento/);
   await click("[data-open='0']");
-  assert.match(await body(), /194 participantes/);
+  assert.match(await body(), /559 participantes/);
   await click("nav [data-act=book]");
   await click("[data-remove='1']");
   await page.keyboard.press("Escape");
@@ -176,7 +185,7 @@ try {
   await page.locator("dialog").waitFor({ state: "hidden" });
   await click("nav [data-act=book]");
   await click("[data-open='0']");
-  assert.match(await body(), /S1 no permite/);
+  assert.match(await body(), /Falta la fecha de la primera respuesta/);
   await click("nav [data-act=book]");
   await click("[data-open='1']");
   assert.match(await body(), /Duración observada mayor de 24 meses/);
@@ -185,6 +194,10 @@ try {
   assert.equal(await page.locator("dialog").isVisible(), false);
   await page.reload();
   assert.equal(await page.locator("textarea").count(), 0);
+  assert.match(await body(), /Vuelve a seleccionar/);
+  await click("nav [data-act=book]");
+  assert.equal(await page.locator("textarea").count(), 2);
+  assert.match(await body(), /importa el mismo CSV/);
   console.log(JSON.stringify({ requests, errors, problems }).slice(0, 2500));
   assert.deepEqual([errors, requests, problems], [[], [], []]);
   console.log(

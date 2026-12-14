@@ -12,7 +12,7 @@ export type Report = {
 export type Route =
   { page: "trial"; group: Group; metric: Metric } | { page: "cohort"; query: Query; digest: string };
 export type Entry = Report & { note: string; when: string; route: Route };
-export const storageKey = "atlas-lusc.0.2.notebook";
+export const storageKey = "atlas-lusc-public.notebook.v1";
 
 const escapeCell = (x: string) => x.replaceAll("|", "\\|").replace(/\r?\n/g, " ");
 export function markdown(r: Report & Partial<Entry>) {
