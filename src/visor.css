@@ -1,0 +1,153 @@
+#feedback:not(:empty) {
+  position: absolute;
+  inset: auto;
+  overflow: hidden;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  white-space: nowrap;
+  transform: none;
+}
+footer a {
+  font-size: 12px;
+  white-space: nowrap;
+}
+header .refs {
+  min-width: 120px;
+  display: flex;
+  justify-content: flex-end;
+}
+header .refs a {
+  font-size: 14px;
+  gap: 6px;
+}
+.project {
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.project h2 {
+  font-size: 28px;
+  max-width: 38ch;
+}
+.project .focus {
+  display: grid;
+  grid-template-columns: 1.32fr 1fr;
+  align-items: center;
+  gap: 36px;
+  padding: 32px;
+}
+.project .focus h2 {
+  font-size: clamp(24px, 2.5vw, 31px);
+}
+.comparison {
+  background: #eaf5f2;
+  border-radius: 12px;
+  padding: 24px;
+  color: #164d48;
+}
+.comparison h3 {
+  font-size: 17px;
+}
+.comparison h3 + p {
+  margin: 3px 0 10px;
+  font-size: 13px;
+}
+.comparison > div,
+.counts li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.comparison > div {
+  border-top: 1px solid #cddfda;
+  padding: 11px 0;
+  font-size: 14px;
+}
+.comparison small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+}
+.comparison b {
+  font-size: 19px;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+}
+.comparison .text {
+  margin-top: 6px;
+}
+.counts {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
+}
+.counts li {
+  font-size: 14px;
+  padding: 5px 0;
+  border-bottom: 1px solid var(--line);
+}
+.counts li + li {
+  margin: 0;
+}
+.counts b {
+  color: var(--teal);
+}
+@media (max-width: 850px) {
+  .project,
+  .project .focus {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  header .refs {
+    min-width: auto;
+  }
+  nav {
+    justify-content: center;
+    gap: 30px;
+  }
+}
+@media (max-width: 600px) {
+  .project .panel:not(.detail) {
+    padding: 19px;
+  }
+  .comparison {
+    padding: 15px;
+  }
+  .comparison b {
+    font-size: 16px;
+  }
+  .comparison > div,
+  .counts li {
+    font-size: 13px;
+  }
+  .project h2 {
+    font-size: 23px;
+  }
+  .project .focus h2 {
+    font-size: 23px;
+  }
+  .project .refs {
+    gap: 12px;
+  }
+  .next {
+    flex-wrap: wrap;
+  }
+  .next span {
+    max-width: 100%;
+  }
+}
+
+.next b {
+  white-space: nowrap;
+}
+@media (max-width: 480px) {
+  .next span {
+    width: 100%;
+  }
+  .next b {
+    padding-left: 27px;
+  }
+}

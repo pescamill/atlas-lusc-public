@@ -1,0 +1,22 @@
+.local/
+.venv/
+__pycache__/
+.DS_Store
+node_modules/
+.ruff_cache/
+.mypy_cache/
+ATLAS LUSC.html
+*.csv
+*.xlsx
+output/
+ATLAS-*.md
+*.pdf
+*.zip
+.env
+.env.*
+*.tsv
+*.xls
+*.jsonl
+*.parquet
+*.sqlite*
+*.pem
