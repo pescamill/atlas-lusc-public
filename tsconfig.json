@@ -5,6 +5,7 @@
     "moduleResolution": "bundler",
     "noEmit": true,
     "strict": true,
+    "resolveJsonModule": true,
     "noUncheckedIndexedAccess": true,
     "allowImportingTsExtensions": true,
     "verbatimModuleSyntax": true,

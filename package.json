@@ -1,6 +1,6 @@
 {
   "name": "atlas-lusc-public",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -11,7 +11,7 @@
     "screen": "node discovery/run.mjs",
     "datos": "python3 auditoria/su2c.py --download",
     "build": "node build.mjs",
-    "check": "tsc --noEmit && biome lint --error-on-warnings src tests build.mjs",
+    "check": "tsc --noEmit && biome lint --error-on-warnings src tests build.mjs pathology/*.ts pathology/*.mjs",
     "test": "node --test tests/*.test.mjs",
     "e2e": "node tests/navegador.mjs",
     "verify": "npm run check && npm test && npm run build && npm run test:visor && npm run e2e",

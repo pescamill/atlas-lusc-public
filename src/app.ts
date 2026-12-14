@@ -1,3 +1,4 @@
+import { pathology, bindPathology } from "./pathology.ts";
 import { discovery, bindDiscovery, inFileMode } from "./discover.ts";
 import { type Source, type Published, keys, cohortReport } from "./aggregate.ts";
 import { project, repo } from "./project.ts";
@@ -13,6 +14,7 @@ declare const SU2C_SUMMARY: Published;
 const source = SU2C_SUMMARY;
 const nav = {
   discover: "Investigar",
+  pathology: "Patología",
   trial: "Resultados",
   cohort: "Cohortes",
   book: "Cuaderno",
@@ -100,6 +102,8 @@ function saved() {
 }
 function section() {
   switch (page) {
+    case "pathology":
+      return pathology();
     case "discover":
       return discovery(imported);
     case "trial":
@@ -131,6 +135,7 @@ function section() {
   }
 }
 function path() {
+  if (page === "pathology") return "patologia";
   if (page === "discover") return "investigar";
   if (page === "trial") return `${group}/${metric}`;
   if (page === "project") return "proyecto";
@@ -146,6 +151,7 @@ function restore() {
   if (modal.open) modal.close();
   const [name, params] = location.hash.slice(1).split("?");
   if (!name || name === "investigar") page = "discover";
+  else if (name === "patologia") page = "pathology";
   else if (name === "proyecto") page = "project";
   else if (name === "cuaderno") page = "book";
   else if (name === "fuentes") page = "sources";
@@ -185,7 +191,8 @@ function render(scroll = false, focus?: string, sync = true) {
   root.innerHTML = `<header><div class="wrap top"><button class="brand" data-act="home" aria-label="Inicio de ATLAS LUSC">${logo}<span>ATLAS <b>LUSC</b></span></button>
  <nav aria-label="Secciones">${(Object.keys(nav) as (keyof typeof nav)[]).map((key) => `<button data-act="${key}" ${page === key ? 'aria-current="page"' : ""}>${icon(key)}${nav[key]}${key === "book" && entries.length ? `<small>${entries.length}</small>` : ""}</button>`).join("")}</nav>
  <button class="project-link" data-act="project" ${page === "project" ? 'aria-current="page"' : ""}>El proyecto ${icon("right")}</button></div></header>
- <main class="wrap">${content}</main><footer class="wrap"><span>ATLAS LUSC &nbsp; / &nbsp; v0.4</span><span>Investigación descriptiva · Sin pronósticos ni recomendaciones individuales</span>${link(repo, "Código en GitHub")}</footer>`;
+ <main class="wrap">${content}</main><footer class="wrap"><span>ATLAS LUSC &nbsp; / &nbsp; v0.5</span><span>Investigación descriptiva · Sin pronósticos ni recomendaciones individuales</span>${link(repo, "Código en GitHub")}</footer>`;
+  if (page === "pathology") bindPathology();
   if (page === "discover") bindDiscovery(imported, message);
   const filterPanel = root.querySelector("details.filter-panel");
   if (filterPanel instanceof HTMLDetailsElement) filterPanel.open = expanded;
@@ -223,7 +230,7 @@ function exportFile(format: "csv" | "md") {
   const text =
     format === "csv"
       ? csv(items)
-      : `# ATLAS LUSC · Investigación descriptiva (v0.4)\n\n${items.map(markdown).join("\n\n---\n\n")}\n`;
+      : `# ATLAS LUSC · Investigación descriptiva (v0.5)\n\n${items.map(markdown).join("\n\n---\n\n")}\n`;
   download(`ATLAS-${base}.${format}`, text, format === "csv" ? "text/csv" : "text/markdown");
   modal.close();
 }

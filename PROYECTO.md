@@ -1,5 +1,7 @@
 # ¿Qué sabemos a los 24 meses?
 
+[Patología computacional v0.5 · análisis de IGNITE y protocolo para vincular imágenes y respuesta](PATOLOGIA.md)
+
 [Cribado de 14 fuentes, análisis de disponibilidad y prioridades de acceso](INVESTIGACION.md)
 
 La pregunta de ATLAS LUSC es qué proporción de las personas que respondieron al tratamiento conserva la respuesta más allá de dos años. Primero hay que identificar quiénes entran en el cálculo, cuándo empieza el seguimiento y cuántas personas siguen bajo observación.

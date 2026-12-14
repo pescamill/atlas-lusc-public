@@ -1,5 +1,7 @@
 # ¿Dónde estudiar respuestas excepcionales en LUSC con PD-L1 negativo?
 
+[Patología computacional v0.5 · análisis de IGNITE y protocolo para vincular imágenes y respuesta](PATOLOGIA.md)
+
 **ATLAS LUSC v0.4 · 14 de diciembre de 2026** · [Repetir el cribado](https://pescamill.github.io/atlas-lusc-public/#investigar) · [Protocolo](PROYECTO.md)
 
 **Ninguna de las 14 fuentes revisadas permite estimar con datos públicos individuales la duración de respuesta en el subgrupo exacto.** El primer paso útil es solicitar el desglose de KEYNOTE-407. CANOPY-1 ofrece una segunda vía para investigar el mismo esquema. Ya se pueden estudiar la cobertura de biomarcadores en dos cohortes abiertas y la respuesta objetiva en una.

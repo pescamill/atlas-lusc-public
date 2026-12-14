@@ -18,6 +18,8 @@ import {
 } from "./trial.ts";
 
 const paths = {
+  pathology:
+    '<path d="m8 4 3-2 6 8-4 3zM5 21h14M10 17h9M7 14a7 7 0 0 1 2-7M3 14h8m-5 1a7 7 0 0 0 6 6"/>',
   discover: '<circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/>',
   trial: '<path d="M3 20h18M5 16l5-6 4 3 6-9M15 4h5v5"/>',
   cohort:

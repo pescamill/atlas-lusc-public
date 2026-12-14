@@ -56,6 +56,8 @@ for (const input of Object.keys(bundle.metafile.inputs)) {
   if (
     input !== "<define:DISCOVERY_DATA>" &&
     input !== "<define:SU2C_SUMMARY>" &&
+    input !== "pathology/summary.json" &&
+    !/^pathology\/(core|linked|images|annotate)\.ts$/.test(input) &&
     !/^src\/[a-z]+\.ts$/.test(input)
   )
     throw Error(`Entrada no prevista · ${input}`);
@@ -71,7 +73,8 @@ const fonts = ["inter", "source-serif-4"].map((name) => {
 const css =
   readFileSync("src/app.css", "utf8") +
   readFileSync("src/visor.css", "utf8") +
-  readFileSync("src/discover.css", "utf8");
+  readFileSync("src/discover.css", "utf8") +
+  readFileSync("src/pathology.css", "utf8");
 const title = "Investigación en cáncer pulmonar escamoso";
 const page = `<!doctype html>
 <html lang="es"><head><meta charset="utf-8">

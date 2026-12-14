@@ -68,6 +68,62 @@ try {
   assert.match(await p.innerText("#ready"), /0 de 14/);
   await audit();
   for (const w of [320, 390, 768, 1024, 1440]) await screen("investigar", w);
+  await p.click("nav [data-act=pathology]");
+  assert.equal(await p.innerText("#pmedian"), "3.16 %");
+  await p.click("[data-radius='25']");
+  assert.equal(await p.innerText("#pmedian"), "1.19 %");
+  await audit();
+  for (const w of [320, 390, 851, 1024, 1440]) await screen("patologia", w);
+  await p.click("[data-path=lab]");
+  await audit();
+  for (const w of [320, 390, 1024, 1440]) await screen("region", w);
+  const tile = await p.locator("#tissue").screenshot();
+  await p.fill("#mpp", "0.5");
+  await p
+    .locator("#rawslide")
+    .setInputFiles({ name: "fiction.png", mimeType: "image/png", buffer: tile });
+  await p.waitForSelector("#manual");
+  for (const [x, y] of [
+    [16, 20],
+    [145, 27],
+    [125, 150],
+  ])
+    await p.locator("#tissue").click({ position: { x, y } });
+  await p.click("#apply");
+  await p.selectOption("#classpick", "5");
+  for (const [x, y] of [
+    [100, 20],
+    [230, 22],
+    [180, 105],
+  ])
+    await p.locator("#tissue").click({ position: { x, y } });
+  await p.click("#apply");
+  const [maskDownload] = await Promise.all([p.waitForEvent("download"), p.click("#save-mask")]);
+  const maskBuffer = await readFile(await maskDownload.path());
+  const previous = await p.innerText("#spatial");
+  assert.match(previous, /100.00 %/);
+  await p.locator("#mask").setInputFiles({ name: "map.png", mimeType: "image/png", buffer: maskBuffer });
+  await p.waitForFunction(() => document.querySelector("#vertices").textContent.includes("0 polígonos"));
+  assert.equal(await p.innerText("#spatial"), previous);
+  await p.click("[data-path=compare]");
+  await audit();
+  await screen("cruce", 320);
+  await p.fill("#mpp", "0.5");
+  const paired =
+    "row_id,stage,tps_pct,line,regimen,smoking,response,dor_months,dor_event,tmb_available\n803812,IV,0,1,407,,PR,36,1,0\n2,IV,0,1,407,,PR,24,0,1";
+  await p
+    .locator("#clinical")
+    .setInputFiles({ name: "test.csv", mimeType: "text/csv", buffer: Buffer.from(paired) });
+  await p
+    .locator("#masks")
+    .setInputFiles({ name: "803812_1.png", mimeType: "image/png", buffer: maskBuffer });
+  await p.click("#runpath");
+  await p.waitForSelector("#paired .tally");
+  assert.match(await p.innerText("#paired"), /Censura hasta 24 meses\s*1/);
+  const [pathFile] = await Promise.all([p.waitForEvent("download"), p.click("#path-export")]);
+  assert.doesNotMatch(await readFile(await pathFile.path(), "utf8"), /803812/);
+  assert.ok(!JSON.stringify(await context.storageState()).includes("803812"));
+  await p.click("nav [data-act=discover]");
   await p.selectOption("#question", "coverage");
   assert.match(await p.innerText("#ready"), /2 de 14/);
   await p.check("#needtmb");

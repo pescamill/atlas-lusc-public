@@ -1,0 +1,134 @@
+{
+  "record": 17735903,
+  "regions": 408,
+  "squamous": 152,
+  "cases": 30,
+  "pdl1Overlap": 4,
+  "fields": [
+    "patient_id",
+    "roi_id",
+    "name",
+    "task",
+    "source",
+    "specimen_type",
+    "organ",
+    "histological_subtype",
+    "stain",
+    "scanner",
+    "image_path",
+    "annotation_path",
+    "shape",
+    "area_mm2",
+    "split",
+    "validation_fold",
+    "original_tcga_id"
+  ],
+  "pairedError50": {
+    "n": 14,
+    "quartiles": [
+      0.347,
+      1.836,
+      9.678
+    ]
+  },
+  "tumorCases": 29,
+  "testRegions": 58,
+  "testCases": 14,
+  "dice": {
+    "2": {
+      "pooled": 0.9178,
+      "byCase": {
+        "n": 14,
+        "quartiles": [
+          0.867,
+          0.917,
+          0.967
+        ]
+      }
+    },
+    "4": {
+      "pooled": 0.8485,
+      "byCase": {
+        "n": 14,
+        "quartiles": [
+          0.722,
+          0.777,
+          0.857
+        ]
+      }
+    },
+    "5": {
+      "pooled": 0.6661,
+      "byCase": {
+        "n": 11,
+        "quartiles": [
+          0.058,
+          0.491,
+          0.688
+        ]
+      }
+    },
+    "8": {
+      "pooled": 0.8778,
+      "byCase": {
+        "n": 13,
+        "quartiles": [
+          0.345,
+          0.69,
+          0.889
+        ]
+      }
+    }
+  },
+  "bands": {
+    "25": {
+      "n": 28,
+      "quartiles": [
+        0.0,
+        1.191,
+        8.469
+      ]
+    },
+    "50": {
+      "n": 28,
+      "quartiles": [
+        0.0,
+        3.164,
+        11.818
+      ]
+    },
+    "100": {
+      "n": 28,
+      "quartiles": [
+        0.0,
+        5.294,
+        14.532
+      ]
+    }
+  },
+  "roiSpread": {
+    "n": 26,
+    "quartiles": [
+      0.0,
+      5.768,
+      31.112
+    ]
+  },
+  "evaluableRegions": 90,
+  "tumorPercent": {
+    "n": 30,
+    "quartiles": [
+      24.941,
+      30.98,
+      37.03
+    ]
+  },
+  "inflammationPercent": {
+    "n": 30,
+    "quartiles": [
+      0.0,
+      1.828,
+      10.879
+    ]
+  }
+}
