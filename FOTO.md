@@ -2,6 +2,8 @@
 
 [Abrir Foto rápida](https://pescamill.github.io/atlas-lusc-public/#foto) · [Algoritmo](pathology/photo.ts) · [Interfaz](src/photo.ts) · [Resultados agregados](pathology/photo-check.json)
 
+En v0.7, la vista predeterminada muestra [Estructuras](ESTRUCTURAS.md). Elige **Zonas oscuras** o **Violeta** para reproducir las lecturas de color descritas aquí.
+
 **¿Qué se conserva en una foto de baja calidad?** En 14 campos públicos, el sector con mayor concentración de tonos oscuros se conservó en los 14 al comprimirlos a JPEG y en 8 al combinar reducción, desenfoque y compresión. Incluso con la imagen original, ese sector coincidió con el máximo de inflamación anotada en solo 2 de 6 campos evaluables. Estas observaciones sirven para revisar el encuadre y el color de la foto.
 
 ## Cómo leer una foto

@@ -72,6 +72,22 @@ try {
   await p.click("a.quicklink");
   await p.click("#qdemo");
   assert.equal(await p.locator("#qfields article").count(), 2);
+  assert.equal(await p.inputValue("#qscale"), "photo");
+  assert.match(await p.innerText("#qfields"), /Persistentes por/);
+  assert.match(await p.innerText("#qfields"), /al quitar 5 % y 10 %/);
+  await p.selectOption("#qquality", "blur");
+  assert.match(await p.innerText("#qscores"), /0,67/);
+  await p.selectOption("#qscale", "20x");
+  assert.match(await p.innerText("#qfields"), /Posibles linfocitos/);
+
+  await audit();
+  await screen("estructuras", 390);
+  const [struct] = await Promise.all([p.waitForEvent("download"), p.click("#qmeasure")]);
+  const exported = await readFile(await struct.path(), "utf8");
+  assert.match(exported, /0.50 um/);
+  assert.doesNotMatch(exported, /data:image/);
+  await p.selectOption("#qscale", "photo");
+
   await audit();
   for (const w of [320, 390, 768, 1440]) await screen("foto", w);
   await p.click("[data-qmode='0']");
@@ -92,6 +108,11 @@ try {
   await p.setInputFiles("#qfile", { name: "private-example.png", mimeType: "image/png", buffer: photo });
   await p.waitForSelector(".qresult");
   assert.equal(await p.locator("#qfields article").count(), 1);
+  assert.equal(await p.inputValue("#qscale"), "photo");
+  const [pointsFile] = await Promise.all([p.waitForEvent("download"), p.click("#qmeasure")]);
+  const pointsCsv = await readFile(await pointsFile.path(), "utf8");
+  assert.doesNotMatch(pointsCsv, /private-example|base64/);
+  assert.match(pointsCsv, /Puntos sin identidad celular/);
   const [colorFile] = await Promise.all([p.waitForEvent("download"), p.click("#qcsv")]);
   const output = await readFile(await colorFile.path(), "utf8");
   assert.match(output, /Imagen local/);

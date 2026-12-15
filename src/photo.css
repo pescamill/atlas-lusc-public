@@ -169,3 +169,72 @@
     flex-wrap: wrap;
   }
 }
+#qbuttons {
+  flex-wrap: wrap;
+}
+#qstructure,
+.qbench {
+  margin: 18px 0;
+}
+.qbench select,
+#qstructure select {
+  display: block;
+  margin: 7px 0 15px;
+  max-width: 100%;
+  width: 340px;
+  color: #183c41;
+  background: white;
+  border: 1px solid #8caba8;
+  padding: 10px;
+  border-radius: 8px;
+}
+.qbench label,
+#qstructure label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 15px;
+}
+.qanalysis:not(:empty) {
+  border-bottom: 1px solid #bfd5d2;
+  padding: 18px 0;
+  margin: 0 0 16px;
+}
+.qanalysis .qresult {
+  border: 0;
+  margin-top: 4px;
+  padding-top: 4px;
+}
+.qanalysis .qresult b {
+  white-space: nowrap;
+}
+#qscores {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 10px;
+}
+.qscore {
+  padding: 14px;
+  background: #f2f7f6;
+  border-radius: 9px;
+  font-size: 14px;
+}
+.qscore small {
+  display: block;
+  font-size: 12px;
+  color: #405b5d;
+}
+.qscore div:nth-child(2) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+.qscore meter {
+  flex: 1;
+  width: 90px;
+  height: 16px;
+}
+.qscore meter::-webkit-meter-optimum-value {
+  background: #00776a;
+}

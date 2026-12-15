@@ -57,7 +57,8 @@ for (const input of Object.keys(bundle.metafile.inputs)) {
     input !== "<define:DISCOVERY_DATA>" &&
     input !== "<define:SU2C_SUMMARY>" &&
     input !== "pathology/summary.json" &&
-    !/^pathology\/(core|linked|images|annotate|photo)\.ts$/.test(input) &&
+    !/^pathology\/(cells|tissue)-(model|scores)\.json$/.test(input) &&
+    !/^pathology\/(core|linked|images|annotate|photo|features|structure)\.ts$/.test(input) &&
     !/^src\/[a-z]+\.ts$/.test(input)
   )
     throw Error(`Entrada no prevista · ${input}`);

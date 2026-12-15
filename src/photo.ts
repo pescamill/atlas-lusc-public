@@ -10,21 +10,29 @@ import {
   sectors,
 } from "../pathology/photo.ts";
 import { title, icon, link, download, esc } from "./view.ts";
+import {
+  benchmark,
+  scores,
+  structureTools,
+  runStudy,
+  describeStudy,
+  structureCsv,
+} from "./structure.ts";
 import { toCsv } from "./screen.ts";
 
 const method = "https://github.com/pescamill/atlas-lusc-public/blob/main/FOTO.md";
 const letter = (i: number) => "ABCD"[i] ?? "";
 const fmt = (v: number | null) => (v === null ? "Sin dato" : `${v.toFixed(1)} %`);
 const areaKeys = ["x", "y", "w", "h"] as const;
-const views = ["Original", "Zonas oscuras", "Violeta"];
+const views = ["Original", "Zonas oscuras", "Violeta", "Estructuras"];
 const brief =
   "Señal de color y contraste. No determina células, infiltración inmune, necrosis, PD-L1 ni respuesta al tratamiento.";
 export function photoView() {
   return (
     title(
-      "Patología · Foto rápida · v0.6",
+      "Patología · Foto rápida · v0.7",
       "Explorar una foto de la biopsia",
-      "Selecciona los campos de microscopía y compara la distribución de tonos sin necesitar una escala.",
+      "Busca patrones que persisten al reducir una foto o explora núcleos y tejido en un recorte H&E digital calibrado.",
     ) +
     `<section id="quick">
  <div class="panel qbar"><div><h2>Foto o captura de pantalla</h2>
@@ -36,14 +44,15 @@ export function photoView() {
  <div id="qstart" class="pgrid">
  <article class="panel pathcard"><div class="kicker">Cómo funciona</div>
  <h2>Primero, comprueba el encuadre</h2><p>Buscaremos hasta cuatro zonas rosadas o violetas. Si el papel, un borde o un reflejo entran en la selección, puedes volver a delimitar cada campo.</p>
- <p>El mapa divide el campo en nueve sectores y señala dónde se concentran los tonos más oscuros. La vista violeta muestra qué píxeles pasan el filtro de color.</p>
+ <p>Estructuras compara puntos oscuros a dos resoluciones. Con una imagen H&E digital y su escala original puedes activar los modelos de núcleos y tejido.</p>
  <button id="qdemo" class="text">Probar con un ejemplo sintético ${icon("right")}</button></article>
  <aside class="panel pathcard verdictbox"><div class="kicker">Alcance exploratorio</div><h2>El color depende de la captura</h2>
  <p>La impresión, la iluminación y el desenfoque pueden cambiar la lectura. ${brief}</p>
  <p>Si tienes un recorte calibrado o una máscara, usa el laboratorio de patología.</p><a class="text" href="#patologia">Ir a Patología ${icon("right")}</a></aside></div>
  <section id="qwork" hidden>
- <div class="qtools"><div class="actions" id="qbuttons">${views.map((name, i) => `<button class="btn" data-qmode="${i}" aria-pressed="${i === 1}">${name}</button>`).join("")}</div>
- <div class="actions"><button class="text" id="qedit">Ajustar recortes</button><button class="btn" id="qcsv">${icon("download")} CSV</button></div></div>
+ <div class="qtools"><div class="actions" id="qbuttons">${views.map((name, i) => `<button class="btn" data-qmode="${i}" aria-pressed="${i === 3}">${name}</button>`).join("")}</div>
+ <div class="actions"><button class="text" id="qedit">Ajustar recortes</button><button class="btn" id="qcsv">${icon("download")} CSV de color</button></div></div>
+ ${structureTools()}
  <div id="qcrop" class="panel pathcard" hidden>
  <h2>Ajustar un campo</h2>
  <p>La vista de ajuste muestra el documento completo. Arrastra un rectángulo dentro de la microfotografía o usa las coordenadas en píxeles de la vista de trabajo.</p>
@@ -53,6 +62,7 @@ export function photoView() {
  <p id="qlegend"></p><div id="qfields"></div>
  <article class="panel pathcard qconclusion"><h2>Lectura exploratoria</h2><p id="qread"></p><p>${brief} En la prueba con imágenes públicas, la zona más oscura coincidió con la de mayor inflamación anotada en solo 2 de 6 campos evaluables.</p><p>El CSV contiene mediciones y resultados de los filtros, sin imágenes, nombres ni ubicaciones en la página.</p></article>
  </section>
+ ${benchmark()}
  <details class="panel pathcard qmethod"><summary>¿Qué tan estable es esta lectura? ${icon("down")}</summary>
  <p>La cuadrícula muestra qué porcentaje de los píxeles rosados o violetas de cada sector pertenece al 20 % más oscuro de todo el campo. El control de encuadre repite la búsqueda quitando el 5 % y luego el 10 % de cada borde del original. Se omiten los sectores con menos de 35 % de color compatible. El resaltado indica concentración relativa, sin significado clínico.</p>
  <p>En 14 imágenes públicas de personas diferentes, la zona máxima coincidió en 14 al recomprimir a JPEG, en 10 al reducir también el tamaño y en 8 al añadir desenfoque. Un cambio de color alteró la fracción violeta en una mediana de 19,1 puntos porcentuales. No se validó la impresión en papel.</p>
@@ -84,7 +94,7 @@ async function decode(file: File) {
     ctx.fillStyle = "white";
     ctx.fillRect(0, 0, canvas.width, canvas.height);
     ctx.drawImage(bitmap, 0, 0, canvas.width, canvas.height);
-    return ctx.getImageData(0, 0, canvas.width, canvas.height);
+    return { pixels: ctx.getImageData(0, 0, canvas.width, canvas.height), resized: scale !== 1 };
   } finally {
     bitmap.close();
   }
@@ -95,8 +105,10 @@ function example() {
     for (let x = 0; x < a.width; x++) {
       const k = 4 * (y * a.width + x);
       const left = x < 350;
-      const block = Math.hypot(x - (left ? 110 : 580), y - (left ? 100 : 186)) < 86;
-      const v = Math.floor(6 * Math.sin(0.17 * x) + 6 * Math.cos(0.31 * y));
+      const block =
+        Math.hypot((x % 32) - 16, (y % 35) - 17) < 5 ||
+        Math.hypot(x - (left ? 110 : 580), y - (left ? 100 : 186)) < 86;
+      const v = Math.floor(8 * Math.sin(0.47 * x) + 8 * Math.cos(0.81 * y));
       const border = x < 12 || x > 687 || y < 12 || y > 287 || Math.abs(x - 350) < 6;
       const color = border
         ? [60, 60, 60, 255]
@@ -112,7 +124,7 @@ function card(scan: Checked, i: number) {
   const { w, h } = scan.box;
   return `<article class="panel pathcard"><div class="phead"><h2>Campo ${letter(i)}</h2><button data-qadjust="${i}" class="text">Ajustar ${icon("right")}</button></div>
  <div class="qstage"><canvas aria-label="Campo ${letter(i)}"></canvas></div>
- <p>${w} × ${h} px · ${fmt(scan.coverage * 100)} de tonos compatibles</p>
+ <div class="qanalysis"></div><p>${w} × ${h} px · ${fmt(scan.coverage * 100)} de tonos compatibles</p>
  ${
    scan.refusal
      ? `<p class="qalert">Sin estimación. ${esc(scan.refusal)}</p>`
@@ -129,7 +141,7 @@ function paintField(canvas: HTMLCanvasElement, image: ImageData, s: Scan, mode: 
   canvas.width = w;
   canvas.height = h;
   ctx.putImageData(image, -x, -y);
-  if (s.refusal || mode === 0) return;
+  if (s.refusal || mode === 0 || mode === 3) return;
   if (mode === 2) {
     const layer = ctx.getImageData(0, 0, w, h);
     for (let j = 0; j < s.mask.length; j++)
@@ -170,10 +182,18 @@ export function bindPhoto() {
   const file = $<HTMLInputElement>("file"),
     page = $<HTMLCanvasElement>("page"),
     target = $<HTMLSelectElement>("target");
+  const scale = $<HTMLSelectElement>("scale"),
+    quality = $<HTMLSelectElement>("quality");
+  quality.onchange = () => {
+    $("scores").innerHTML = scores(
+      quality.value === "blur" ? "blur" : quality.value === "jpeg" ? "jpeg" : "digital",
+    );
+  };
+  let studies: ReturnType<typeof runStudy>[] = [];
   let image: ImageData | undefined,
     boxes: Box[] = [],
     scans: Checked[] = [],
-    mode = 1,
+    mode = 3,
     version = 0,
     demo = false;
   const describe = (s: string) => {
@@ -184,9 +204,12 @@ export function bindPhoto() {
     image = undefined;
     boxes = [];
     scans = [];
+    studies = [];
+    scale.value = "photo";
+    scale.disabled = false;
     file.value = "";
     demo = false;
-    mode = 1;
+    mode = 3;
     start = undefined;
     target.replaceChildren();
     for (const k of areaKeys) field(k).value = "";
@@ -203,11 +226,28 @@ export function bindPhoto() {
   function display() {
     if (!image) return;
     const a = image;
+    studies = [];
+    $("structure").hidden = mode !== 3;
+    const origin = scale.disabled
+      ? "photo"
+      : scale.value === "20x"
+        ? "20x"
+        : scale.value === "40x"
+          ? "40x"
+          : "photo";
+    $("scalehelp").textContent = scale.disabled
+      ? "La imagen superaba 2200 px y se redujo. Para usar los modelos abre un recorte digital original más pequeño."
+      : origin === "photo"
+        ? "Deja esta opción para documentos impresos y fotos de teléfono. Los modelos celulares y de tejido están desactivados sin escala."
+        : "Solo para recortes digitales originales con escala confirmada en el archivo. Las etiquetas son hipótesis de investigación. No uses esta opción para fotos de informes.";
     $("legend").textContent =
       [
         "Recortes sin superposición. Comprueba que solo incluyan tejido.",
         "Cada cifra indica qué parte del sector pertenece al 20 % más oscuro del campo. El máximo se marca en verde.",
         "El amarillo señala píxeles que cumplen el filtro violeta oscuro.",
+        origin === "photo"
+          ? "Los puntos verdes siguen visibles a mitad de resolución. Los blancos solo se detectaron en la vista original. Ninguno identifica células."
+          : "Verde · posible linfocito. Blanco · otro candidato a núcleo. Bloques violetas · epitelio tumoral, azules · posible estroma. Sin relleno · otros, mixtos o borde incompleto.",
       ][mode] ?? "";
     for (const button of root?.querySelectorAll<HTMLElement>("[data-qmode]") ?? [])
       button.setAttribute("aria-pressed", String(Number(button.dataset.qmode) === mode));
@@ -215,9 +255,20 @@ export function bindPhoto() {
       .querySelectorAll("canvas")
       .forEach((c, i) => {
         const s = scans[i];
-        if (s) paintField(c, a, s, mode);
+        if (!s) return;
+        paintField(c, a, s, mode);
+        const el = c.closest("article")?.querySelector(".qanalysis");
+        if (!el) return;
+        el.innerHTML = "";
+        if (mode === 3) {
+          const out = runStudy(c, s, origin);
+          studies.push(out);
+          el.innerHTML = describeStudy(out);
+        }
       });
+    $("measure").hidden = !studies.some((s) => s.result);
   }
+  scale.onchange = display;
   function redraw() {
     if (!image) return;
     const a = image;
@@ -245,8 +296,9 @@ export function bindPhoto() {
     try {
       const next = await decode(f);
       if (token !== version || !root?.isConnected) return;
-      image = next;
-      boxes = panels(next);
+      image = next.pixels;
+      scale.disabled = next.resized;
+      boxes = panels(image);
       redraw();
     } catch (e) {
       if (token === version) {
@@ -376,6 +428,14 @@ export function bindPhoto() {
       boxes[Number(target.value)] = next;
       redraw();
     }
+    if (b.id === "qmeasure") {
+      if (!$("crop").hidden) {
+        $("error").textContent = "Aplica o cancela los cambios antes de exportar.";
+        return;
+      }
+      download("ATLAS-estructuras.csv", structureCsv(studies, demo), "text/csv");
+      return;
+    }
     if (b.id === "qcsv") {
       if (!$("crop").hidden) {
         $("error").textContent = "Aplica o cancela los cambios antes de exportar.";
@@ -383,7 +443,7 @@ export function bindPhoto() {
       }
       const csv = toCsv([
         [
-          "ATLAS v0.6 · solo color, sin interpretación clínica",
+          "ATLAS v0.7 · solo color, sin interpretación clínica",
           "Campo",
           "Ancho px",
           "Alto px",

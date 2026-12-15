@@ -63,15 +63,14 @@ def selection():
     return [v["name"] for v in selected.values()]
 
 
-def main():
+def retrieve(names, folder):
     prepare()
     tail = DATA / "tail.bin"
     if not tail.exists():
         tail.write_bytes(fetch(START, SIZE - 1))
-    folder = DATA / "tiles"
     folder.mkdir(exist_ok=True)
     with ZipFile(Directory(tail.read_bytes())) as z:
-        for i, name in enumerate(selection()):
+        for i, name in enumerate(names):
             rec = z.getinfo("images/he/" + name + ".png")
             dest = folder / (name + ".png")
             if rec.compress_type not in (ZIP_STORED, ZIP_DEFLATED):
@@ -94,8 +93,8 @@ def main():
             if zlib.crc32(data) != rec.CRC or len(data) != rec.file_size:
                 raise ValueError("CRC mismatch")
             dest.write_bytes(data)
-            print(i + 1, "of 14 verified", flush=True)
+            print(i + 1, "of", len(names), "verified", flush=True)
 
 
 if __name__ == "__main__":
-    main()
+    retrieve(selection(), DATA / "tiles")

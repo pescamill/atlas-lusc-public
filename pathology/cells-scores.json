@@ -1,0 +1,62 @@
+{
+  "trainFields": 35,
+  "testFields": 22,
+  "scores": {
+    "digital": {
+      "nuclei": {
+        "matches": 1221,
+        "calls": 1391,
+        "reference": 3252,
+        "precision": 0.8778,
+        "recall": 0.3755,
+        "f1": 0.526
+      },
+      "lymphocytes": {
+        "matches": 1130,
+        "calls": 1329,
+        "reference": 1674,
+        "precision": 0.8503,
+        "recall": 0.675,
+        "f1": 0.7526
+      }
+    },
+    "jpeg": {
+      "nuclei": {
+        "matches": 1207,
+        "calls": 1352,
+        "reference": 3252,
+        "precision": 0.8928,
+        "recall": 0.3712,
+        "f1": 0.5243
+      },
+      "lymphocytes": {
+        "matches": 1113,
+        "calls": 1276,
+        "reference": 1674,
+        "precision": 0.8723,
+        "recall": 0.6649,
+        "f1": 0.7546
+      }
+    },
+    "blur": {
+      "nuclei": {
+        "matches": 1166,
+        "calls": 1275,
+        "reference": 3252,
+        "precision": 0.9145,
+        "recall": 0.3585,
+        "f1": 0.5151
+      },
+      "lymphocytes": {
+        "matches": 881,
+        "calls": 958,
+        "reference": 1674,
+        "precision": 0.9196,
+        "recall": 0.5263,
+        "f1": 0.6695
+      }
+    }
+  },
+  "trainPeople": 9,
+  "testPeople": 7
+}
