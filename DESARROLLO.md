@@ -1,5 +1,7 @@
 # Desarrollo y verificación
 
+[Descubrimiento molecular v1.0 · Resultados de SU2C-MARK, método y reproducción](MOLECULAR.md)
+
 [Patología computacional v0.5 · análisis de IGNITE y protocolo para vincular imágenes y respuesta](PATOLOGIA.md)
 
 Para usar ATLAS basta con [abrir la aplicación web](https://pescamill.github.io/atlas-lusc-public/). Esta guía está dirigida a quienes quieran reproducir la auditoría, modificar el código o publicar una actualización.

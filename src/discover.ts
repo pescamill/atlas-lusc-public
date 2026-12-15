@@ -146,7 +146,7 @@ export function discovery(data: Dataset | undefined) {
       `Investigación · ${date}`,
       "¿Qué cohortes podemos analizar?",
       "Busca evidencia sobre respuestas excepcionales en cáncer pulmonar escamoso con PD-L1 negativo.",
-      `<a href="#duracion" class="btn">Respuestas a dos años ${icon("right")}</a>`,
+      `<a href="#molecular" class="btn primary">Explorar ADN y ARN ${icon("right")}</a><a href="#duracion" class="btn">Respuestas a dos años ${icon("right")}</a>`,
     ) + discoveryContent(data)
   );
 }

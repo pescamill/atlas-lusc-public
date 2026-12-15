@@ -1,5 +1,7 @@
 # ¿Qué sabemos a los 24 meses?
 
+[Descubrimiento molecular v1.0 · Resultados de SU2C-MARK, método y reproducción](MOLECULAR.md)
+
 [Patología computacional v0.5 · análisis de IGNITE y protocolo para vincular imágenes y respuesta](PATOLOGIA.md)
 
 [Cribado de 14 fuentes, análisis de disponibilidad y prioridades de acceso](INVESTIGACION.md)

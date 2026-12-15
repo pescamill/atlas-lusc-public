@@ -30,7 +30,7 @@ const brief =
 export function photoView() {
   return (
     title(
-      "Patología · Foto rápida · v0.9",
+      "Patología · Foto rápida · v1.0",
       "Explorar una foto de la biopsia",
       "Busca patrones que persisten al reducir una foto o explora núcleos y tejido en un recorte H&E digital calibrado.",
     ) +
@@ -444,7 +444,7 @@ export function bindPhoto() {
       }
       const csv = toCsv([
         [
-          "ATLAS v0.9 · solo color, sin interpretación clínica",
+          "ATLAS v1.0 · solo color, sin interpretación clínica",
           "Campo",
           "Ancho px",
           "Alto px",

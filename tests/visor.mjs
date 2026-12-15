@@ -69,6 +69,52 @@ try {
   await audit();
   for (const w of [320, 390, 768, 1024, 1440]) await screen("investigar", w);
 
+  await p.click('a[href="#molecular"]');
+  await p.waitForSelector("#mresults .mrow");
+  assert.match(await p.innerText("#mresults"), /86,50 \/ 57,00/);
+  await p.click('[data-pop="nsclc"]');
+  assert.match(await p.innerText("#mresults"), /137,00 \/ 34,00/);
+  await p.click('[data-pop="rest"]');
+  assert.match(await p.innerText("#mresults"), /149,00 \/ 28,00/);
+  await p.click('[data-pop="negative"]');
+  assert.match(await p.innerText("#mresults"), /Comparación insuficiente/);
+  await p.selectOption("#mend", "responders");
+  assert.match(await p.innerText("#mresults"), /730/);
+  await p.selectOption("#mend", "bor");
+  await p.selectOption("#mpop", "lusc");
+
+  await audit();
+  for (const w of [320, 390, 768, 1024, 1440]) await screen("molecular", w);
+  const [mout] = await Promise.all([p.waitForEvent("download"), p.click("#mout")]);
+  const allM = (await readFile(await mout.path(), "utf8")).trim().split("\n");
+  assert.equal(allM.length, 136);
+  assert.ok(allM.every((row) => row.split(/,(?=(?:[^"]*"[^"]*")*[^"]*$)/).length === 32));
+  const [mt] = await Promise.all([p.waitForEvent("download"), p.click("#mtemplate")]);
+  const mh = await readFile(await mt.path(), "utf8");
+  const mf =
+    mh +
+    Array.from(
+      { length: 10 },
+      (_, i) => `${980700 + i},IV,0,1,407,,PR,${i < 5 ? "25,0" : "24,1"},1,LUSC,1,${i + 10},,,,,`,
+    ).join("\n");
+  const openPanel = async (text) =>
+    p
+      .locator("#mfile")
+      .setInputFiles({ name: "ficticio.csv", mimeType: "text/csv", buffer: Buffer.from(text) });
+  await openPanel(mf);
+  await p.waitForSelector("#mexport");
+  await audit();
+  await screen("mcohorte", 320);
+  const [mo] = await Promise.all([p.waitForEvent("download"), p.click("#mexport")]);
+  const panelExport = await readFile(await mo.path(), "utf8");
+  assert.match(panelExport, /delta_Cliff/);
+  assert.doesNotMatch(panelExport + JSON.stringify(await context.storageState()), /98070|ficticio/);
+  await openPanel(mf.replace("980701", "980700"));
+  await p.waitForFunction(() => document.querySelector("#mlocal").textContent.includes("repetido"));
+  assert.equal(await p.locator("#mexport").count(), 0);
+  await p.click("#mclear");
+  assert.equal(await p.innerText("#mlocal"), "");
+  await p.click("nav [data-act=discover]");
   await p.click('a[href="#duracion"]');
   await p.waitForSelector("#lstrict");
   assert.equal(await p.innerText("#lstrict"), "6–14");

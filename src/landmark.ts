@@ -16,7 +16,7 @@ const scenario = (a: Allowance) =>
 export function landmarkView() {
   return (
     title(
-      "KEYNOTE-407 · Análisis de sensibilidad · v0.9",
+      "KEYNOTE-407 · Análisis de sensibilidad · v1.0",
       "¿Cuántas respuestas superaron dos años?",
       "Explora qué recuentos permiten las tablas publicadas en el grupo con PD-L1 inferior al 1 %. El seguimiento individual sigue sin estar disponible.",
     ) +
@@ -104,6 +104,9 @@ Requested summaries, separately by arm and cohort, subject to disclosure control
 2. Cross-tabulate duration and PFS risk-set membership immediately before month 24 using their respective origins. Confirm whether anyone at risk for duration was no longer at risk for PFS. Specify censoring rules, date conventions, subsequent therapy and missed assessments.
 3. Report progression or death and censoring separately before, exactly at and after 24 months. Use unrounded times. Include risk counts at 12, 24, 36 and 48 months, Kaplan-Meier estimates and pointwise 95% confidence intervals.
 4. If feasible, report the number with linkable pretreatment tumor tissue, H&E slides and tissue TMB by assay, units and timing. Please suppress small cells as required.
+
+Molecular addendum (exploratory, conditional on availability)
+Among the confirmed responders above, please cross-tabulate the availability of pretreatment whole-exome data and quality-controlled RNA by documented response duration over 24 months, event at or before 24 months, censoring at or before 24 months, and missing duration. Please identify the number of participants shared with the published KEYNOTE-407 tTMB analysis. If disclosure rules permit, provide group sizes, medians and interquartile ranges for clonal neoantigen counts, total and clonal mutation counts, and cytotoxic, IFN-gamma and T-cell-inflamed expression scores where already computed. Describe assays, units, clonality criteria, signature definitions and missingness. Indicate whether an approved analysis in a secure environment could account for censoring and test these measures in the same participants. Please do not pool histologies, treatment arms or PD-L1 strata.
 
 No patient identifiers, images or individual records are requested. This is an exploratory feasibility inquiry. No causal comparison between responder subsets or individual prediction is intended.`;
 export function bindLandmark() {

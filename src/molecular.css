@@ -1,0 +1,151 @@
+#molecular {
+  display: grid;
+  gap: 18px;
+  overflow-wrap: anywhere;
+}
+#molecular [hidden] {
+  display: none;
+}
+#molecular .limitfilters {
+  margin-top: 20px;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) auto;
+}
+#molecular label {
+  min-width: 0;
+}
+#molecular summary {
+  font-weight: 630;
+  color: var(--teal);
+}
+#molecular details:not(.panel),
+#mexport,
+#mlocal:not(:empty) {
+  margin-top: 16px;
+}
+.mfunnel,
+.mflow {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+  font-size: 13px;
+}
+.mfunnel > div,
+.mflow span,
+.mwarn {
+  background: var(--mint);
+  border-radius: 9px;
+  padding: 10px 14px;
+  color: var(--ink);
+}
+.mfunnel > div {
+  flex: 1 1 95px;
+}
+.mfunnel b,
+.mrow strong {
+  display: block;
+  font-size: 17px;
+  color: var(--ink);
+}
+.mfunnel b {
+  font-size: 23px;
+}
+.verdictbox .mfunnel > div {
+  background: #225053;
+  color: #deeeec;
+}
+.mrow,
+.mc {
+  display: grid;
+  grid-template-columns: 1fr 0.86fr 1.2fr 0.52fr;
+  gap: 24px;
+  font-size: 14px;
+  align-items: center;
+  color: var(--muted);
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+.mc {
+  grid-template-columns: 1fr 1.3fr 1.4fr;
+}
+.mrow h3,
+.mrow b,
+.mc b {
+  color: var(--ink);
+}
+.mrow small {
+  font-size: 13px;
+  color: var(--teal);
+}
+.mblocked {
+  grid-column: 2 / -1;
+}
+.maxis {
+  height: 24px;
+  position: relative;
+  margin: 0 7px 5px;
+  background: linear-gradient(var(--line), var(--line)) center / 100% 1px no-repeat;
+}
+.maxis:before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  height: 100%;
+  border-left: 1px dashed var(--muted);
+}
+.maxis i,
+.maxis b {
+  position: absolute;
+  background: var(--teal);
+  top: 10px;
+  height: 4px;
+  border-radius: 2px;
+}
+.maxis b {
+  margin-left: -6px;
+  height: 12px;
+  width: 12px;
+  top: 6px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px white;
+}
+#mheading {
+  scroll-margin-top: 18px;
+}
+@media (max-width: 880px) {
+  #molecular .limitfilters,
+  .mc {
+    grid-template-columns: 1fr;
+  }
+  .mrow {
+    grid-template-columns: 1fr 1fr;
+  }
+  .mblocked {
+    grid-column: auto;
+  }
+  .mc,
+  .mrow {
+    gap: 10px;
+  }
+}
+@media (max-width: 530px) {
+  .mrow {
+    grid-template-columns: 1fr;
+  }
+  .mfunnel > div {
+    flex-basis: 92px;
+  }
+}
+
+.verdictbox .mfunnel b {
+  color: white;
+}
+
+#molecular .verdictbox a.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: normal;
+  margin-top: 14px;
+  color: var(--teal);
+}

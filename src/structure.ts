@@ -37,7 +37,7 @@ export function benchmark() {
 }
 export function structureTools() {
   return `<div class="panel pathcard" id="qstructure">
- <div class="kicker">Exploración de estructuras · v0.9</div>
+ <div class="kicker">Exploración de estructuras · v1.0</div>
  <h2>¿Qué tipo de imagen tienes?</h2>
  <label>Origen y escala <select id="qscale"><option value="photo">Foto o captura sin escala</option><option value="20x">H&E digital · 0,50 µm/px</option><option value="40x">H&E digital · 0,25 µm/px</option></select></label>
  <p id="qscalehelp"></p>
@@ -88,7 +88,7 @@ export function describeStudy(out: Output) {
 export function structureCsv(data: Output[], demo: boolean) {
   return toCsv([
     [
-      "ATLAS v0.9 · exploratorio",
+      "ATLAS v1.0 · exploratorio",
       "Campo",
       "Origen",
       "Ancho trabajo",
