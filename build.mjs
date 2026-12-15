@@ -78,7 +78,8 @@ const css =
   readFileSync("src/discover.css", "utf8") +
   readFileSync("src/pathology.css", "utf8") +
   readFileSync("src/photo.css", "utf8") +
-  readFileSync("src/paper.css", "utf8");
+  readFileSync("src/paper.css", "utf8") +
+  readFileSync("src/landmark.css", "utf8");
 const title = "Investigación en cáncer pulmonar escamoso";
 const page = `<!doctype html>
 <html lang="es"><head><meta charset="utf-8">

@@ -100,7 +100,7 @@ export const groups: Record<Group, [Arm, Arm]> = {
       ci: [33.6, 53.3],
       dor: subgroup(4.8, 8.1),
       os: series(13.1, [53.4, 25.3, 17.5, 9.7, 7.6], [55, 26, 18, 10, 1]),
-      pfs: series(6, [19.2, 7.7, 5.8, 3.8, null], [20, 8, 6, 2, 0]),
+      pfs: series(6, [19.2, 7.7, 5.8, 3.8, null], [20, 8, 6, 4, 0]),
     },
   ],
   high: [

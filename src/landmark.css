@@ -1,0 +1,74 @@
+#limits {
+  overflow-wrap: anywhere;
+}
+.limitfilters,
+.limitcards,
+.limittable > div {
+  display: grid;
+  gap: 18px;
+  align-items: end;
+  grid-template-columns: 1fr 1fr auto;
+}
+.limitfilters label {
+  font-size: 14px;
+  font-weight: 600;
+}
+.limitfilters select {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  border: 1px solid #a6bbb7;
+  background: white;
+  padding: 10px;
+  border-radius: 8px;
+  color: #173941;
+  margin-top: 7px;
+}
+.limitcards {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+}
+.limitcards strong {
+  display: block;
+  font: 600 38px / 1.2 var(--serif);
+  margin: 15px 0;
+}
+.limitcards h2 {
+  font-size: 19px;
+}
+#limits .panel {
+  margin-bottom: 18px;
+}
+.limittable {
+  margin-top: 20px;
+}
+.limittable > div {
+  grid-template-columns: 0.85fr 1.3fr 1fr 1.25fr;
+  border-top: 1px solid #c2d1cf;
+  align-items: center;
+  padding: 15px 0;
+  font-size: 14px;
+}
+.limittable strong {
+  color: #00635c;
+}
+#limits .refs,
+#limits #lrequest {
+  margin-top: 18px;
+}
+@media (max-width: 900px) {
+  .limitfilters,
+  .limitcards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .limittable > div {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 540px) {
+  .limittable > div {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+}

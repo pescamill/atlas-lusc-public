@@ -1,5 +1,7 @@
 # ¿Dónde estudiar respuestas excepcionales en LUSC con PD-L1 negativo?
 
+[Actualización v0.9 · Límites a dos años, sensibilidad y solicitud de datos](DURACION.md)
+
 [Patología computacional v0.5 · análisis de IGNITE y protocolo para vincular imágenes y respuesta](PATOLOGIA.md)
 
 **ATLAS LUSC v0.4 · 14 de diciembre de 2026** · [Repetir el cribado](https://pescamill.github.io/atlas-lusc-public/#investigar) · [Protocolo](PROYECTO.md)

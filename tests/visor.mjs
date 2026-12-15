@@ -68,6 +68,24 @@ try {
   assert.match(await p.innerText("#ready"), /0 de 14/);
   await audit();
   for (const w of [320, 390, 768, 1024, 1440]) await screen("investigar", w);
+
+  await p.click('a[href="#duracion"]');
+  await p.waitForSelector("#lstrict");
+  assert.equal(await p.innerText("#lstrict"), "6–14");
+  assert.equal(await p.innerText("#lrisk"), "7–14");
+
+  await audit();
+  for (const w of [320, 390, 768, 1024, 1440]) await screen("duracion", w);
+  const [limits] = await Promise.all([p.waitForEvent("download"), p.click("#lout")]);
+  assert.equal((await readFile(await limits.path(), "utf8")).trim().split("\n").length, 33);
+  const [request] = await Promise.all([p.waitForEvent("download"), p.click("#lrequest")]);
+  assert.match(await readFile(await request.path(), "utf8"), /NCT02775435/);
+
+  await p.selectOption("#lassume", "3");
+  assert.equal(await p.innerText("#lstrict"), "6–31");
+  await p.selectOption("#larm", "1");
+  assert.equal(await p.innerText("#lstrict"), "2–10");
+  await p.click("nav [data-act=discover]");
   await p.click("nav [data-act=pathology]");
 
   await p.click('a[href="#papel"]');

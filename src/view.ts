@@ -152,6 +152,7 @@ export function trialView(g: Group, m: Metric, actions: string) {
  ${m === "dor" ? response(g) : survival(g, m)}
  <div class="reference"><div class="refs">${link(`${trialURL}#${linkTarget}`, `Novello et al. · ${m === "dor" ? "Tabla A2" : locator(g, m)}`)}${g === "total" && m === "dor" ? link(`${trialURL}#fig2`, "Figura 2A") : ""}</div><span>Corte del 23 feb 2022</span></div></section>
  <p class="readout">${m === "dor" ? "Ambos grupos recibieron carboplatino y paclitaxel o nab-paclitaxel. Los porcentajes de duración son estimaciones de Kaplan–Meier. Comparar solo a quienes respondieron puede introducir sesgo." : "Ambos grupos recibieron carboplatino y paclitaxel o nab-paclitaxel. Consulta las cifras y las limitaciones de la comparación."}${g === "total" ? " El total incluye 12 personas sin TPS evaluable." : " Los resultados por subgrupo son exploratorios."}</p>
+ ${m === "dor" ? `<a class="text" href="#duracion">Explorar los límites a dos años con TPS &lt; 1 % ${icon("right")}</a>` : ""}
  ${detail(evidence(g, m))}`
   );
 }

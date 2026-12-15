@@ -1,0 +1,15 @@
+KEYNOTE-407 (NCT02775435) | Aggregate feasibility request
+Reference cutoff 23 February 2022, Novello et al., DOI 10.1200/JCO.22.01990
+
+Research question
+How many confirmed responders with baseline PD-L1 TPS below 1% had documented response duration strictly exceeding 24 months on first-line pembrolizumab, carboplatin and paclitaxel or nab-paclitaxel? What was the Kaplan-Meier estimate at 24 months?
+
+Please first reconcile the published experimental-arm subgroup of 95 participants, 64 responders and six documented response durations of at least 48 months. Report the trial subgroup separately from a restricted cohort of pure squamous histology and stage IV at initial diagnosis. Distinguish metastatic recurrence, unknown stage and missing TPS. Please show the sequential counts at each restriction and confirm actual regimen exposure.
+
+Requested summaries, separately by arm and cohort, subject to disclosure controls
+1. Counts of BICR RECIST 1.1 confirmed CR and PR with duration available or missing. Use first evidence of subsequently confirmed response as time zero.
+2. Cross-tabulate duration and PFS risk-set membership immediately before month 24 using their respective origins. Confirm whether anyone at risk for duration was no longer at risk for PFS. Specify censoring rules, date conventions, subsequent therapy and missed assessments.
+3. Report progression or death and censoring separately before, exactly at and after 24 months. Use unrounded times. Include risk counts at 12, 24, 36 and 48 months, Kaplan-Meier estimates and pointwise 95% confidence intervals.
+4. If feasible, report the number with linkable pretreatment tumor tissue, H&E slides and tissue TMB by assay, units and timing. Please suppress small cells as required.
+
+No patient identifiers, images or individual records are requested. This is an exploratory feasibility inquiry. No causal comparison between responder subsets or individual prediction is intended.
