@@ -36,6 +36,7 @@ const catalog = {
   })),
 };
 const define = {
+  MECHANISM_PLAN: JSON.stringify(readFileSync("KEYNOTE-407-mechanisms.txt", "utf8")),
   VALIDATION_SAP: JSON.stringify(readFileSync("KEYNOTE-407-validation.txt", "utf8")),
   SU2C_SUMMARY: JSON.stringify(summary),
   DISCOVERY_DATA: JSON.stringify({
@@ -59,6 +60,8 @@ for (const input of Object.keys(bundle.metafile.inputs)) {
     input !== "<define:SU2C_SUMMARY>" &&
     input !== "pathology/paper-reference.json" &&
     input !== "<define:VALIDATION_SAP>" &&
+    input !== "<define:MECHANISM_PLAN>" &&
+    input !== "spatial/escape.json" &&
     input !== "spatial/resistance.json" &&
     input !== "spatial/summary.json" &&
     input !== "molecular/joint.json" &&

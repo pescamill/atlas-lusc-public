@@ -1,0 +1,58 @@
+ATLAS LUSC 2.2 | Proposed addendum for scientific review
+KEYNOTE-407 | NCT02775435 | MK-3475-407
+Draft only. No request submitted or data access implied.
+Companion to KEYNOTE-407-validation.txt. The existing CD8 contrast remains primary.
+
+Question
+In first-line metastatic squamous NSCLC with measured 22C3 TPS below 1% and
+high pretreatment clonal neoantigen count, is progression associated with
+reduced tumor HLA class I, interface myofibroblastic fibroblasts, CD8
+exclusion or co-occurrence? The three features can share a pathway.
+
+Stage A | Feasibility before outcome analysis
+Please return disclosure-reviewed aggregate counts only, by randomized arm.
+Separate stage IV at initial diagnosis from recurrence and unknown stage.
+Tabulate overlap of baseline sequencing, clonal count, evaluable tumor and
+stroma, HLA-I, myCAF, CD8 and BICR RECIST 1.1 best response. Require one
+pretreatment lesion per participant with confirmed specimen linkage. Document
+assay failures, limited biopsy area, sampling site and tissue availability by
+arm. Do not replace clonal counts with total tTMB or missing TPS with zero.
+If joint coverage is inadequate, report attrition and stop at feasibility.
+
+Stage B | Lock definitions before linking outcomes
+Apply the original plan's independent clonal threshold and check continuous
+burden separately. Agree on minimum evaluable area, marker controls, region
+sampling, interface width in micrometres and blinded pathology review.
+Use existing validated measurements where available. Record tumor-cell
+membranous HLA-I positivity with internal controls. Report HLA allele loss and
+B2M status separately where assessed. Record myCAF fraction among stromal
+cells in the prespecified tumor interface band with a locked multiplex
+classifier. Check proximity separately from overall stromal content.
+Count CD8 and total nucleated cells in tumor nests and stroma separately.
+Use the original 2% compartment rule, keep deserts separate and retain raw
+denominators inside the approved environment. Aggregate regions within one
+person before comparison. Estimate between-region discordance.
+
+Stage C | Conditional analysis subject to precision and independent review
+Compare PD as best response with confirmed CR/PR or SD in the experimental
+arm. Report NE and missing separately, include extreme-case bounds, and
+repeat versus CR/PR alone. Keep durable response as a separate endpoint.
+For the same complete cases report rank contrasts for HLA-I deficit,
+interface myCAF and excluded versus infiltrated pattern with paired bootstrap
+intervals for differences and multiplicity control. Report their correlations.
+Review overlap, effective sample size, event counts, collinearity and
+precision before fitting any model. If adequate, estimate PD risk with a
+prespecified penalized logistic model including the three measures, baseline
+risk, specimen site and assay quality. Compare held-out log loss with each
+measure omitted, resampling whole participants and repeating all model fits.
+Do not interpret attenuation on conditioning on CD8 as proof of mediation.
+Check whether the HLA-I signal persists in infiltrated tumors and whether
+myCAF enrichment tracks exclusion in HLA-I-preserved tumors. A null or
+opposite contrast with adequate precision would weaken the corresponding
+hypothesis. Report inconclusive results when precision is inadequate.
+Use lower burden and randomized chemotherapy controls to estimate formal
+interactions where feasible. Avoid treatment-specific claims from one arm.
+Freeze the analysis plan, multiplicity families and replication criteria with
+the study team before outcome access. Seek independent replication before
+clinical interpretation. No direct identifiers, images or individual rows
+are requested for public release.

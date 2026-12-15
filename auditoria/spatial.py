@@ -52,9 +52,10 @@ def verify(path, digest):
         check(file_digest(fh, "sha256").hexdigest() == digest)
 
 
-def prepare():
+def prepare(keys=None):
     DIR.mkdir(exist_ok=True, parents=True)
-    for key, (url, digest) in SOURCES.items():
+    for key in SOURCES if keys is None else keys:
+        url, digest = SOURCES[key]
         target = DIR / key
         if not target.exists():
             with TemporaryDirectory(dir=DIR) as folder:
@@ -298,10 +299,9 @@ def analyze_core(xy, types, signal):
     return int(cd8.sum()), len(xy), out
 
 
-def queensland():
+def core_series(analyzer=analyze_core):
     import h5py
     import numpy as np
-    from scipy.stats import false_discovery_control, permutation_test, rankdata
 
     header, *clinical = table("yale5.xlsx", 2)
     check(header["B"] == "Coord" and header["J"] == "Immunotherapy Response")
@@ -329,7 +329,7 @@ def queensland():
     for code in keys:
         r = samples[code]
         mask = cores == code
-        n, cells, res = analyze_core(xy[mask], types[mask], marker[mask])
+        n, cells, res = analyzer(xy[mask], types[mask], marker[mask])
         check(r["J"] in ["Responder", "Non_responder", "ND"])
         rows.append(
             {
@@ -345,6 +345,15 @@ def queensland():
         )
     cases = [r for r in rows if r["known"] and r["treated"] and r["iv"]]
     check(len(cases) == 30)
+
+    return rows, len(cores), cases
+
+
+def queensland():
+    import numpy as np
+    from scipy.stats import false_discovery_control, permutation_test, rankdata
+
+    rows, total, cases = core_series()
 
     def effect(a, b):
         return (np.sign(a[..., :, None] - b[..., None, :])).mean(axis=(-1, -2))
@@ -425,7 +434,7 @@ def queensland():
         r["q"] = round(float(q), 6)
     return {
         "cores": len(rows),
-        "input": len(cores),
+        "input": total,
         "treated": sum(r["treated"] for r in rows),
         "all": len(cases),
         "responders": sum(r["yes"] for r in cases),

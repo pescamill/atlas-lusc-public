@@ -1,3 +1,4 @@
+import {csv} from "./contrast.ts";
 import data from "../spatial/resistance.json";
 import { analyzeResistance, difference, directHeader, mock, template } from "./resistance.ts";
 import { choices, download, icon, link, title } from "./view.ts";
@@ -116,18 +117,6 @@ export function validationView() {
  <div class="actions"><button class="btn" id="rsap">${icon("download")} Descargar propuesta</button>${link("https://externaldatasharing-msd.com/", "Portal de MSD")}${link("https://trialstransparency.msdclinicaltrials.com/pdf/ProcedureAccessClinicalTrialData.pdf", "Procedimiento")}</div></section>
  <div class="actions"><a href="#investigar">${icon("back")} Investigación</a><a href="#espacial">Inmunidad espacial</a>${link(url, "Métodos y reproducción")}</div></div>`
   );
-}
-function csv(name: string, source: object) {
-  const lines = ["origen,grupo,medida,valor"];
-  function visit(path: string, v: object) {
-    for (const [k, x] of Object.entries(v)) {
-      if (x === null || typeof x === "number")
-        lines.push([name, path, k, x ?? "insuficiente"].join(","));
-      else if (typeof x === "object") visit(`${path}/${k}`, x);
-    }
-  }
-  for (const [k, v] of Object.entries(source)) if (v) visit(k, v);
-  return `${lines.join("\n")}\n`;
 }
 function byName(d: Output) {
   return {

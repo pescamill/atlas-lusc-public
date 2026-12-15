@@ -69,6 +69,64 @@ try {
   await audit();
   for (const w of [320, 390, 768, 1024, 1440]) await screen("investigar", w);
 
+  await p.click('a[href="#mecanismos"]');
+  assert.match(await p.innerText("#xdraw"), /7 con progresión y 29/);
+  await audit();
+  for (const w of [320, 390, 768, 1024, 1440]) await screen("mecanismos", w);
+  const get22 = async (id) => {
+    const [dl] = await Promise.all([p.waitForEvent("download"), p.click(id)]);
+    return readFile(await dl.path(), "utf8");
+  };
+  await p.getByText("¿Influye la composición de los grupos?").click();
+  assert.match(await p.innerText("#xdraw"), /7 con progresión frente a 20/);
+  const report22 = await get22("#xpublic");
+  assert.match(report22, /SU2C_RNA_high\/tgf_beta,delta,0.399015/);
+  assert.match(report22, /TRACERx\/both,regions,6/);
+  await p.click('[data-xlevel="low"]');
+  assert.match(await p.innerText("#xdraw"), /14 con progresión y 16/);
+  await p.click('[data-xlevel="difference"]');
+  assert.match(await p.innerText("#xdraw"), /0,36/);
+  await p.click('[data-xview="dna22"]');
+  assert.match(await p.innerText("#xgenes"), /1\/11 frente a 38\/144/);
+  await p.click('[data-xdna="squamous"]');
+  assert.match(await p.innerText("#xgenes"), /Sin contraste/);
+  await screen("dna22", 320);
+  await audit();
+  await p.click('[data-xview="space22"]');
+  assert.match(await p.innerText("#space22"), /19,5 %/);
+  await screen("space22", 320);
+  await audit();
+  await p.click('[data-xview="lab22"]');
+  await p.click("#xdemo");
+  assert.match(await p.innerText("#xresult"), /7 con progresión y 10/);
+  await screen("lab22", 320);
+  await audit();
+  assert.match(await get22("#xout"), /sintetico,counts,total,18/);
+  assert.equal(await get22("#xplan"), await readFile("KEYNOTE-407-mechanisms.txt", "utf8"));
+  const header22 = await get22("#xtemplate");
+  const input22 =
+    header22 +
+    Array.from(
+      { length: 12 },
+      (_, i) =>
+        `${957312 + i},IV,0,1,407,,${i < 6 ? "PD" : "SD"},,,,LUSC,1,,,65,,,,100,${i < 6 ? 1 : 2},100,3,80,25,1`,
+    ).join("\n");
+  await p
+    .locator("#xfile")
+    .setInputFiles({ name: "reservado.csv", mimeType: "text/csv", buffer: Buffer.from(input22) });
+  await p.fill("#xcut", "60");
+  assert.equal(await p.innerText("#xresult"), "");
+  await p.click("#xrun");
+  await p.waitForSelector("#xout");
+  const out22 = await get22("#xout");
+  assert.match(out22, /local,effects\/excluded,delta,1/);
+  assert.doesNotMatch(
+    out22 + JSON.stringify(await context.storageState()) + p.url(),
+    /957312|reservado|row_id/,
+  );
+  await p.click("#xclear");
+  assert.equal(await p.innerText("#xresult"), "");
+  await p.click("nav [data-act=discover]");
   await p.click('a[href="#resistencia"]');
   assert.match(await p.innerText("#rtrial"), /16\/28/);
   await audit();

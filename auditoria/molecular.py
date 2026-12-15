@@ -12,7 +12,7 @@ RNA = "Harmonized_SU2C_RNA_Tumor_Sample_ID_v2"
 PERSON = "Harmonized_SU2C_Participant_ID_v2"
 
 
-def extract():
+def extract(*, mechanisms=False):
     check(SOURCE)
     with ZipFile(SOURCE) as archive:
         strings = [
@@ -63,10 +63,23 @@ def extract():
             309,
             {"tmb": "TMB", "clonal": "TMB_clonal", "neo": "Neoantigens_clonal"},
         )
+        if mechanisms:
+            alterations = assay(
+                11,
+                WES,
+                "WES_All",
+                309,
+                {"loh": "HLA_LOH_present", "b2m": "B2M_altered"},
+            )
+            for key, values in alterations.items():
+                if not set(values.values()) <= {0, 1}:
+                    raise ValueError("Alteración genómica no binaria")
+                dna[key].update(values)
         immune = assay(19, RNA, "RNA_All", 152, {"cyto": "Cytotoxic cells"})
-        curated = assay(
-            21, RNA, "RNA_All", 152, {"ifng": "IFNG", "inflamed": "T Cell Inflamed"}
-        )
+        fields = {"ifng": "IFNG", "inflamed": "T Cell Inflamed"}
+        if mechanisms:
+            fields.update(mhc="MHC Class I", tgf="TGF-B", emt="EMT")
+        curated = assay(21, RNA, "RNA_All", 152, fields)
 
     rows = []
     for r in clinical:

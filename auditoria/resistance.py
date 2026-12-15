@@ -207,13 +207,13 @@ def contrast(a, b):
     }
 
 
-def molecular_test():
+def scoring_inputs(*, mechanisms=False):
     # External gene selection by adjusted p, independent of SU2C response.
     hdr, *genes = spatial.table("bip.xlsx", 5)
     require(hdr["C"] == "log2FoldChange" and hdr["G"] == "padj")
     ordered = sorted(genes, key=lambda g: (float(g["G"]), g["A"]))
     indices, tpm = read_tpm({g["A"] for g in ordered} | {"CD8A"})
-    rows = molecular.extract()["rows"]
+    rows = molecular.extract(mechanisms=mechanisms)["rows"]
     keep = [i for i, row in enumerate(rows) if "cyto" in row["scores"]]
     require(len(rows) == len(indices) == 393 and len(keep) == 136)
     pos = [indices[i] for i in keep]
@@ -238,6 +238,32 @@ def molecular_test():
     cd8 = ranked("CD8A")
     for j, i in enumerate(keep):
         rows[i].update(proxy=ex[j] - inf[j], ex=ex[j], inf=inf[j], cd8=cd8[j])
+    if mechanisms:
+        # Remove shared genes for the sensitivity analysis using MHC-I and TGF-B.
+        overlap = {
+            "B2M",
+            "HLA-A",
+            "HLA-B",
+            "HLA-C",
+            "TAP1",
+            "TAP2",
+            "TGFB1",
+            "TGFBR2",
+            "ACTA2",
+            "COL4A2",
+            "TAGLN",
+        }
+        require(set(excluded + infiltrated) & overlap == {"TAP1"})
+        pruned = ex - np.mean(
+            [ranked(g) for g in infiltrated if g not in overlap], axis=0
+        )
+        for j, i in enumerate(keep):
+            rows[i]["pruned"] = pruned[j]
+    return rows, excluded, infiltrated
+
+
+def molecular_test():
+    rows, excluded, infiltrated = scoring_inputs()
     neo = [r["scores"]["neo"] for r in rows if "neo" in r["scores"]]
     require(len(neo) == 309)
     mid, upper = np.quantile(neo, [0.5, 0.75])

@@ -1,0 +1,393 @@
+{
+  "su": {
+    "coverage": [
+      {
+        "dna": 309,
+        "both": 66
+      },
+      {
+        "dna": 155,
+        "both": 36
+      },
+      {
+        "dna": 34,
+        "both": 9
+      },
+      {
+        "dna": 5,
+        "both": 0
+      },
+      {
+        "dna": 1,
+        "both": 0
+      },
+      {
+        "dna": 0,
+        "both": 0
+      }
+    ],
+    "selection": {
+      "pdWithRNA": 0,
+      "pdWithoutRNA": 7,
+      "withoutRNA": 25,
+      "withRNA": 9
+    },
+    "checks": {
+      "other_histology": {
+        "n": 27,
+        "pd": 7,
+        "effects": [
+          {
+            "delta": 0.314286,
+            "low": -0.142857,
+            "high": 0.728571
+          },
+          {
+            "delta": 0.342857,
+            "low": -0.142857,
+            "high": 0.771429
+          },
+          {
+            "delta": 0.214286,
+            "low": -0.271429,
+            "high": 0.642857
+          }
+        ]
+      },
+      "no_stable": {
+        "n": 28,
+        "pd": 7,
+        "effects": [
+          {
+            "delta": 0.183673,
+            "low": -0.278912,
+            "high": 0.619048
+          },
+          {
+            "delta": 0.442177,
+            "low": -0.034014,
+            "high": 0.823129
+          },
+          {
+            "delta": 0.210884,
+            "low": -0.265306,
+            "high": 0.646259
+          }
+        ]
+      }
+    },
+    "genomic": [
+      {
+        "label": "high",
+        "n": 155,
+        "markers": [
+          {
+            "positive": 11,
+            "pdPositive": 1,
+            "negative": 144,
+            "pdNegative": 38,
+            "p": 0.292659,
+            "q": 0.390212
+          },
+          {
+            "positive": 35,
+            "pdPositive": 5,
+            "negative": 120,
+            "pdNegative": 34,
+            "p": 0.121355,
+            "q": 0.24271
+          }
+        ]
+      },
+      {
+        "label": "low",
+        "n": 154,
+        "markers": [
+          {
+            "positive": 5,
+            "pdPositive": 1,
+            "negative": 149,
+            "pdNegative": 64,
+            "p": 0.397533,
+            "q": 0.397533
+          },
+          {
+            "positive": 25,
+            "pdPositive": 6,
+            "negative": 129,
+            "pdNegative": 59,
+            "p": 0.048907,
+            "q": 0.195628
+          }
+        ]
+      },
+      {
+        "label": "squamous",
+        "n": 34,
+        "markers": [
+          null,
+          null
+        ]
+      }
+    ],
+    "paired": [
+      {
+        "n": 36,
+        "pd": 7,
+        "effects": [
+          {
+            "delta": 0.133005,
+            "low": -0.29064,
+            "high": 0.546798,
+            "p": 0.6103,
+            "residual": 0.083744,
+            "omitMin": 0.045977,
+            "omitMax": 0.252874,
+            "q": 0.79308
+          },
+          {
+            "delta": 0.399015,
+            "low": -0.044335,
+            "high": 0.783251,
+            "p": 0.1107,
+            "residual": 0.507389,
+            "omitMin": 0.298851,
+            "omitMax": 0.563218,
+            "q": 0.3321
+          },
+          {
+            "delta": 0.1133,
+            "low": -0.320443,
+            "high": 0.546798,
+            "p": 0.6609,
+            "residual": 0.1133,
+            "omitMin": -0.034483,
+            "omitMax": 0.218391,
+            "q": 0.79308
+          }
+        ],
+        "gaps": [
+          {
+            "delta": -0.26601,
+            "low": -0.926108,
+            "high": 0.433498,
+            "rho": -0.332561
+          },
+          {
+            "delta": 0.019704,
+            "low": -0.216749,
+            "high": 0.275862,
+            "rho": 0.767102
+          },
+          {
+            "delta": 0.285714,
+            "low": -0.413793,
+            "high": 0.955665,
+            "rho": -0.290624
+          }
+        ],
+        "withoutTAP1": 0.1133,
+        "emt": 0.172414
+      },
+      {
+        "n": 30,
+        "pd": 14,
+        "effects": [
+          {
+            "delta": 0.535714,
+            "low": 0.160714,
+            "high": 0.848214,
+            "p": 0.0114,
+            "residual": 0.553571,
+            "omitMin": 0.5,
+            "omitMax": 0.628571,
+            "q": 0.0684
+          },
+          {
+            "delta": 0.035714,
+            "low": -0.392857,
+            "high": 0.455357,
+            "p": 0.8744,
+            "residual": 0.026786,
+            "omitMin": -0.038462,
+            "omitMax": 0.115385,
+            "q": 0.8744
+          },
+          {
+            "delta": 0.25,
+            "low": -0.1875,
+            "high": 0.642857,
+            "p": 0.2603,
+            "residual": -0.026786,
+            "omitMin": 0.2,
+            "omitMax": 0.333333,
+            "q": 0.5206
+          }
+        ],
+        "gaps": [
+          {
+            "delta": 0.5,
+            "low": -0.026786,
+            "high": 1.035714,
+            "rho": 0.077197
+          },
+          {
+            "delta": 0.285714,
+            "low": -0.080357,
+            "high": 0.678571,
+            "rho": 0.615573
+          },
+          {
+            "delta": -0.214286,
+            "low": -0.777009,
+            "high": 0.357143,
+            "rho": 0.034038
+          }
+        ],
+        "withoutTAP1": 0.232143,
+        "emt": 0.178571
+      }
+    ],
+    "difference": [
+      {
+        "delta": -0.402709,
+        "low": -0.932066,
+        "high": 0.141949
+      },
+      {
+        "delta": 0.3633,
+        "low": -0.256835,
+        "high": 0.941826
+      },
+      {
+        "delta": -0.1367,
+        "low": -0.726917,
+        "high": 0.464917
+      }
+    ]
+  },
+  "regions": [
+    {
+      "regions": 6,
+      "people": 5,
+      "weighted": 0.129167
+    },
+    {
+      "regions": 22,
+      "people": 14,
+      "weighted": 0.55
+    },
+    {
+      "regions": 6,
+      "people": 3,
+      "weighted": 0.116667
+    },
+    {
+      "regions": 7,
+      "people": 5,
+      "weighted": 0.204167
+    }
+  ],
+  "bip": [
+    {
+      "gene": "HLA-A",
+      "logFC": 2.708035,
+      "adjusted": 7.3623e-31
+    },
+    {
+      "gene": "HLA-B",
+      "logFC": 3.042591,
+      "adjusted": 5.9524e-32
+    },
+    {
+      "gene": "HLA-C",
+      "logFC": 0.638846,
+      "adjusted": 5.4548e-05
+    },
+    {
+      "gene": "B2M",
+      "logFC": 0.603156,
+      "adjusted": 9.5593e-05
+    },
+    {
+      "gene": "TAP1",
+      "logFC": 0.868304,
+      "adjusted": 2.1869e-11
+    },
+    {
+      "gene": "COL1A1",
+      "logFC": 1.641946,
+      "adjusted": 9.856e-10
+    },
+    {
+      "gene": "COL1A2",
+      "logFC": 1.807448,
+      "adjusted": 2.9365e-20
+    },
+    {
+      "gene": "WNT8A",
+      "logFC": -0.445018,
+      "adjusted": 2.3231e-06
+    }
+  ],
+  "uq": {
+    "all": {
+      "n": 30,
+      "medians": [
+        19.513537,
+        25.19835,
+        -6.983019
+      ]
+    },
+    "sq": {
+      "n": 11,
+      "medians": [
+        26.632302,
+        39.29128,
+        -6.799245
+      ]
+    },
+    "nonresponse": {
+      "n": 19,
+      "medians": [
+        26.632302,
+        39.29128,
+        -7.596092
+      ]
+    },
+    "response": {
+      "n": 11,
+      "medians": [
+        16.666667,
+        20.841898,
+        -6.077396
+      ]
+    },
+    "effect": {
+      "delta": -0.272727,
+      "low": -0.674641,
+      "high": 0.177033,
+      "p": 0.2333
+    },
+    "dense": {
+      "delta": -0.273684,
+      "low": -0.705263,
+      "high": 0.210526,
+      "p": 0.2473
+    }
+  },
+  "tempus": [
+    123,
+    43,
+    33,
+    7
+  ],
+  "digests": [
+    "7d99a326b06859d6d0c8b0ff6eeef9aee62cdc214af366d04f7f5ff6f6f666d9",
+    "642ffe8a5a6ebbf6003532375fcc3f1ef19d2b1b8cc714dc4f0b5a5362c0a1b3",
+    "e763e8d1c6ffec91455f56173e1598890bb1ff0c6d4efbea1e24e3f1d0cd48b7",
+    "0a632865f2fa023c5561f8800a9a8681704e4af064fc11e2421dc9e96506b880",
+    "4284b4e1204500bad8c879c5407d480c98d63504c01abf3c6f3cacda87913d74",
+    "de283ce728b223464b4226cdb7d99d8ac747d91303eee98287a80a73549452b2"
+  ]
+}

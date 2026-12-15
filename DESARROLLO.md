@@ -1,5 +1,7 @@
 # Desarrollo y verificación
 
+[Mecanismos v2.2 · Presentación, barrera estromal y exclusión en cohortes públicas](MECANISMOS.md#reproducción)
+
 [Resistencia v2.1 · Reconstrucción independiente de KEYNOTE-407 y contraste de BIP y SU2C-MARK](RESISTENCIA.md#reproducción)
 
 [Inmunidad espacial v2.0 · Cuatro análisis, protocolo, dependencias y comprobación de fuentes](ESPACIAL.md#reproducción)
