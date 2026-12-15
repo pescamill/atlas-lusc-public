@@ -1,0 +1,66 @@
+{
+  "fields": 14,
+  "chrome": "159.0.8154.59",
+  "reference": 14,
+  "jpeg": {
+    "peakMatches": 14,
+    "peaks": 14,
+    "paired": 14,
+    "medianAbsoluteChange": 1.308,
+    "maxAbsoluteChange": 2.446
+  },
+  "smaller": {
+    "peakMatches": 10,
+    "peaks": 14,
+    "paired": 14,
+    "medianAbsoluteChange": 7.752,
+    "maxAbsoluteChange": 13.021
+  },
+  "blur": {
+    "peakMatches": 8,
+    "peaks": 14,
+    "paired": 14,
+    "medianAbsoluteChange": 9.572,
+    "maxAbsoluteChange": 23.82
+  },
+  "tint": {
+    "peakMatches": 13,
+    "peaks": 14,
+    "paired": 14,
+    "medianAbsoluteChange": 19.097,
+    "maxAbsoluteChange": 34.492
+  },
+  "inflammation": {
+    "uniquePeak": 6,
+    "reference": {
+      "paired": 6,
+      "peakMatches": 2,
+      "medianAtDarkPeak": 12.321,
+      "medianAtAnnotationPeak": 40.892
+    },
+    "jpeg": {
+      "paired": 6,
+      "peakMatches": 2,
+      "medianAtDarkPeak": 12.321,
+      "medianAtAnnotationPeak": 40.892
+    },
+    "smaller": {
+      "paired": 5,
+      "peakMatches": 2,
+      "medianAtDarkPeak": 14.143,
+      "medianAtAnnotationPeak": 39.941
+    },
+    "blur": {
+      "paired": 6,
+      "peakMatches": 3,
+      "medianAtDarkPeak": 21.865,
+      "medianAtAnnotationPeak": 40.892
+    },
+    "tint": {
+      "paired": 6,
+      "peakMatches": 2,
+      "medianAtDarkPeak": 22.886,
+      "medianAtAnnotationPeak": 40.892
+    }
+  }
+}

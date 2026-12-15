@@ -2,7 +2,9 @@
 
 **[Abrir ATLAS LUSC en el navegador →](https://pescamill.github.io/atlas-lusc-public/)**
 
-ATLAS LUSC v0.5 permite investigar qué fuentes sirven para estudiar respuestas excepcionales en cáncer pulmonar escamoso metastásico con PD-L1 negativo. Funciona en el navegador sin cuenta ni instalación.
+ATLAS LUSC v0.6 permite investigar qué fuentes sirven para estudiar respuestas excepcionales en cáncer pulmonar escamoso metastásico con PD-L1 negativo. Funciona en el navegador sin cuenta ni instalación.
+
+**[Foto rápida](https://pescamill.github.io/atlas-lusc-public/#foto)** · Explora fotos y capturas de microscopía en tu navegador. Revisa los recortes, la concentración de tonos oscuros y la sensibilidad a los cambios de encuadre y color. En imágenes públicas, el máximo oscuro coincidió con el máximo de inflamación anotada en solo 2 de 6 campos evaluables. [Método, límites y resultados](FOTO.md).
 
 **[Patología computacional](https://pescamill.github.io/atlas-lusc-public/#patologia)** · Anota recortes H&E, calcula áreas y densidades, compara regiones a tres distancias del tumor y cruza las máscaras con la duración de respuesta en una cohorte autorizada. [Informe de 152 regiones de 30 personas, métodos y resultados](PATOLOGIA.md) · [Código del módulo bajo licencia MIT](pathology/).
 

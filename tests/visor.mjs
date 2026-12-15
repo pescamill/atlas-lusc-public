@@ -69,6 +69,37 @@ try {
   await audit();
   for (const w of [320, 390, 768, 1024, 1440]) await screen("investigar", w);
   await p.click("nav [data-act=pathology]");
+  await p.click("a.quicklink");
+  await p.click("#qdemo");
+  assert.equal(await p.locator("#qfields article").count(), 2);
+  await audit();
+  for (const w of [320, 390, 768, 1440]) await screen("foto", w);
+  await p.click("[data-qmode='0']");
+  const photo = Buffer.from(
+    await p
+      .locator(".qstage canvas")
+      .first()
+      .evaluate((c) => c.toDataURL().split(",")[1]),
+    "base64",
+  );
+  await p.click("[data-qmode='2']");
+  await p.click("#qedit");
+  await audit();
+  await screen("recorte", 320);
+  for (const k of ["x", "y", "w", "h"]) await p.fill("#q" + k, k === "x" || k === "y" ? "0" : "42");
+  await p.click("#qapply");
+  assert.match(await p.innerText(".qalert"), /64 píxeles/);
+  await p.setInputFiles("#qfile", { name: "private-example.png", mimeType: "image/png", buffer: photo });
+  await p.waitForSelector(".qresult");
+  assert.equal(await p.locator("#qfields article").count(), 1);
+  const [colorFile] = await Promise.all([p.waitForEvent("download"), p.click("#qcsv")]);
+  const output = await readFile(await colorFile.path(), "utf8");
+  assert.match(output, /Imagen local/);
+  assert.doesNotMatch(output, /private-example|base64|image\/png/);
+  assert.ok(!JSON.stringify(await context.storageState()).includes("private-example"));
+  await p.click("#qclose");
+  assert.ok(await p.isHidden("#qwork"));
+  await p.click("nav [data-act=pathology]");
   assert.equal(await p.innerText("#pmedian"), "3.16 %");
   await p.click("[data-radius='25']");
   assert.equal(await p.innerText("#pmedian"), "1.19 %");

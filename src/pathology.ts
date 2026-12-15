@@ -39,11 +39,13 @@ const stats = (rows: string[][]) =>
 export function pathology() {
   return (
     title(
-      "Patología computacional · v0.5",
+      "Patología computacional · v0.6",
       "Inflamación alrededor del tumor",
       "¿La distribución del tejido inflamatorio antes del tratamiento se relaciona con respuestas de más de 24 meses?",
     ) +
-    `<div id="pathology"><div class="tabs">${Object.entries(phases)
+    `<div id="pathology"><div class="tabs"><a class="quicklink" href="#foto">Foto rápida ${icon("right")}</a>${Object.entries(
+      phases,
+    )
       .map(([k, v]) => `<button data-path="${k}" aria-pressed="${k === "study"}">${v}</button>`)
       .join("")}</div><div id="labspace"></div>
  <p class="pathfoot">Investigación exploratoria · El procesamiento se realiza en esta pestaña. Cambiar de vista descarta los archivos. ${link(report, "Método y código")}</p></div>`

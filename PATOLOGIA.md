@@ -2,6 +2,8 @@
 
 ATLAS LUSC v0.5 · 14 de diciembre de 2026 · [Abrir el módulo](https://pescamill.github.io/atlas-lusc-public/#patologia) · [Código](pathology/) · [Resultados agregados](pathology/summary.json)
 
+Para fotos de informes o capturas sin escala, consulta [Foto rápida de v0.6 y su comparación con anotaciones públicas](FOTO.md). Los colores de una foto no se utilizan como etiquetas en los análisis espaciales.
+
 **La selección de la región puede cambiar mucho la medición.** A 50 µm del tumor, la mediana del rango entre regiones de la misma persona fue de 5,77 puntos porcentuales en 26 personas. Recomendamos revisar varias regiones con criterios de muestreo predefinidos. Todavía se desconoce si esta medida se asocia con la duración de la respuesta al tratamiento.
 
 ## Pregunta clínica
