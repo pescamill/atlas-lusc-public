@@ -69,6 +69,80 @@ try {
   await audit();
   for (const w of [320, 390, 768, 1024, 1440]) await screen("investigar", w);
 
+  await p.click('a[href="#espacial"]');
+  assert.match(await p.innerText("#spdraw"), /7 de 11/);
+  assert.match(await p.innerText("#spdraw"), /52,8/);
+  await audit();
+  for (const w of [320, 390, 768, 1024, 1440]) await screen("espacial", w);
+  await p.click('[data-spset="hla"]');
+  assert.match(await p.innerText("#spdraw"), /6 de 9/);
+  await p.click("#spdraw summary");
+  await p.click(".spborder summary");
+  await screen("spdetalle", 320);
+  await p.click('[data-spview="cell"]');
+  assert.match(await p.innerText("#spcell"), /0,6630/);
+  await p.click('[data-spk="20"]');
+  assert.match(await p.innerText("#spcell"), /0,7941/);
+  await screen("spcell", 320);
+  await audit();
+  await p.click('[data-spview="clinical"]');
+  assert.match(await p.innerText("#spclinical"), /3,62 vs. 0,00/);
+  await p.click('[data-spcomp="1"]');
+  assert.match(await p.innerText("#spclinical"), /4,85 vs. 0,00/);
+  await p.click('[data-spneg="negative"]');
+  assert.match(await p.innerText("#spmarginal"), /0–100,0/);
+  await screen("spclinical", 320);
+  await audit();
+  const [spcsv] = await Promise.all([p.waitForEvent("download"), p.click("#spout")]);
+  const sptext = await readFile(await spcsv.path(), "utf8");
+  assert.match(sptext, /Queensland/);
+  assert.match(sptext, /Lung-MAP/);
+  assert.ok(
+    sptext
+      .trim()
+      .split("\n")
+      .every((line) => line.split(",").length === 4),
+  );
+  await p.click('[data-spview="lab"]');
+  await p.click("#spdemo");
+  assert.match(await p.innerText("#splocal"), /28 de 32/);
+  await screen("sptest", 320);
+  await audit();
+  const [synth] = await Promise.all([p.waitForEvent("download"), p.click("#spexport")]);
+  assert.match(await readFile(await synth.path(), "utf8"), /sintetico,triple_lo/);
+  const spinput = async (id, template, make) => {
+    const [d] = await Promise.all([p.waitForEvent("download"), p.click(template)]);
+    const header = await readFile(await d.path(), "utf8");
+    await p
+      .locator(id)
+      .setInputFiles({
+        name: "reservado.csv",
+        mimeType: "text/csv",
+        buffer: Buffer.from(
+          header + Array.from({ length: 10 }, (_, i) => make(993411 + i, i)).join("\n"),
+        ),
+      });
+  };
+  await spinput(
+    "#sppanel",
+    "#sppt",
+    (n, i) => `${n},IV,0,1,407,,PR,${i < 5 ? "25,0" : "24,1"},,LUSC,1,,,${i},,,`,
+  );
+  assert.equal(await p.innerText("#splocal"), "");
+  await spinput("#spregions", "#sprt", (n, i) => `${n},1,1,1,2,10,2,${i}`);
+  await p.click("#sprun");
+  await p.waitForSelector("#spexport");
+  assert.match(await p.innerText("#splocal"), /10 de 10/);
+  const [spagg] = await Promise.all([p.waitForEvent("download"), p.click("#spexport")]);
+  const spresult = await readFile(await spagg.path(), "utf8");
+  assert.match(spresult, /local,neo_delta,-1/);
+  assert.doesNotMatch(
+    spresult + JSON.stringify(await context.storageState()) + p.url(),
+    /993411|reservado/,
+  );
+  await p.click("#spclear");
+  assert.equal(await p.innerText("#splocal"), "");
+  await p.click("nav [data-act=discover]");
   await p.click('a[href="#conjunto"]');
   await p.waitForSelector("#jresult .jrows");
   assert.match(await p.innerText("#jresult"), /6 respuestas completas/);

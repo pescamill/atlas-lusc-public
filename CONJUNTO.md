@@ -42,6 +42,8 @@ Sumamos los recuentos basales de neoantígenos por SNV e indels de Mutation_coun
 
 El ensayo comparó nivolumab con o sin ipilimumab en LUSC metastásico previamente tratado. Los autores identificaron 11 respondedores excepcionales y 44 personas con progresión y muerte tempranas. El primer grupo debía estar sin progresión durante al menos 18 meses y vivo a los 24 meses. Es otra definición. Entre 8 y 21 casos con inmunofluorescencia, respectivamente, informaron medianas intratumorales de 3,6 y 0 linfocitos T citotóxicos GZB+ por mm² (p nominal = 0,027). La expresión génica estaba disponible en 6 y 8 casos. No asumimos que esas personas estuvieran entre las 50 con exoma. El artículo no presenta el contraste conjunto restringido a TPS negativo y duración desde la respuesta.
 
+Actualización de [v2.0](ESPACIAL.md) · Tras ajustar a posteriori las 51 pruebas de S7, el contraste intratumoral de granzima B tiene q = 0,350.
+
 ### RATIONALE-307 · Evidencia en primera línea
 
 [Análisis molecular de RATIONALE-307](https://doi.org/10.1016/j.xcrm.2023.101302) · [NCT03594747](https://clinicaltrials.gov/study/NCT03594747) · Acceso descrito en el artículo, HRA005344.

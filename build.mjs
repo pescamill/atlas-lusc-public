@@ -57,6 +57,7 @@ for (const input of Object.keys(bundle.metafile.inputs)) {
     input !== "<define:DISCOVERY_DATA>" &&
     input !== "<define:SU2C_SUMMARY>" &&
     input !== "pathology/paper-reference.json" &&
+    input !== "spatial/summary.json" &&
     input !== "molecular/joint.json" &&
     input !== "molecular/summary.json" &&
     input !== "pathology/summary.json" &&
@@ -83,7 +84,8 @@ const css =
   readFileSync("src/paper.css", "utf8") +
   readFileSync("src/landmark.css", "utf8") +
   readFileSync("src/molecular.css", "utf8") +
-  readFileSync("src/joint.css", "utf8");
+  readFileSync("src/joint.css", "utf8") +
+  readFileSync("src/spatial.css", "utf8");
 const title = "Investigación en cáncer pulmonar escamoso";
 const page = `<!doctype html>
 <html lang="es"><head><meta charset="utf-8">

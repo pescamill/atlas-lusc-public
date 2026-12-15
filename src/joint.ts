@@ -7,7 +7,7 @@ type Observation = Pair & { outcome: Endpoint };
 type Labelled = Pair & { outcome: "yes" | "no" };
 
 // Average tied ranks, doubled to keep the joint ordering exact.
-function ranks(x: number[]) {
+export function ranks(x: number[]) {
   const order = x.map((v, i) => ({ v, i })).sort((a, b) => a.v - b.v);
   const result = new Float64Array(x.length);
   for (let start = 0; start < x.length; ) {

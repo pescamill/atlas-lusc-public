@@ -2,7 +2,9 @@
 
 **[Abrir ATLAS LUSC en el navegador →](https://pescamill.github.io/atlas-lusc-public/)**
 
-ATLAS LUSC v1.1 permite investigar qué fuentes sirven para estudiar respuestas excepcionales en cáncer pulmonar escamoso metastásico con PD-L1 negativo. Funciona en el navegador sin cuenta ni instalación.
+ATLAS LUSC v2.0 permite investigar qué fuentes sirven para estudiar respuestas excepcionales en cáncer pulmonar escamoso metastásico con PD-L1 negativo. Funciona en el navegador sin cuenta ni instalación.
+
+**[Inmunidad espacial · v2.0](https://pescamill.github.io/atlas-lusc-public/#espacial)** · Explora cómo varía la exclusión entre regiones de un mismo tumor, compara la vecindad de los CD8 y revisa la evidencia de activación citotóxica. Puedes enlazar dos CSV autorizados para contrastar los tres marcadores y medir cuánto depende el resultado del seguimiento. La hipótesis sigue abierta en el subgrupo exacto. [Cuatro análisis, protocolo y reproducción](ESPACIAL.md).
 
 **[Análisis conjunto · v1.1](https://pescamill.github.io/atlas-lusc-public/#conjunto)** · Contrasta neoantígenos y actividad citotóxica en las mismas personas. Revisa cuatro estudios externos y la referencia SU2C-MARK, exporta resultados y compara dos cohortes autorizadas por separado. Ninguna de las cuatro fuentes permitió validar la hipótesis en el subgrupo exacto. [Método, resultados y límites](CONJUNTO.md).
 

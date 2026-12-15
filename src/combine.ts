@@ -177,7 +177,7 @@ export function jointView() {
  <p>Recalculamos los rangos en 2 000 remuestreos de personas por grupo, conservando ambos marcadores juntos. Los intervalos son exploratorios, sin ajuste por comparaciones múltiples. Las diferencias pueden depender del tamaño de los grupos, del ensayo y de quién tenía tejido disponible.</p>${link(method, "Métodos y resultados completos")}</details>
  </section>
  <section class="panel pathcard"><div class="kicker">Respuesta excepcional · Otro criterio</div><h2>Lung-MAP aporta evidencia sobre actividad inmune</h2>
- <p>El estudio informó una mediana de 3,6 linfocitos T citotóxicos GZB+ por mm² de tumor frente a 0 en el grupo de progresión temprana. Definió respuesta excepcional como al menos 18 meses sin progresión y supervivencia hasta el mes 24. Evaluó nivolumab con o sin ipilimumab. El resultado no está restringido a TPS &lt; 1 %.</p>
+ <p>El estudio informó una mediana de 3,6 linfocitos T citotóxicos GZB+ por mm² de tumor frente a 0 en el grupo de progresión temprana. Definió respuesta excepcional como al menos 18 meses sin progresión y supervivencia hasta el mes 24. Evaluó nivolumab con o sin ipilimumab. El resultado no está restringido a TPS &lt; 1 %. Tras ajustar por las 51 pruebas de la tabla S7, q = 0,350. <a href="#espacial">Revisar la evidencia espacial</a></p>
  <button class="btn" id="jrequest">${icon("download")} Solicitud para Lung-MAP</button><p>Borrador en inglés. No se envía automáticamente.</p></section>
  <section class="panel pathcard"><div class="kicker">Duración de respuesta · Datos autorizados</div>
  <h2>Evaluar una o dos cohortes por separado</h2>

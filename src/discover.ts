@@ -148,6 +148,7 @@ export function discovery(data: Dataset | undefined) {
       "Busca evidencia sobre respuestas excepcionales en cáncer pulmonar escamoso con PD-L1 negativo.",
       `<a href="#molecular" class="btn primary">Explorar ADN y ARN ${icon("right")}</a><a href="#duracion" class="btn">Respuestas a dos años ${icon("right")}</a>`,
     ) +
+    `<a class="next panel jentry spaceentry" href="#espacial"><span>${icon("pathology")} v2.0 · Neoantígenos, activación y exclusión inmune</span><b>Explorar el tejido ${icon("right")}</b></a>` +
     `<a class="next panel jentry" href="#conjunto"><span>${icon("cohort")} v1.1 · Neoantígenos y actividad inmune</span><b>Comparar cohortes ${icon("right")}</b></a>` +
     discoveryContent(data)
   );
