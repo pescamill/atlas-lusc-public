@@ -1,5 +1,7 @@
 # Desarrollo y verificación
 
+[Interacción v2.3 · Análisis de GSE292299, comparación interna de modelos y contraste aditivo](INTERACCION.md#reproducción)
+
 [Mecanismos v2.2 · Presentación, barrera estromal y exclusión en cohortes públicas](MECANISMOS.md#reproducción)
 
 [Resistencia v2.1 · Reconstrucción independiente de KEYNOTE-407 y contraste de BIP y SU2C-MARK](RESISTENCIA.md#reproducción)

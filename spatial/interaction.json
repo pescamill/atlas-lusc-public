@@ -1,0 +1,382 @@
+{
+  "visium": {
+    "counts": {
+      "people": 16,
+      "squamous": 3,
+      "negative": 4,
+      "overlap": 0,
+      "nonresponse": 4,
+      "spots": 122327,
+      "retained": 119412,
+      "anchors": 29732
+    },
+    "nrOrder": {
+      "permutations": 1820,
+      "measures": {
+        "ring1": {
+          "delta": 0.75,
+          "p": 0.02967,
+          "maxP": 0.157692,
+          "omitMin": 0.722222,
+          "omitMax": 0.909091
+        },
+        "unadjusted": {
+          "delta": 0.833333,
+          "p": 0.013187,
+          "maxP": 0.075824,
+          "omitMin": 0.777778,
+          "omitMax": 0.909091
+        },
+        "tapOnly": {
+          "delta": 0.625,
+          "p": 0.078022,
+          "maxP": 0.338462,
+          "omitMin": 0.555556,
+          "omitMax": 0.777778
+        },
+        "matrixOnly": {
+          "delta": 0.625,
+          "p": 0.078022,
+          "maxP": 0.338462,
+          "omitMin": 0.555556,
+          "omitMax": 0.772727
+        },
+        "contractileOnly": {
+          "delta": 0.708333,
+          "p": 0.041758,
+          "maxP": 0.203297,
+          "omitMin": 0.666667,
+          "omitMax": 0.863636
+        },
+        "sameSpotAdjusted": {
+          "delta": 0.666667,
+          "p": 0.058242,
+          "maxP": 0.267033,
+          "omitMin": 0.611111,
+          "omitMax": 0.818182
+        },
+        "ring2": {
+          "delta": 0.666667,
+          "p": 0.058242,
+          "maxP": 0.267033,
+          "omitMin": 0.611111,
+          "omitMax": 0.818182
+        },
+        "localEnrichment": {
+          "delta": 0.5,
+          "p": 0.17033,
+          "maxP": 0.601099,
+          "omitMin": 0.333333,
+          "omitMax": 0.888889
+        },
+        "processingDeficit": {
+          "delta": -0.416667,
+          "p": 0.261538,
+          "maxP": 0.770879,
+          "omitMin": -0.722222,
+          "omitMax": -0.277778
+        },
+        "stromalSignal": {
+          "delta": 0.833333,
+          "p": 0.013187,
+          "maxP": 0.075824,
+          "omitMin": 0.777778,
+          "omitMax": 1.0
+        }
+      },
+      "restricted": {
+        "histologyTPS": {
+          "assignments": 4,
+          "p": 0.5
+        },
+        "site": {
+          "assignments": 4,
+          "p": 0.75
+        },
+        "joint": {
+          "assignments": 1,
+          "p": null
+        }
+      }
+    },
+    "scores": {
+      "ring1": {
+        "median": -0.063712,
+        "low": -0.123973,
+        "high": 0.013237,
+        "positive": 5,
+        "nonzero": 16,
+        "signP": 0.210114
+      },
+      "unadjusted": {
+        "median": -0.219726,
+        "low": -0.260917,
+        "high": 0.001424,
+        "positive": 5,
+        "nonzero": 16,
+        "signP": 0.210114
+      },
+      "tapOnly": {
+        "median": -0.053287,
+        "low": -0.080596,
+        "high": -0.000645,
+        "positive": 4,
+        "nonzero": 16,
+        "signP": 0.076813
+      },
+      "matrixOnly": {
+        "median": -0.026948,
+        "low": -0.11663,
+        "high": 0.031896,
+        "positive": 7,
+        "nonzero": 16,
+        "signP": 0.803619
+      },
+      "contractileOnly": {
+        "median": -0.076384,
+        "low": -0.131549,
+        "high": 0.033855,
+        "positive": 5,
+        "nonzero": 16,
+        "signP": 0.210114
+      },
+      "sameSpotAdjusted": {
+        "median": -0.035248,
+        "low": -0.075166,
+        "high": 0.054191,
+        "positive": 5,
+        "nonzero": 16,
+        "signP": 0.210114
+      },
+      "ring2": {
+        "median": -0.025827,
+        "low": -0.122153,
+        "high": 0.021245,
+        "positive": 6,
+        "nonzero": 16,
+        "signP": 0.454498
+      },
+      "localEnrichment": {
+        "median": -0.023329,
+        "low": -0.04852,
+        "high": -0.004512,
+        "positive": 4,
+        "nonzero": 16,
+        "signP": 0.076813
+      }
+    }
+  },
+  "su": {
+    "high": {
+      "n": 36,
+      "pd": 7,
+      "joint": {
+        "presentation": {
+          "delta": 0.133005,
+          "low": -0.300493,
+          "high": 0.546798
+        },
+        "stroma": {
+          "delta": 0.349754,
+          "low": -0.142857,
+          "high": 0.753695
+        },
+        "both": {
+          "delta": 0.320197,
+          "low": -0.147906,
+          "high": 0.743842
+        },
+        "vsPresentation": {
+          "delta": 0.187192,
+          "low": -0.364532,
+          "high": 0.630542
+        },
+        "vsStroma": {
+          "delta": -0.029557,
+          "low": -0.527094,
+          "high": 0.418719
+        }
+      },
+      "validation": {
+        "brier": {
+          "baseline": 0.165714,
+          "presentation": 0.169009,
+          "stroma": 0.16709,
+          "additive": 0.170578,
+          "product": 0.185719
+        },
+        "gain": -0.015141,
+        "gainVsPresentation": -0.016709,
+        "gainVsStroma": -0.018629
+      },
+      "checks": {
+        "weak": {
+          "brier": {
+            "baseline": 0.165714,
+            "presentation": 0.170734,
+            "stroma": 0.168915,
+            "additive": 0.175735,
+            "product": 0.199176
+          },
+          "gain": -0.023442,
+          "gainVsPresentation": -0.028442,
+          "gainVsStroma": -0.030261
+        },
+        "strong": {
+          "brier": {
+            "baseline": 0.165714,
+            "presentation": 0.167091,
+            "stroma": 0.165968,
+            "additive": 0.167274,
+            "product": 0.170694
+          },
+          "gain": -0.00342,
+          "gainVsPresentation": -0.003603,
+          "gainVsStroma": -0.004726
+        },
+        "tgf": {
+          "brier": {
+            "baseline": 0.165714,
+            "presentation": 0.169009,
+            "stroma": 0.161933,
+            "additive": 0.164354,
+            "product": 0.166767
+          },
+          "gain": -0.002412,
+          "gainVsPresentation": 0.002243,
+          "gainVsStroma": -0.004834
+        },
+        "processing": {
+          "brier": {
+            "baseline": 0.165714,
+            "presentation": 0.169942,
+            "stroma": 0.16709,
+            "additive": 0.172516,
+            "product": 0.181378
+          },
+          "gain": -0.008862,
+          "gainVsPresentation": -0.011435,
+          "gainVsStroma": -0.014288
+        },
+        "nonSquamous": {
+          "brier": {
+            "baseline": 0.207101,
+            "presentation": 0.215985,
+            "stroma": 0.214252,
+            "additive": 0.226084,
+            "product": 0.211495
+          },
+          "gain": 0.014589,
+          "gainVsPresentation": 0.00449,
+          "gainVsStroma": 0.002757
+        },
+        "noStable": {
+          "brier": {
+            "baseline": 0.201646,
+            "presentation": 0.207235,
+            "stroma": 0.202643,
+            "additive": 0.208255,
+            "product": 0.229393
+          },
+          "gain": -0.021138,
+          "gainVsPresentation": -0.022158,
+          "gainVsStroma": -0.02675
+        }
+      }
+    },
+    "lower": {
+      "n": 30,
+      "pd": 14,
+      "joint": {
+        "presentation": {
+          "delta": 0.535714,
+          "low": 0.169643,
+          "high": 0.839286
+        },
+        "stroma": {
+          "delta": 0.125,
+          "low": -0.3125,
+          "high": 0.544643
+        },
+        "both": {
+          "delta": 0.410714,
+          "low": -0.004464,
+          "high": 0.78125
+        },
+        "vsPresentation": {
+          "delta": -0.125,
+          "low": -0.41529,
+          "high": 0.196429
+        },
+        "vsStroma": {
+          "delta": 0.285714,
+          "low": 0.008929,
+          "high": 0.607143
+        }
+      },
+      "validation": {
+        "brier": {
+          "baseline": 0.26635,
+          "presentation": 0.212671,
+          "stroma": 0.281258,
+          "additive": 0.229597,
+          "product": 0.236189
+        },
+        "gain": -0.006592,
+        "gainVsPresentation": -0.023517,
+        "gainVsStroma": 0.04507
+      },
+      "checks": {
+        "weak": {
+          "brier": {
+            "baseline": 0.26635,
+            "presentation": 0.208221,
+            "stroma": 0.286184,
+            "additive": 0.231831,
+            "product": 0.247626
+          },
+          "gain": -0.015796,
+          "gainVsPresentation": -0.039405,
+          "gainVsStroma": 0.038558
+        },
+        "strong": {
+          "brier": {
+            "baseline": 0.26635,
+            "presentation": 0.232667,
+            "stroma": 0.273515,
+            "additive": 0.240437,
+            "product": 0.241503
+          },
+          "gain": -0.001066,
+          "gainVsPresentation": -0.008836,
+          "gainVsStroma": 0.032011
+        },
+        "tgf": {
+          "brier": {
+            "baseline": 0.26635,
+            "presentation": 0.212671,
+            "stroma": 0.280987,
+            "additive": 0.226953,
+            "product": 0.227154
+          },
+          "gain": -0.000201,
+          "gainVsPresentation": -0.014483,
+          "gainVsStroma": 0.053833
+        },
+        "processing": {
+          "brier": {
+            "baseline": 0.26635,
+            "presentation": 0.228249,
+            "stroma": 0.281258,
+            "additive": 0.245923,
+            "product": 0.251951
+          },
+          "gain": -0.006028,
+          "gainVsPresentation": -0.023702,
+          "gainVsStroma": 0.029307
+        }
+      }
+    }
+  },
+  "suSource": "7d99a326b06859d6d0c8b0ff6eeef9aee62cdc214af366d04f7f5ff6f6f666d9"
+}

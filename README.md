@@ -2,7 +2,9 @@
 
 **[Abrir ATLAS LUSC en el navegador →](https://pescamill.github.io/atlas-lusc-public/)**
 
-ATLAS LUSC v2.2 permite investigar qué fuentes sirven para estudiar respuestas excepcionales en cáncer pulmonar escamoso metastásico con PD-L1 negativo. Funciona en el navegador sin cuenta ni instalación.
+ATLAS LUSC v2.3 permite investigar qué fuentes sirven para estudiar respuestas excepcionales en cáncer pulmonar escamoso metastásico con PD-L1 negativo. Funciona en el navegador sin cuenta ni instalación.
+
+**[Interacción entre presentación y estroma · v2.3](https://pescamill.github.io/atlas-lusc-public/#interaccion)** · Explora la proximidad de las señales en 16 biopsias de estadio IV y compara cinco modelos de progresión en SU2C-MARK. La diferencia espacial es sensible al sitio de biopsia y al perfil clínico. La interacción no mejoró el rendimiento en el grupo de carga clonal alta. Puedes probar la interacción aditiva con mediciones de HLA-I y myCAF de la misma lesión. [Informe, límites y reproducción](INTERACCION.md).
 
 **[Mecanismos de resistencia · v2.2](https://pescamill.github.io/atlas-lusc-public/#mecanismos)** · Compara presentación de antígenos, estroma y exclusión de CD8. En SU2C-MARK faltó ARN evaluable en los siete casos escamosos con carga clonal alta y progresión. En el grupo más amplio, ninguna de las tres señales permitió distinguir con confianza los mecanismos. Explora los contrastes, revisa la evidencia espacial o analiza datos autorizados de la misma lesión. [Métodos y resultados](MECANISMOS.md) · [Anexo propuesto para KEYNOTE-407](KEYNOTE-407-mechanisms.txt).
 

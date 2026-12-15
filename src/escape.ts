@@ -35,7 +35,7 @@ export const demoPanel = [
   ),
 ].join("\n");
 
-function field(v: string | undefined, percent = false) {
+export function field(v: string | undefined, percent = false) {
   if (v === "") return null;
   if (
     v === undefined ||

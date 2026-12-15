@@ -69,6 +69,66 @@ try {
   await audit();
   for (const w of [320, 390, 768, 1024, 1440]) await screen("investigar", w);
 
+  await p.click('a[href="#interaccion"]');
+  assert.match(await p.innerText("#draw23"), /0,158/);
+  await audit();
+  for (const w of [320, 390, 768, 1024, 1440]) await screen("interaccion", w);
+  const get23 = async (id) => {
+    const [dl] = await Promise.all([p.waitForEvent("download"), p.click(id)]);
+    return readFile(await dl.path(), "utf8");
+  };
+  const pub23 = await get23("#public23");
+  assert.match(pub23, /Visium\/nrOrder\/measures\/ring1,maxP,0.157692/);
+  assert.match(pub23, /SU2C\/high\/validation\/brier,product,0.185719/);
+  await p.click('[data-ring="ring2"]');
+  assert.match(await p.innerText("#draw23"), /0,267/);
+  await p.click('[data-ring="localEnrichment"]');
+  assert.match(await p.innerText("#draw23"), /0,601/);
+  await p.click('[data-pairview="prediction23"]');
+  assert.match(await p.innerText("#clinical23"), /0,1857/);
+  await p.click('[data-burdenlevel="lower"]');
+  assert.match(await p.innerText("#clinical23"), /14 progresiones/);
+  await screen("prediction23", 320);
+  await audit();
+  await p.click('[data-pairview="local23"]');
+  await p.click("#demo23");
+  assert.match(await p.innerText("#result23"), /30,0 puntos/);
+  await screen("local23", 320);
+  await audit();
+  assert.match(await get23("#out23"), /sintetico,counts,total,80/);
+  const header23 = await get23("#template23");
+  const input23 =
+    header23 +
+    Array.from(
+      { length: 24 },
+      (_, i) =>
+        `${761239 + i},IV,0,1,407,,${i < 6 ? "PD" : "SD"},,,,LUSC,1,,,65,,,,${i % 2 ? 20 : 80},${i % 4 < 2 ? 35 : 10},5,1`,
+    ).join("\n");
+  await p
+    .locator("#file23")
+    .setInputFiles({ name: "privado23.csv", mimeType: "text/csv", buffer: Buffer.from(input23) });
+  for (const [id, v] of [
+    ["neo", "55"],
+    ["hla", "50"],
+    ["caf", "15"],
+  ])
+    await p.fill(`#${id}23`, v);
+  assert.equal(await p.innerText("#result23"), "");
+  await p.click("#run23");
+  await p.waitForSelector("#out23");
+  const out23 = await get23("#out23");
+  assert.match(out23, /local,counts,linked,24/);
+  assert.doesNotMatch(
+    out23 + JSON.stringify(await context.storageState()) + p.url(),
+    /761239|privado23|row_id/,
+  );
+  await p.fill("#caf23", "40");
+  assert.equal(await p.innerText("#result23"), "");
+  await p.click("#run23");
+  await p.getByText(/Sin estimación ni exportación/).waitFor();
+  assert.equal(await p.locator("#out23").count(), 0);
+  await p.click("#clear23");
+  await p.click("nav [data-act=discover]");
   await p.click('a[href="#mecanismos"]');
   assert.match(await p.innerText("#xdraw"), /7 con progresión y 29/);
   await audit();

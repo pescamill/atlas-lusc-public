@@ -106,7 +106,7 @@ function direct(lines: string[], threshold: string) {
   }
   return { rows, audit };
 }
-function wilson(x: number, n: number) {
+export function wilson(x: number, n: number) {
   const z = 1.959963984540054,
     p = x / n,
     w = 1 + (z * z) / n;

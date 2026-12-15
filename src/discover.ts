@@ -148,7 +148,8 @@ export function discovery(data: Dataset | undefined) {
       "Busca evidencia sobre respuestas excepcionales en cáncer pulmonar escamoso con PD-L1 negativo.",
       `<a href="#molecular" class="btn primary">Explorar ADN y ARN ${icon("right")}</a><a href="#duracion" class="btn">Respuestas a dos años ${icon("right")}</a>`,
     ) +
-    `<a class="next panel jentry spaceentry" href="#mecanismos"><span>${icon("pathology")} v2.2 · Presentación de antígenos, estroma y exclusión</span><b>Comparar mecanismos ${icon("right")}</b></a>` +
+    `<a class="next panel jentry spaceentry" href="#interaccion"><span>${icon("trial")} v2.3 · Presentación de antígenos y fibroblastos</span><b>Evaluar la interacción ${icon("right")}</b></a>` +
+    `<a class="next panel jentry" href="#mecanismos"><span>${icon("pathology")} v2.2 · Presentación de antígenos, estroma y exclusión</span><b>Comparar mecanismos ${icon("right")}</b></a>` +
     `<a class="next panel jentry" href="#resistencia"><span>${icon("trial")} v2.1 · Resistencia pese a una carga clonal alta</span><b>Investigar KEYNOTE-407 ${icon("right")}</b></a>` +
     `<a class="next panel jentry" href="#espacial"><span>${icon("pathology")} v2.0 · Neoantígenos, activación y exclusión inmune</span><b>Explorar el tejido ${icon("right")}</b></a>` +
     `<a class="next panel jentry" href="#conjunto"><span>${icon("cohort")} v1.1 · Neoantígenos y actividad inmune</span><b>Comparar cohortes ${icon("right")}</b></a>` +

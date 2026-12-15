@@ -1,3 +1,4 @@
+import { pairedView, bindPaired } from "./paired.ts";
 import { mechanismsView, bindMechanisms } from "./mechanisms.ts";
 import {validationView,bindValidation} from "./validation.ts";
 import { spaceView, bindSpace } from "./space.ts";
@@ -29,7 +30,7 @@ const nav = {
   sources: "Fuentes",
 };
 type Page =
-  keyof typeof nav | "mechanisms" | "validation" | "space" | "joint" | "molecular" | "limits" | "paper" | "photo" | "project" | "missing";
+  keyof typeof nav | "paired" | "mechanisms" | "validation" | "space" | "joint" | "molecular" | "limits" | "paper" | "photo" | "project" | "missing";
 let page: Page = "trial",
   group: Group = "total",
   metric: Metric = "dor";
@@ -111,6 +112,8 @@ function saved() {
 }
 function section() {
   switch (page) {
+    case "paired":
+      return pairedView();
     case "mechanisms":
       return mechanismsView();
     case "validation":
@@ -160,6 +163,7 @@ function section() {
   }
 }
 function path() {
+  if (page === "paired") return "interaccion";
   if (page === "mechanisms") return "mecanismos";
   if (page === "validation") return "resistencia";
   if (page === "space") return "espacial";
@@ -184,6 +188,7 @@ function restore() {
   if (modal.open) modal.close();
   const [name, params] = location.hash.slice(1).split("?");
   if (!name || name === "investigar") page = "discover";
+  else if (name === "interaccion") page = "paired";
   else if (name === "mecanismos") page = "mechanisms";
   else if (name === "resistencia") page = "validation";
   else if (name === "espacial") page = "space";
@@ -228,12 +233,13 @@ function render(scroll = false, focus?: string, sync = true) {
   const content = section();
   const slug = path();
   if (sync && location.hash !== `#${slug}`) history.pushState(null, "", `#${slug}`);
-  document.title = `${page === "project" ? "El proyecto" : page === "trial" ? `KEYNOTE-407 · ${scope(group)} · ${metrics[metric]}` : page === "missing" ? "Importar CSV" : page === "mechanisms" ? "Mecanismos" : page === "validation" ? "Resistencia" : page === "space" ? "Inmunidad espacial" : page === "joint" ? "Análisis conjunto" : page === "molecular" ? "Exploración molecular" : page === "limits" ? "Duración a dos años" : page === "paper" ? "Prueba de impresión" : page === "photo" ? "Foto rápida" : nav[page]} · ATLAS LUSC`;
+  document.title = `${page === "project" ? "El proyecto" : page === "trial" ? `KEYNOTE-407 · ${scope(group)} · ${metrics[metric]}` : page === "missing" ? "Importar CSV" : page === "paired" ? "Interacción" : page === "mechanisms" ? "Mecanismos" : page === "validation" ? "Resistencia" : page === "space" ? "Inmunidad espacial" : page === "joint" ? "Análisis conjunto" : page === "molecular" ? "Exploración molecular" : page === "limits" ? "Duración a dos años" : page === "paper" ? "Prueba de impresión" : page === "photo" ? "Foto rápida" : nav[page]} · ATLAS LUSC`;
   root.innerHTML = `<header><div class="wrap top"><button class="brand" data-act="home" aria-label="Inicio de ATLAS LUSC">${logo}<span>ATLAS <b>LUSC</b></span></button>
- <nav aria-label="Secciones">${(Object.keys(nav) as (keyof typeof nav)[]).map((key) => `<button data-act="${key}" ${page === key || ((page === "mechanisms" || page === "validation" || page === "space" || page === "limits" || page === "joint" || page === "molecular") && key === "discover") || ((page === "photo" || page === "paper") && key === "pathology") ? 'aria-current="page"' : ""}>${icon(key)}${nav[key]}${key === "book" && entries.length ? `<small>${entries.length}</small>` : ""}</button>`).join("")}</nav>
+ <nav aria-label="Secciones">${(Object.keys(nav) as (keyof typeof nav)[]).map((key) => `<button data-act="${key}" ${page === key || ((page === "paired" || page === "mechanisms" || page === "validation" || page === "space" || page === "limits" || page === "joint" || page === "molecular") && key === "discover") || ((page === "photo" || page === "paper") && key === "pathology") ? 'aria-current="page"' : ""}>${icon(key)}${nav[key]}${key === "book" && entries.length ? `<small>${entries.length}</small>` : ""}</button>`).join("")}</nav>
  <button class="project-link" data-act="project" ${page === "project" ? 'aria-current="page"' : ""}>El proyecto ${icon("right")}</button></div></header>
- <main class="wrap">${content}</main><footer class="wrap"><span>ATLAS LUSC &nbsp; / &nbsp; v2.2</span><span>Investigación descriptiva · Sin pronósticos ni recomendaciones individuales</span>${link(repo, "Código en GitHub")}</footer>`;
+ <main class="wrap">${content}</main><footer class="wrap"><span>ATLAS LUSC &nbsp; / &nbsp; v2.3</span><span>Investigación descriptiva · Sin pronósticos ni recomendaciones individuales</span>${link(repo, "Código en GitHub")}</footer>`;
   if (page === "pathology") bindPathology();
+  if (page === "paired") bindPaired();
   if (page === "mechanisms") bindMechanisms();
   if (page === "validation") bindValidation();
   if (page === "space") bindSpace();
@@ -279,7 +285,7 @@ function exportFile(format: "csv" | "md") {
   const text =
     format === "csv"
       ? csv(items)
-      : `# ATLAS LUSC · Investigación descriptiva (v2.2)\n\n${items.map(markdown).join("\n\n---\n\n")}\n`;
+      : `# ATLAS LUSC · Investigación descriptiva (v2.3)\n\n${items.map(markdown).join("\n\n---\n\n")}\n`;
   download(`ATLAS-${base}.${format}`, text, format === "csv" ? "text/csv" : "text/markdown");
   modal.close();
 }
