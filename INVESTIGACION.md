@@ -1,5 +1,7 @@
 # ¿Dónde estudiar respuestas excepcionales en LUSC con PD-L1 negativo?
 
+[Análisis conjunto v1.1 · Cohortes externas, neoantígenos y actividad inmune](CONJUNTO.md)
+
 [Descubrimiento molecular v1.0 · Resultados de SU2C-MARK, método y reproducción](MOLECULAR.md)
 
 [Actualización v0.9 · Límites a dos años, sensibilidad y solicitud de datos](DURACION.md)

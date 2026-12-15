@@ -1,5 +1,7 @@
 # ¿Qué sabemos a los 24 meses?
 
+[Análisis conjunto v1.1 · Cohortes externas, neoantígenos y actividad inmune](CONJUNTO.md)
+
 [Descubrimiento molecular v1.0 · Resultados de SU2C-MARK, método y reproducción](MOLECULAR.md)
 
 [Patología computacional v0.5 · análisis de IGNITE y protocolo para vincular imágenes y respuesta](PATOLOGIA.md)

@@ -69,6 +69,55 @@ try {
   await audit();
   for (const w of [320, 390, 768, 1024, 1440]) await screen("investigar", w);
 
+  await p.click('a[href="#conjunto"]');
+  await p.waitForSelector("#jresult .jrows");
+  assert.match(await p.innerText("#jresult"), /6 respuestas completas/);
+  await p.selectOption("#jscope", "flagged");
+  assert.match(await p.innerText("#jresult"), /insuficiente/);
+  await p.selectOption("#jscope", "negative");
+  await p.selectOption("#jsource", "cm");
+  assert.match(await p.innerText("#jresult"), /Falta el TPS/);
+  await p.selectOption("#jscope", "sq");
+  await p.selectOption("#jsource", "su");
+  assert.match(await p.innerText("#jresult"), /5 respuestas completas/);
+  await p.selectOption("#jsource", "moscow");
+
+  await audit();
+  for (const w of [320, 390, 768, 1024, 1440]) await screen("conjunto", w);
+  const [jstudy] = await Promise.all([p.waitForEvent("download"), p.click("#jout")]);
+  const publicCsv = await readFile(await jstudy.path(), "utf8");
+  assert.equal(publicCsv.trim().split("\n").length, 31);
+  assert.match(publicCsv, /Sin TPS/);
+  const [jrequest] = await Promise.all([p.waitForEvent("download"), p.click("#jrequest")]);
+  assert.match(await readFile(await jrequest.path(), "utf8"), /phs003412/);
+  const [jt] = await Promise.all([p.waitForEvent("download"), p.click("#jtemplate")]);
+  const jointHeader = await readFile(await jt.path(), "utf8");
+  const filesFor = (start) => ({
+    name: "privado.csv",
+    mimeType: "text/csv",
+    buffer: Buffer.from(
+      jointHeader +
+        Array.from(
+          { length: 10 },
+          (_, i) => `${start + i},IV,0,1,407,,PR,${i < 5 ? "26,0" : "24,1"},,LUSC,1,,,${i},${i},,`,
+        ).join("\n"),
+    ),
+  });
+  await p.locator("#jfiles").setInputFiles([filesFor(775200), filesFor(775300)]);
+  await p.waitForSelector("#jexport");
+  assert.equal(await p.locator("#jlocal .jrows").count(), 2);
+  await audit();
+  await screen("jointlocal", 320);
+  const [jagg] = await Promise.all([p.waitForEvent("download"), p.click("#jexport")]);
+  const agg = await readFile(await jagg.path(), "utf8");
+  assert.match(agg, /Cohorte B/);
+  assert.doesNotMatch(agg + JSON.stringify(await context.storageState()), /775200|775300|privado.csv/);
+  await p.locator("#jfiles").setInputFiles([filesFor(775200), filesFor(775200)]);
+  await p.waitForFunction(() => document.querySelector("#jlocal").textContent.includes("compartidas"));
+  assert.equal(await p.locator("#jexport").count(), 0);
+  await p.click("#jclear");
+  assert.equal(await p.innerText("#jlocal"), "");
+  await p.click("nav [data-act=discover]");
   await p.click('a[href="#molecular"]');
   await p.waitForSelector("#mresults .mrow");
   assert.match(await p.innerText("#mresults"), /86,50 \/ 57,00/);

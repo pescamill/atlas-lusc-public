@@ -1,5 +1,7 @@
 # Desarrollo y verificación
 
+[Análisis conjunto v1.1 · Cohortes externas, neoantígenos y actividad inmune](CONJUNTO.md)
+
 [Descubrimiento molecular v1.0 · Resultados de SU2C-MARK, método y reproducción](MOLECULAR.md)
 
 [Patología computacional v0.5 · análisis de IGNITE y protocolo para vincular imágenes y respuesta](PATOLOGIA.md)
@@ -16,7 +18,7 @@ npm run datos
 npm run verify
 ```
 
-El comando `datos` descarga el [suplemento de Ravi y cols.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10181943/#associated-data) de unos 194 MiB y comprueba su SHA-256. Queda en `.local/`, fuera de Git. `verify` comprueba tipos, ejecuta las pruebas de datos, genera la web con `npm run build` y prueba la aplicación. El indicador `private` del paquete previene una publicación accidental en npm.
+El comando `datos` descarga [cinco archivos externos](auditoria/joint.py) y el [suplemento de Ravi y cols.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10181943/#associated-data) de unos 194 MiB y comprueba su SHA-256. Los archivos quedan en `.local/`, fuera de Git. Para regenerar solo el análisis conjunto, usa `npm run joint`. `verify` comprueba tipos, ejecuta las pruebas de datos, genera la web con `npm run build` y prueba la aplicación. El indicador `private` del paquete previene una publicación accidental en npm.
 
 ## Motor de descubrimiento
 

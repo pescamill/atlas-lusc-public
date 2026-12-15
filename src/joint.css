@@ -1,0 +1,77 @@
+a.jentry {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 16px 20px;
+  margin: 0 0 24px;
+  background: var(--mint);
+  white-space: normal;
+}
+.jentry span {
+  min-width: 0;
+}
+#joint {
+  display: grid;
+  gap: 18px;
+  overflow-wrap: anywhere;
+}
+#joint [hidden] {
+  display: none;
+}
+#joint .limitfilters {
+  margin-top: 20px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto;
+}
+#joint label {
+  min-width: 0;
+}
+#joint details,
+#jrequest,
+#jlocal:not(:empty) {
+  margin-top: 16px;
+}
+#joint summary {
+  color: var(--teal);
+  font-weight: 620;
+}
+.jcards {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 20px;
+}
+.jcards article {
+  background: var(--base);
+  padding: 19px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+}
+.jcards strong {
+  color: var(--teal);
+  font: 580 25px / 1.2 var(--serif);
+  margin-top: 10px;
+}
+.jcards p {
+  flex: 1;
+  margin-bottom: 18px;
+}
+.jrows .mc {
+  grid-template-columns: 1.1fr 1fr 1fr;
+}
+.jrows span {
+  font-variant-numeric: tabular-nums;
+}
+#jlocal article {
+  border-top: 1px solid var(--line);
+  padding-block: 20px;
+}
+@media (max-width: 880px) {
+  #joint .limitfilters,
+  .jcards,
+  .jrows .mc {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

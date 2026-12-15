@@ -158,7 +158,7 @@ export function molecularView() {
       "Descubrimiento molecular · v1.0",
       "¿Qué distingue a quienes responden?",
       "Seis medidas de ADN y ARN en SU2C-MARK. Compara respuesta inicial y seguimiento por separado.",
-      `<a class="btn" href="#investigar">${icon("back")} Viabilidad</a>`,
+      `<a class="btn primary" href="#conjunto">Análisis conjunto ${icon("right")}</a><a class="btn" href="#investigar">${icon("back")} Viabilidad</a>`,
     ) +
     `<div id="molecular">
  <section class="panel pathcard verdictbox"><div class="kicker">Pregunta principal · Duración superior a 24 meses</div>

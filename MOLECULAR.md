@@ -1,5 +1,7 @@
 # ATLAS LUSC v1.0 · Descubrimiento molecular
 
+[Análisis conjunto v1.1 · Cohortes externas, neoantígenos y actividad inmune](CONJUNTO.md)
+
 14 de diciembre de 2026 · [Abrir el análisis](https://pescamill.github.io/atlas-lusc-public/#molecular) · [Resultados agregados](molecular/summary.json) · [Solicitud para KEYNOTE-407](KEYNOTE-407-request.txt)
 
 **Sigue abierta la pregunta de qué distingue molecularmente a los respondedores excepcionales con LUSC metastásico y PD-L1 negativo.** En la cohorte pública SU2C-MARK hay una asociación entre mayor número de neoantígenos clonales y respuesta objetiva en cáncer pulmonar de células no pequeñas con TPS inferior al 1 %. Se mantiene al excluir los casos escamosos. En los respondedores escamosos con exoma y seguimiento, los datos son compatibles con distintas direcciones de asociación entre la carga de neoantígenos y el tiempo sin progresión.
