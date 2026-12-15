@@ -53,6 +53,7 @@ a.spaceentry:hover {
 }
 .spnav button,
 .spchoices button {
+  transition: none;
   border: 1px solid #cbd7d6;
   padding: 9px 14px;
   min-height: 40px;

@@ -1,5 +1,7 @@
 # Desarrollo y verificación
 
+[Resistencia v2.1 · Reconstrucción independiente de KEYNOTE-407 y contraste de BIP y SU2C-MARK](RESISTENCIA.md#reproducción)
+
 [Inmunidad espacial v2.0 · Cuatro análisis, protocolo, dependencias y comprobación de fuentes](ESPACIAL.md#reproducción)
 
 [Análisis conjunto v1.1 · Cohortes externas, neoantígenos y actividad inmune](CONJUNTO.md)

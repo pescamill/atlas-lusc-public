@@ -1,6 +1,6 @@
 {
   "name": "atlas-lusc-public",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
   "type": "module",
   "engines": {
@@ -11,6 +11,7 @@
     "screen": "node discovery/run.mjs",
     "datos": "python3 auditoria/su2c.py --download && python3 -m auditoria.joint --download",
     "molecular": "node molecular/run.mjs",
+    "resistance": "python3 -m auditoria.resistance",
     "spatial": "python3 -m auditoria.spatial",
     "joint": "node molecular/joint.mjs",
     "build": "node molecular/run.mjs --check && node molecular/joint.mjs --check && node build.mjs",

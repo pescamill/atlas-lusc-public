@@ -1,0 +1,235 @@
+{
+  "keynote": [
+    {
+      "plotted": [
+        {
+          "n": 73,
+          "response": 43
+        },
+        {
+          "n": 70,
+          "response": 45
+        }
+      ],
+      "negative": [
+        {
+          "n": 28,
+          "response": 16
+        },
+        {
+          "n": 25,
+          "response": 17
+        }
+      ]
+    },
+    {
+      "plotted": [
+        {
+          "n": 89,
+          "response": 40
+        },
+        {
+          "n": 79,
+          "response": 31
+        }
+      ],
+      "negative": [
+        {
+          "n": 31,
+          "response": 13
+        },
+        {
+          "n": 27,
+          "response": 15
+        }
+      ]
+    }
+  ],
+  "tissue": [
+    [
+      {
+        "PD": 26,
+        "SD": 14,
+        "OR": 10
+      },
+      {
+        "PD": 26,
+        "SD": 13,
+        "OR": 24
+      },
+      {
+        "PD": 4,
+        "SD": 9,
+        "OR": 18
+      }
+    ],
+    [
+      {
+        "PD": 22,
+        "SD": 10,
+        "OR": 15
+      },
+      {
+        "PD": 10,
+        "SD": 7,
+        "OR": 13
+      },
+      {
+        "PD": 12,
+        "SD": 5,
+        "OR": 23
+      }
+    ]
+  ],
+  "rna": {
+    "difference": {
+      "delta": -0.1367,
+      "low": -0.713401,
+      "high": 0.469835
+    },
+    "mid": 57.0,
+    "upper": 105.0,
+    "paired": 66,
+    "excluded": [
+      "SFRP1",
+      "RET",
+      "DIP2C",
+      "HHAT",
+      "BICDL2",
+      "KLK11",
+      "MUC19",
+      "SDCBP2",
+      "BRDT",
+      "IL37",
+      "COL4A3",
+      "IGSF3",
+      "PDX1",
+      "VIL1",
+      "ABCC8",
+      "NPDC1",
+      "CHD6",
+      "PKD1",
+      "ATAT1",
+      "RBM24"
+    ],
+    "infiltrated": [
+      "CCL5",
+      "CD8A",
+      "GBP1",
+      "CCL4",
+      "GBP5",
+      "RIPK2",
+      "CXCL10",
+      "GZMB",
+      "LAP3",
+      "PDCD1LG2",
+      "GZMA",
+      "CXCL9",
+      "CXCL11",
+      "TAP1",
+      "CCL8",
+      "FASLG",
+      "PSMB9",
+      "CTSZ",
+      "CD274",
+      "PRF1"
+    ],
+    "tests": [
+      {
+        "label": "high",
+        "n": 36,
+        "cases": 7,
+        "result": {
+          "delta": 0.1133,
+          "low": -0.320443,
+          "high": 0.546798,
+          "p": 0.6609,
+          "q": 0.826125
+        }
+      },
+      {
+        "label": "low",
+        "n": 30,
+        "cases": 14,
+        "result": {
+          "delta": 0.25,
+          "low": -0.1875,
+          "high": 0.642857,
+          "p": 0.2603,
+          "q": 0.65075
+        }
+      },
+      {
+        "label": "upper",
+        "n": 18,
+        "cases": null,
+        "result": null
+      },
+      {
+        "label": "cd8",
+        "n": 20,
+        "cases": null,
+        "result": null
+      },
+      {
+        "label": "ex",
+        "n": 36,
+        "cases": 7,
+        "result": {
+          "delta": -0.029557,
+          "low": -0.551724,
+          "high": 0.477956,
+          "p": 0.912,
+          "q": 0.912
+        }
+      },
+      {
+        "label": "inf",
+        "n": 36,
+        "cases": 7,
+        "result": {
+          "delta": -0.133005,
+          "low": -0.605911,
+          "high": 0.339901,
+          "p": 0.6084,
+          "q": 0.826125
+        }
+      },
+      {
+        "label": "nonresponse",
+        "n": 36,
+        "cases": 15,
+        "result": {
+          "delta": 0.269841,
+          "low": -0.117619,
+          "high": 0.612698,
+          "p": 0.1799,
+          "q": 0.65075
+        }
+      },
+      {
+        "label": "lusc",
+        "n": 9,
+        "cases": null,
+        "result": null
+      },
+      {
+        "label": "negative",
+        "n": 2,
+        "cases": null,
+        "result": null
+      },
+      {
+        "label": "target",
+        "n": 0,
+        "cases": null,
+        "result": null
+      }
+    ]
+  },
+  "digests": [
+    "78f44f859179fc7bfd3a60558903c78c90b5c3686a3b074ebd5eb31822ac60ab",
+    "e763e8d1c6ffec91455f56173e1598890bb1ff0c6d4efbea1e24e3f1d0cd48b7",
+    "7d99a326b06859d6d0c8b0ff6eeef9aee62cdc214af366d04f7f5ff6f6f666d9"
+  ]
+}

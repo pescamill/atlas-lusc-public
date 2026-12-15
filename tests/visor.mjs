@@ -69,6 +69,63 @@ try {
   await audit();
   for (const w of [320, 390, 768, 1024, 1440]) await screen("investigar", w);
 
+  await p.click('a[href="#resistencia"]');
+  assert.match(await p.innerText("#rtrial"), /16\/28/);
+  await audit();
+  for (const w of [320, 390, 768, 1024, 1440]) await screen("resistencia", w);
+  await p.click('[data-rtps="all"]');
+  assert.match(await p.innerText("#rtrial"), /31\/79/);
+  await p.click('[data-rview="tissue21"]');
+  assert.match(await p.innerText("#rtissue"), /28,4 puntos/);
+  await p.click('[data-rpd="both"]');
+  assert.match(await p.innerText("#rtissue"), /39\/63/);
+  await screen("tissue21", 320);
+  await audit();
+  await p.click('[data-rview="rna21"]');
+  assert.match(await p.innerText("#rna21"), /0,826/);
+  await screen("rna21", 320);
+  await audit();
+  const [rvpub] = await Promise.all([p.waitForEvent("download"), p.click("#rpublic")]);
+  const results21 = await readFile(await rvpub.path(), "utf8");
+  assert.match(results21, /KEYNOTE_407_negative\/high,response,16/);
+  assert.match(results21, /SU2C_high\/result,delta,0.1133/);
+  const [rvplan] = await Promise.all([p.waitForEvent("download"), p.click("#rsap")]);
+  assert.equal(
+    await readFile(await rvplan.path(), "utf8"),
+    await readFile("KEYNOTE-407-validation.txt", "utf8"),
+  );
+  await p.click('[data-rview="local21"]');
+  await p.click("#rdemo");
+  assert.match(await p.innerText("#rresult"), /29,2 puntos/);
+  await screen("local21", 320);
+  await audit();
+  const [rvtemplate] = await Promise.all([p.waitForEvent("download"), p.click("#rperson")]);
+  const rvheader = await readFile(await rvtemplate.path(), "utf8");
+  const rvcsv =
+    rvheader +
+    Array.from(
+      { length: 12 },
+      (_, i) =>
+        `${985219 + i},IV,0,1,407,,${i % 3 ? "PR" : "PD"},,,,LUSC,1,,,61,,,,100,${i < 6 ? 1 : 3},100,2`,
+    ).join("\n");
+  await p
+    .locator("#rfile")
+    .setInputFiles({ name: "confidencial.csv", mimeType: "text/csv", buffer: Buffer.from(rvcsv) });
+  await p.fill("#rcut", "51");
+  assert.equal(await p.innerText("#rresult"), "");
+  await p.click("#rrun");
+  await p.waitForSelector("#rout");
+  assert.match(await p.innerText("#rresult"), /12 vinculadas/);
+  const [rvc] = await Promise.all([p.waitForEvent("download"), p.click("#rout")]);
+  const rvtext = await readFile(await rvc.path(), "utf8");
+  assert.match(rvtext, /local,407_high\/effect,delta,0/);
+  assert.doesNotMatch(
+    rvtext + JSON.stringify(await context.storageState()) + p.url(),
+    /985219|confidencial/,
+  );
+  await p.click("#rclear");
+  assert.equal(await p.innerText("#rresult"), "");
+  await p.click("nav [data-act=discover]");
   await p.click('a[href="#espacial"]');
   assert.match(await p.innerText("#spdraw"), /7 de 11/);
   assert.match(await p.innerText("#spdraw"), /52,8/);
@@ -113,15 +170,11 @@ try {
   const spinput = async (id, template, make) => {
     const [d] = await Promise.all([p.waitForEvent("download"), p.click(template)]);
     const header = await readFile(await d.path(), "utf8");
-    await p
-      .locator(id)
-      .setInputFiles({
-        name: "reservado.csv",
-        mimeType: "text/csv",
-        buffer: Buffer.from(
-          header + Array.from({ length: 10 }, (_, i) => make(993411 + i, i)).join("\n"),
-        ),
-      });
+    await p.locator(id).setInputFiles({
+      name: "reservado.csv",
+      mimeType: "text/csv",
+      buffer: Buffer.from(header + Array.from({ length: 10 }, (_, i) => make(993411 + i, i)).join("\n")),
+    });
   };
   await spinput(
     "#sppanel",

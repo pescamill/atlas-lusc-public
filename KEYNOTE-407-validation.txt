@@ -1,0 +1,75 @@
+ATLAS LUSC 2.1 | Draft research proposal for MSD scientific review
+NCT02775435 | MK-3475-407 | Primary progression despite high clonal neoantigen burden
+Status: unsigned, not submitted. Requires named investigators, institutional review,
+CVs including biostatistician, declarations and joint finalization of the biomarker SAP.
+
+Background and objective
+Garassino et al. (PMC9923193, Fig. S1B, S2B, S3B) reported 312 tTMB-evaluable patients.
+A vector-figure audit suggests 53 experimental and 58 control observations with TPS below 1%.
+Please verify the counts, denominators and the one-observation discrepancy in the low-tTMB
+control arm against the study records. Total tTMB is insufficient to test the proposed mechanism.
+Spatial CD8 exclusion and clonal burden must be evaluated in the same participants.
+
+Feasibility before analysis
+Report disclosure-reviewed counts by randomized arm, including all assigned participants,
+PD-L1 22C3 TPS measured below 1%, squamous histology confirmed, stage IV at initial diagnosis
+(separate recurrence and unknown stage), first-line exposure, adequate pretreatment tissue,
+matched tumor-normal WES, existing quality-controlled clonal neoantigen count and separate
+tumor and stromal CD8 and total nucleated cell counts. Confirm specimen timing, lesion match,
+number of regions, area, assay and processing differences and availability of GZB+ CD8 counts.
+Distinguish unmeasured from zero. Report the joint overlap with BICR RECIST 1.1 best response
+including PD, SD, confirmed CR/PR, NE and missing, plus DOR and follow-up where available.
+Please indicate if central pathology review and approved spatial measurement are feasible if
+features do not already exist. If linkage is impossible, stop at feasibility and specify why.
+
+Hypothesis and population
+Among first-line pembrolizumab plus carboplatin and paclitaxel or nab-paclitaxel recipients
+with metastatic squamous NSCLC at diagnosis and TPS <1%, PD as best response is more frequent
+with baseline CD8 exclusion than infiltration at higher clonal neoantigen burden.
+Specificity requires a larger excess than under lower burden. Compare the placebo plus chemotherapy
+arm separately. Do not infer treatment prediction from a single-arm association.
+Use randomized assignment for the primary arm comparison and report actual treatment separately.
+
+Draft statistical analysis plan to refine with MSD before accessing joint outcomes
+1. Freeze the cutoff date, definitions and pre-treatment sample selection without outcome data.
+Use the most recent adequate same-lesion pretreatment specimen, pool non-overlapping regions
+within person, and report discordance between regions. Require central blinded pathology QC.
+Document antigen definition, expression filter, HLA status, clonality criteria, purity, assay,
+sensitivity to presentation loss and missingness. Do not substitute TMB for the clonal count.
+Use an outcome-blind pooled median of evaluable baseline clonal counts in both eligible arms
+(high >= median, report ties), with a continuous log(1+count) analysis and upper quartile sensitivity.
+Do not transfer the numerical SU2C cutoff across assays. A degenerate split precludes this contrast.
+2. Define infiltrated as intratumoral CD8 fraction >=2% of nucleated cells, excluded as tumor <2%
+and stroma >=2%, and desert as both <2%, consistent with an operational reading of Guegan et al.
+Confirm compartment definitions. Use continuous compartment fractions and single-region versus
+multiregion sensitivity. Analyse desert separately. GZB+ density is secondary, not a prerequisite.
+3. Primary outcome is PD as BICR best response versus CR/PR/SD. NE and missing are unresolved.
+Show bounds assigning unresolved outcomes to both extremes. SD is not primary progression.
+Separately evaluate no objective response, early clinical progression and death, and, only in
+confirmed responders, DOR >24 months from first evidence of subsequently confirmed response,
+with censoring and risk sets. Do not label these endpoints interchangeable.
+4. Primary contrast is the risk difference (excluded minus infiltrated) within high burden
+in the experimental arm, with two-sided 95% Newcombe interval. Estimate the corresponding
+difference under lower burden and the difference of risk differences. Report precision before
+interpretation. No threshold selection on outcomes. Plan precision and minimum cell support
+after blinded feasibility. If sparse, report counts and compatible effects only, subject to policy.
+5. If feasible use marginal standardization with a prespecified parsimonious model including
+burden, phenotype and their interaction, ECOG, smoking, metastatic site, specimen type, region
+and taxane, accounting for selection into the biomarker cohort. Examine missingness by arm and
+compare complete cases with weighted sensitivity analyses if defensible. For treatment specificity
+estimate the contrast between randomized arms, including a three-way interaction only if supported.
+Use person-level resampling, preserve randomization strata and report uncertainty. Treat all
+secondary analyses as exploratory with multiplicity adjustment. Do not claim mediation.
+6. Preferred workflow is sponsor-side analysis or approved covariates in the governed portal.
+Do not transfer participant-level biomarker data, images, identifiers, sequences or dates.
+If disclosable, return aggregates for the strict population only in this format:
+arm,burden,pattern,pd,sd,cr_pr,unknown
+arm = 407 or control; burden = high or low; pattern = excluded, infiltrated or desert.
+One row per combination with unique participant counts. Suppress small or inferable cells
+according to policy. Do not replace suppressed values with zeros. Send exclusions separately.
+
+Publication and validation
+Report feasibility, missingness, negative and positive results and uncertainty under MSD review
+and disclosure requirements. Release approved aggregate results, analysis code and deviations.
+Seek a distinct cohort with equivalent baseline assays and endpoints for external validation.
+The exploratory SU2C RNA analysis is not a spatial replication.

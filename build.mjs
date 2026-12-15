@@ -36,6 +36,7 @@ const catalog = {
   })),
 };
 const define = {
+  VALIDATION_SAP: JSON.stringify(readFileSync("KEYNOTE-407-validation.txt", "utf8")),
   SU2C_SUMMARY: JSON.stringify(summary),
   DISCOVERY_DATA: JSON.stringify({
     index: catalog,
@@ -57,6 +58,8 @@ for (const input of Object.keys(bundle.metafile.inputs)) {
     input !== "<define:DISCOVERY_DATA>" &&
     input !== "<define:SU2C_SUMMARY>" &&
     input !== "pathology/paper-reference.json" &&
+    input !== "<define:VALIDATION_SAP>" &&
+    input !== "spatial/resistance.json" &&
     input !== "spatial/summary.json" &&
     input !== "molecular/joint.json" &&
     input !== "molecular/summary.json" &&

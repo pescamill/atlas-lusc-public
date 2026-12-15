@@ -7,7 +7,7 @@ export function printReport(items: (Report & Partial<Entry>)[]) {
   print.innerHTML = items
     .map(
       (r) => `<article>
-  <div class="between"><div class="brand">${logo}<span>ATLAS <b>LUSC</b></span></div><span>Investigación descriptiva · v2.0</span></div>
+  <div class="between"><div class="brand">${logo}<span>ATLAS <b>LUSC</b></span></div><span>Investigación descriptiva · v2.1</span></div>
   <h2>${esc(r.title)}</h2><p>${esc(r.context)}</p>
   ${r.note ? `<aside><b>Nota · ${esc(r.when ?? "")}</b><p>${esc(r.note)}</p></aside>` : ""}
   ${table(r.columns, r.rows)}
