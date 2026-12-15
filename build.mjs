@@ -56,9 +56,10 @@ for (const input of Object.keys(bundle.metafile.inputs)) {
   if (
     input !== "<define:DISCOVERY_DATA>" &&
     input !== "<define:SU2C_SUMMARY>" &&
+    input !== "pathology/paper-reference.json" &&
     input !== "pathology/summary.json" &&
     !/^pathology\/(cells|tissue)-(model|scores)\.json$/.test(input) &&
-    !/^pathology\/(core|linked|images|annotate|photo|features|structure)\.ts$/.test(input) &&
+    !/^pathology\/(core|linked|images|annotate|photo|features|structure|paper)\.ts$/.test(input) &&
     !/^src\/[a-z]+\.ts$/.test(input)
   )
     throw Error(`Entrada no prevista · ${input}`);
@@ -76,7 +77,8 @@ const css =
   readFileSync("src/visor.css", "utf8") +
   readFileSync("src/discover.css", "utf8") +
   readFileSync("src/pathology.css", "utf8") +
-  readFileSync("src/photo.css", "utf8");
+  readFileSync("src/photo.css", "utf8") +
+  readFileSync("src/paper.css", "utf8");
 const title = "Investigación en cáncer pulmonar escamoso";
 const page = `<!doctype html>
 <html lang="es"><head><meta charset="utf-8">

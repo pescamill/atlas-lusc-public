@@ -55,4 +55,4 @@ node --test tests/structure.test.mjs
 
 El entrenamiento verifica SHA-256 de los dos archivos de MoNuSAC y la descarga de IGNITE comprueba el CRC de cada región. Los datos originales se conservan en `.local/`, excluido de Git. La aplicación publicada ya incluye los modelos. No se requiere descargar datos para usarla.
 
-El código original del módulo se distribuye bajo [MIT](pathology/LICENSE). Los parámetros y resúmenes derivados de ambos conjuntos se publican con atribución bajo [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), para uso no comercial y con la misma licencia al compartir adaptaciones. No se redistribuyen imágenes ni identificadores individuales.
+El código original del módulo se distribuye bajo [MIT](pathology/LICENSE). Los parámetros y resúmenes derivados de ambos conjuntos se publican con atribución bajo [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), para uso no comercial y con la misma licencia al compartir adaptaciones. La versión 0.7 no redistribuyó imágenes. La [hoja pública de v0.8](PAPEL.md) incorpora nueve recortes de MoNuSAC y sus anotaciones sin identificadores.

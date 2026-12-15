@@ -1,3 +1,4 @@
+import { paperView, bindPaper } from "./paper.ts";
 import { photoView, bindPhoto } from "./photo.ts";
 import { pathology, bindPathology } from "./pathology.ts";
 import { discovery, bindDiscovery, inFileMode } from "./discover.ts";
@@ -21,7 +22,7 @@ const nav = {
   book: "Cuaderno",
   sources: "Fuentes",
 };
-type Page = keyof typeof nav | "photo" | "project" | "missing";
+type Page = keyof typeof nav | "paper" | "photo" | "project" | "missing";
 let page: Page = "trial",
   group: Group = "total",
   metric: Metric = "dor";
@@ -103,6 +104,8 @@ function saved() {
 }
 function section() {
   switch (page) {
+    case "paper":
+      return paperView();
     case "photo":
       return photoView();
     case "pathology":
@@ -138,6 +141,7 @@ function section() {
   }
 }
 function path() {
+  if (page === "paper") return "papel";
   if (page === "photo") return "foto";
   if (page === "pathology") return "patologia";
   if (page === "discover") return "investigar";
@@ -155,6 +159,7 @@ function restore() {
   if (modal.open) modal.close();
   const [name, params] = location.hash.slice(1).split("?");
   if (!name || name === "investigar") page = "discover";
+  else if (name === "papel") page = "paper";
   else if (name === "foto") page = "photo";
   else if (name === "patologia") page = "pathology";
   else if (name === "proyecto") page = "project";
@@ -192,12 +197,13 @@ function render(scroll = false, focus?: string, sync = true) {
   const content = section();
   const slug = path();
   if (sync && location.hash !== `#${slug}`) history.pushState(null, "", `#${slug}`);
-  document.title = `${page === "project" ? "El proyecto" : page === "trial" ? `KEYNOTE-407 · ${scope(group)} · ${metrics[metric]}` : page === "missing" ? "Importar CSV" : page === "photo" ? "Foto rápida" : nav[page]} · ATLAS LUSC`;
+  document.title = `${page === "project" ? "El proyecto" : page === "trial" ? `KEYNOTE-407 · ${scope(group)} · ${metrics[metric]}` : page === "missing" ? "Importar CSV" : page === "paper" ? "Prueba de impresión" : page === "photo" ? "Foto rápida" : nav[page]} · ATLAS LUSC`;
   root.innerHTML = `<header><div class="wrap top"><button class="brand" data-act="home" aria-label="Inicio de ATLAS LUSC">${logo}<span>ATLAS <b>LUSC</b></span></button>
- <nav aria-label="Secciones">${(Object.keys(nav) as (keyof typeof nav)[]).map((key) => `<button data-act="${key}" ${page === key || (page === "photo" && key === "pathology") ? 'aria-current="page"' : ""}>${icon(key)}${nav[key]}${key === "book" && entries.length ? `<small>${entries.length}</small>` : ""}</button>`).join("")}</nav>
+ <nav aria-label="Secciones">${(Object.keys(nav) as (keyof typeof nav)[]).map((key) => `<button data-act="${key}" ${page === key || ((page === "photo" || page === "paper") && key === "pathology") ? 'aria-current="page"' : ""}>${icon(key)}${nav[key]}${key === "book" && entries.length ? `<small>${entries.length}</small>` : ""}</button>`).join("")}</nav>
  <button class="project-link" data-act="project" ${page === "project" ? 'aria-current="page"' : ""}>El proyecto ${icon("right")}</button></div></header>
- <main class="wrap">${content}</main><footer class="wrap"><span>ATLAS LUSC &nbsp; / &nbsp; v0.7</span><span>Investigación descriptiva · Sin pronósticos ni recomendaciones individuales</span>${link(repo, "Código en GitHub")}</footer>`;
+ <main class="wrap">${content}</main><footer class="wrap"><span>ATLAS LUSC &nbsp; / &nbsp; v0.8</span><span>Investigación descriptiva · Sin pronósticos ni recomendaciones individuales</span>${link(repo, "Código en GitHub")}</footer>`;
   if (page === "pathology") bindPathology();
+  if (page === "paper") bindPaper();
   if (page === "photo") bindPhoto();
   if (page === "discover") bindDiscovery(imported, message);
   const filterPanel = root.querySelector("details.filter-panel");
@@ -236,7 +242,7 @@ function exportFile(format: "csv" | "md") {
   const text =
     format === "csv"
       ? csv(items)
-      : `# ATLAS LUSC · Investigación descriptiva (v0.7)\n\n${items.map(markdown).join("\n\n---\n\n")}\n`;
+      : `# ATLAS LUSC · Investigación descriptiva (v0.8)\n\n${items.map(markdown).join("\n\n---\n\n")}\n`;
   download(`ATLAS-${base}.${format}`, text, format === "csv" ? "text/csv" : "text/markdown");
   modal.close();
 }

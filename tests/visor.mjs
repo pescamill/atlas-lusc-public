@@ -69,6 +69,44 @@ try {
   await audit();
   for (const w of [320, 390, 768, 1024, 1440]) await screen("investigar", w);
   await p.click("nav [data-act=pathology]");
+
+  await p.click('a[href="#papel"]');
+  await p.waitForSelector("#sheadline");
+  assert.match(await p.innerText("#sheadline"), /173 de 202/);
+  await p.selectOption("#ssource", "1");
+  assert.match(await p.innerText("#sheadline"), /183 de 202/);
+  await p.selectOption("#sfield", "4");
+  await p.selectOption("#starget", "all");
+  assert.match(await p.innerText("#sheadline"), /462 anotaciones/);
+
+  await audit();
+  for (const w of [320, 390, 768, 1440]) await screen("papel", w);
+  const ref = Buffer.from(
+    await p.locator("#stemplate").evaluate((c) => c.toDataURL().split(",")[1]),
+    "base64",
+  );
+  await p.setInputFiles("#sfile", { name: "public-sheet.png", mimeType: "image/png", buffer: ref });
+  await p.waitForSelector("#sedit");
+  assert.match(await p.innerText("#sstatus"), /9 campos alineados/);
+  await p.click("#sredo");
+  assert.ok(await p.isHidden("#sresults"));
+  const camera = p.locator("#scamera");
+  const bounds = await camera.boundingBox();
+  for (const [x, y] of [
+    [20, 20],
+    [580, 20],
+    [580, 580],
+    [20, 580],
+  ])
+    await camera.click({ position: { x: (x * bounds.width) / 600, y: (y * bounds.height) / 600 } });
+  await p.waitForSelector("#sresults");
+  const [paperExport] = await Promise.all([p.waitForEvent("download"), p.click("#scsv")]);
+  const measurements = await readFile(await paperExport.path(), "utf8");
+  assert.equal(measurements.trim().split("\n").length, 31);
+  assert.doesNotMatch(measurements, /public-sheet|base64/);
+  await p.click("#sclose");
+  assert.ok(await p.isHidden("#sedit"));
+  await p.click("nav [data-act=pathology]");
   await p.click("a.quicklink");
   await p.click("#qdemo");
   assert.equal(await p.locator("#qfields article").count(), 2);

@@ -30,11 +30,12 @@ const brief =
 export function photoView() {
   return (
     title(
-      "Patología · Foto rápida · v0.7",
+      "Patología · Foto rápida · v0.8",
       "Explorar una foto de la biopsia",
       "Busca patrones que persisten al reducir una foto o explora núcleos y tejido en un recorte H&E digital calibrado.",
     ) +
     `<section id="quick">
+ <p><a class="text" href="#papel">Probar la hoja de impresión 08-A ${icon("right")}</a></p>
  <div class="panel qbar"><div><h2>Foto o captura de pantalla</h2>
  <p>PNG, JPEG o WebP hasta 20 MB. Puedes arrastrar la imagen aquí.</p>
  <p>Se procesa en la pestaña. Recorta los datos personales antes de abrir la imagen.</p></div>
@@ -71,7 +72,7 @@ export function photoView() {
   );
 }
 
-async function decode(file: File) {
+export async function decode(file: File) {
   if (file.size > 20_000_000) throw Error("La imagen supera los 20 MB.");
   const sig = new DataView(await file.slice(0, 16).arrayBuffer());
   if (
@@ -443,7 +444,7 @@ export function bindPhoto() {
       }
       const csv = toCsv([
         [
-          "ATLAS v0.7 · solo color, sin interpretación clínica",
+          "ATLAS v0.8 · solo color, sin interpretación clínica",
           "Campo",
           "Ancho px",
           "Alto px",
