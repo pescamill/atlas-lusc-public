@@ -1,5 +1,7 @@
 # Desarrollo y verificación
 
+[Organización inmune v2.4 · TLS maduras, señales espaciales y duración de la respuesta](INMUNIDAD.md#reproducción)
+
 [Interacción v2.3 · Análisis de GSE292299, comparación interna de modelos y contraste aditivo](INTERACCION.md#reproducción)
 
 [Mecanismos v2.2 · Presentación, barrera estromal y exclusión en cohortes públicas](MECANISMOS.md#reproducción)

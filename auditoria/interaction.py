@@ -206,14 +206,14 @@ def prepare():
         spatial.verify(path, checks[name])
 
 
-def load_slide(counts, archive):
+def load_slide(counts, archive, *, extra=()):
     with tarfile.open(archive, "r:gz") as tar:
         (member,) = [m for m in tar if m.name.endswith("/tissue_positions.csv")]
         require(member.isfile() and member.size < 10_000_000)
         with io.TextIOWrapper(tar.extractfile(member), encoding="utf-8-sig") as fp:
             records = [r for r in csv.DictReader(fp) if r["in_tissue"] == "1"]
     coords = {r["barcode"]: (int(r["array_row"]), int(r["array_col"])) for r in records}
-    genes = EPITHELIAL + PRESENTATION + MATRIX + CONTRACTILE + NUISANCE
+    genes = EPITHELIAL + PRESENTATION + MATRIX + CONTRACTILE + NUISANCE + list(extra)
     with h5py.File(counts) as f:
         m = f["matrix"]
         barcodes = m["barcodes"].asstr()[:]
@@ -362,7 +362,7 @@ def summarize(values):
     }
 
 
-def exact_order(scores, case, strata):
+def exact_order(scores, case, strata, *, primary="ring1"):
     # Enumerate all NR assignments once and preserve dependence between readouts.
     x = np.column_stack(list(scores.values()))
     case = np.asarray(case, dtype=bool)
@@ -392,7 +392,7 @@ def exact_order(scores, case, strata):
             "omitMax": rnd(leave[:, j].max()),
         }
     restricted = {}
-    j = list(scores).index("ring1")
+    j = list(scores).index(primary)
     for name, labels in strata.items():
         require(len(labels) == n)
         indicators = np.array(
@@ -412,7 +412,7 @@ def exact_order(scores, case, strata):
     return {"permutations": len(null), "measures": measures, "restricted": restricted}
 
 
-def tissue():
+def slide_metadata():
     with gzip.open(ROOT / "geo.csv.gz", "rt", encoding="utf-8-sig") as fp:
         rows = [r for r in csv.DictReader(fp) if r["TumorType"] == "NSCLC"]
     require(len(rows) == len({r["ID_Patient"] for r in rows}) == 16)
@@ -430,8 +430,6 @@ def tissue():
     neg = [r for r in rows if r["PDL1"] != "NA" and float(r["PDL1"]) < 1]
     require(len(sq) == 3 and len(neg) == 4 and not any(r in neg for r in sq))
     require(all(r["PDL1"] != "NA" or r["PDL1_Cat"] == "NA" for r in rows))
-    inputs = list(files())[1:]
-    samples = []
     indexed = {r["ID_Sample"]: r for r in rows}
     ordered = [indexed[f"NSCLC_P{i}"] for i in range(1, 17)]
     outcomes = [r["Tx_Response"] == "NR" for r in ordered]
@@ -444,7 +442,6 @@ def tissue():
         "site": labels("Bx_Tissue"),
         "joint": labels("Diagnosis_Subtype", "PDL1_Cat", "Bx_Tissue"),
     }
-    levels = []
     totals = {
         "people": len(rows),
         "squamous": len(sq),
@@ -455,6 +452,14 @@ def tissue():
         "retained": 0,
         "anchors": 0,
     }
+    return outcomes, strata, totals
+
+
+def tissue():
+    outcomes, strata, totals = slide_metadata()
+    inputs = list(files())[1:]
+    samples = []
+    levels = []
     for i in range(16):
         xy, depth, exp, raw = load_slide(
             ROOT / inputs[i * 2][0], ROOT / inputs[i * 2 + 1][0]

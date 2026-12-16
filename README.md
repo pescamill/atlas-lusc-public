@@ -2,7 +2,9 @@
 
 **[Abrir ATLAS LUSC en el navegador →](https://pescamill.github.io/atlas-lusc-public/)**
 
-ATLAS LUSC v2.3 permite investigar qué fuentes sirven para estudiar respuestas excepcionales en cáncer pulmonar escamoso metastásico con PD-L1 negativo. Funciona en el navegador sin cuenta ni instalación.
+ATLAS LUSC v2.4 permite investigar qué fuentes sirven para estudiar respuestas excepcionales en cáncer pulmonar escamoso metastásico con PD-L1 negativo. Funciona en el navegador sin cuenta ni instalación.
+
+**[Organización inmune y respuesta duradera · v2.4](https://pescamill.github.io/atlas-lusc-public/#inmunidad)** · Tres de cinco casos escamosos con PD-L1 negativo y estructuras linfoides maduras de la tabla S5 de Peyraud tuvieron una respuesta objetiva. Su duración y su relación con el estroma siguen abiertas. Explora la vecindad de células B y T, comprueba el efecto del seguimiento incompleto o analiza duración en una cohorte autorizada. [Resultados y métodos](INMUNIDAD.md).
 
 **[Interacción entre presentación y estroma · v2.3](https://pescamill.github.io/atlas-lusc-public/#interaccion)** · Explora la proximidad de las señales en 16 biopsias de estadio IV y compara cinco modelos de progresión en SU2C-MARK. La diferencia espacial es sensible al sitio de biopsia y al perfil clínico. La interacción no mejoró el rendimiento en el grupo de carga clonal alta. Puedes probar la interacción aditiva con mediciones de HLA-I y myCAF de la misma lesión. [Informe, límites y reproducción](INTERACCION.md).
 

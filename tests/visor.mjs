@@ -69,6 +69,73 @@ try {
   await audit();
   for (const w of [320, 390, 768, 1024, 1440]) await screen("investigar", w);
 
+  await p.click('a[href="#inmunidad"]');
+  assert.match(await p.innerText("#tls24"), /3 de 5 personas/);
+  await p.locator("#split24").press("End");
+  assert.match(await p.innerText("#bounds24"), /3 con densidad alta y 0/);
+  await audit();
+  for (const w of [320, 390, 768, 1024, 1440]) await screen("inmunidad", w);
+  const get24 = async (id) => {
+    const [dl] = await Promise.all([p.waitForEvent("download"), p.click(id)]);
+    return readFile(await dl.path(), "utf8");
+  };
+  const pub24 = await get24("#public24");
+  assert.match(pub24, /Peyraud\/s5,responsesBoth,3/);
+  assert.match(pub24, /Visium\/scores\/rich_t_1,positive,14/);
+  assert.doesNotMatch(pub24, /hipotético|.xlsx|row_id/);
+  await p.click('[data-iview="region24"]');
+  assert.match(await p.innerText("#scores24"), /14 de 16/);
+  await p.click('[data-ring24="second"]');
+  await p.click('[data-area24="gap"]');
+  assert.match(await p.innerText("#scores24"), /0,004/);
+  await p.click('[data-near24="5"]');
+  assert.match(await p.innerText("#cells24"), /16 muestras/);
+  await screen("region24", 320);
+  await audit();
+  await p.click('[data-iview="pfs24"]');
+  assert.match(await p.innerText("#outcomes24"), /8 superaron 730/);
+  await p.click('[data-group24="negative"]');
+  assert.match(await p.innerText("#outcomes24"), /No hay contraste/);
+  await p.click('[data-time24="one"]');
+  await p.click('[data-group24="clonal"]');
+  assert.match(await p.innerText("#outcomes24"), /9 superaron 365/);
+  await screen("pfs24", 320);
+  await audit();
+  await p.click('[data-iview="test24"]');
+  await p.click("#demo24");
+  assert.match(await p.innerText("#result24"), /27,3 puntos/);
+  await screen("durable24", 320);
+  await audit();
+  assert.match(await get24("#out24"), /sintetico,counts,total,48/);
+  const header24 = await get24("#template24");
+  const input24 =
+    header24 +
+    Array.from(
+      { length: 24 },
+      (_, i) =>
+        `${864321 + i},IV,0,1,407,,PR,${i < 6 ? 30 : 12},1,,LUSC,1,,,65,,,,${i % 2},${i % 4 < 2 ? 35 : 10},5,1`,
+    ).join("\n");
+  await p
+    .locator("#file24")
+    .setInputFiles({ name: "privado24.csv", mimeType: "text/csv", buffer: Buffer.from(input24) });
+  await p.fill("#neo24", "60");
+  await p.fill("#caf24", "15");
+  assert.equal(await p.innerText("#result24"), "");
+  await p.click("#run24");
+  await p.waitForSelector("#out24");
+  const out24 = await get24("#out24");
+  assert.match(out24, /local,counts,linked,24/);
+  assert.doesNotMatch(
+    out24 + JSON.stringify(await context.storageState()) + p.url(),
+    /864321|privado24|row_id/,
+  );
+  await p.fill("#neo24", "80");
+  assert.equal(await p.innerText("#result24"), "");
+  await p.click("#run24");
+  await p.getByText(/La exportación requiere/).waitFor();
+  assert.equal(await p.locator("#out24").count(), 0);
+  await p.click("#clear24");
+  await p.click("nav [data-act=discover]");
   await p.click('a[href="#interaccion"]');
   assert.match(await p.innerText("#draw23"), /0,158/);
   await audit();
