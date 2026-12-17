@@ -69,6 +69,57 @@ try {
   await audit();
   for (const w of [320, 390, 768, 1024, 1440]) await screen("investigar", w);
 
+  await p.click('a[href="#memoria"]');
+  assert.match(await p.innerText("#dna25"), /7 de 13 casos/);
+  const get25 = async (id) => {
+    const [dl] = await Promise.all([p.waitForEvent("download"), p.click(id)]);
+    return readFile(await dl.path(), "utf8");
+  };
+  const pub25 = await get25("#public25");
+  assert.match(pub25, /ito\/both,paired,2/);
+  assert.doesNotMatch(pub25, /CGLU|row_id|xlsx/);
+  await p.click('[data-tcr25="benefit"]');
+  assert.match(await p.innerText("#changes25"), /0,277/);
+  await audit();
+  for (const w of [320, 390, 768, 1024, 1440]) await screen("memoria", w);
+  await p.click('[data-memview="tcell25"]');
+  assert.match(await p.innerText("#ito25"), /16,910/);
+  await p.click('[data-group25="both"]');
+  assert.match(await p.innerText("#ito25"), /3 personas · 2/);
+  await p.click('[data-group25="squamous"]');
+  await p.click('[data-time25="label"]');
+  assert.match(await p.innerText("#ito25"), /39,686/);
+  await audit();
+  for (const w of [320, 390, 768, 1024, 1440]) await screen("clones", w);
+  await p.click('[data-memview="tls25"]');
+  assert.match(await p.innerText("#tls25"), /5\/8/);
+  await audit();
+  for (const w of [320, 390, 768, 1024, 1440]) await screen("madurez", w);
+  await p.click('[data-memview="lab25"]');
+  await p.click("#demo25");
+  assert.match(await p.innerText("#result25"), /17 con aclaramiento/);
+  const simulated = await get25("#out25");
+  assert.match(simulated, /sintetico,retained,long,10/);
+  assert.doesNotMatch(simulated, /row_id|tracked_tcr/);
+  await audit();
+  for (const w of [320, 390, 768, 1024, 1440]) await screen("local25", w);
+  await p.fill("#neo25", "60");
+  assert.equal(await p.innerText("#result25"), "");
+  const sample = (await import("../src/longitudinal.ts")).example.replace("\n1,IV", "\n990231,IV");
+  await p.setInputFiles("#file25", {
+    name: "mock25.csv",
+    mimeType: "text/csv",
+    buffer: Buffer.from(sample),
+  });
+  await p.click("#run25");
+  await p.waitForSelector("#out25");
+  const result25 = await get25("#out25");
+  assert.match(result25, /local,counts,eligible,32/);
+  assert.doesNotMatch(result25, /mock25|990231|row_id/);
+  await p.click("#clear25");
+  assert.equal(await p.inputValue("#file25"), "");
+  assert.equal(await p.innerText("#result25"), "");
+  await p.click("nav [data-act=discover]");
   await p.click('a[href="#inmunidad"]');
   assert.match(await p.innerText("#tls24"), /3 de 5 personas/);
   await p.locator("#split24").press("End");

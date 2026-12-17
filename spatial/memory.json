@@ -1,0 +1,405 @@
+{
+  "ito": {
+    "responders": {
+      "ptr": {
+        "nA": 5,
+        "nB": 13,
+        "unresolved": 3,
+        "effect": {
+          "delta": 0.138462,
+          "low": -0.630769,
+          "high": 1.0,
+          "p": 0.702848,
+          "a": 10.76666,
+          "b": 3.478741,
+          "min": 0.102041,
+          "max": 0.177778,
+          "q": 0.814911
+        }
+      },
+      "cd38": {
+        "nA": 5,
+        "nB": 13,
+        "unresolved": 3,
+        "effect": {
+          "delta": -0.476923,
+          "low": -1.0,
+          "high": 0.076923,
+          "p": 0.143324,
+          "a": 22.068966,
+          "b": 31.82695,
+          "min": -0.591837,
+          "max": -0.288889,
+          "q": 0.346154
+        }
+      },
+      "change": {
+        "nA": 4,
+        "nB": 12,
+        "unresolved": 5,
+        "effect": null
+      }
+    },
+    "all": {
+      "n": 70,
+      "paired": 65,
+      "label": {
+        "ptr": {
+          "nA": 21,
+          "nB": 49,
+          "unresolved": 0,
+          "effect": {
+            "delta": -0.247813,
+            "low": -0.519922,
+            "high": 0.030126,
+            "p": 0.1013,
+            "a": 3.695789,
+            "b": 7.55682,
+            "q": 0.3039
+          }
+        },
+        "cd38": {
+          "nA": 21,
+          "nB": 49,
+          "unresolved": 0,
+          "effect": {
+            "delta": -0.300292,
+            "low": -0.547133,
+            "high": -0.03207,
+            "p": 0.05,
+            "a": 27.228208,
+            "b": 42.857143,
+            "q": 0.21
+          }
+        },
+        "change": {
+          "nA": 19,
+          "nB": 46,
+          "unresolved": 5,
+          "effect": {
+            "delta": -0.334096,
+            "low": -0.597254,
+            "high": -0.048055,
+            "p": 0.0329,
+            "a": -0.184737,
+            "b": 0.169702,
+            "q": 0.21
+          }
+        }
+      },
+      "pfs": {
+        "ptr": {
+          "nA": 7,
+          "nB": 58,
+          "unresolved": 5,
+          "effect": {
+            "delta": -0.187192,
+            "low": -0.674877,
+            "high": 0.32032,
+            "p": 0.4384,
+            "a": 4.771268,
+            "b": 7.859118,
+            "min": -0.254237,
+            "max": -0.137097,
+            "q": 0.61376
+          }
+        },
+        "cd38": {
+          "nA": 7,
+          "nB": 58,
+          "unresolved": 5,
+          "effect": {
+            "delta": -0.650246,
+            "low": -0.891626,
+            "high": -0.35468,
+            "p": 0.0042,
+            "a": 16.909871,
+            "b": 42.352484,
+            "min": -0.664845,
+            "max": -0.406193,
+            "q": 0.0882
+          }
+        },
+        "change": {
+          "nA": 6,
+          "nB": 54,
+          "unresolved": 10,
+          "effect": {
+            "delta": -0.333333,
+            "low": -0.703704,
+            "high": 0.04321,
+            "p": 0.1958,
+            "a": -0.199741,
+            "b": 0.101365,
+            "min": -0.394737,
+            "max": -0.184211,
+            "q": 0.346154
+          }
+        }
+      }
+    },
+    "squamous": {
+      "n": 16,
+      "paired": 13,
+      "label": {
+        "ptr": {
+          "nA": 6,
+          "nB": 10,
+          "unresolved": 0,
+          "effect": {
+            "delta": -0.166667,
+            "low": -0.7,
+            "high": 0.433333,
+            "p": 0.635365,
+            "a": 6.515177,
+            "b": 9.463576,
+            "q": 0.814911
+          }
+        },
+        "cd38": {
+          "nA": 6,
+          "nB": 10,
+          "unresolved": 0,
+          "effect": {
+            "delta": -0.633333,
+            "low": -0.966667,
+            "high": -0.1,
+            "p": 0.041958,
+            "a": 39.685944,
+            "b": 67.854871,
+            "q": 0.21
+          }
+        },
+        "change": {
+          "nA": 5,
+          "nB": 8,
+          "unresolved": 3,
+          "effect": {
+            "delta": -0.5,
+            "low": -1.0,
+            "high": 0.1,
+            "p": 0.17094,
+            "a": 0.143576,
+            "b": 0.655595,
+            "q": 0.346154
+          }
+        }
+      },
+      "pfs": {
+        "ptr": {
+          "nA": 2,
+          "nB": 13,
+          "unresolved": 1,
+          "effect": null
+        },
+        "cd38": {
+          "nA": 2,
+          "nB": 13,
+          "unresolved": 1,
+          "effect": null
+        },
+        "change": {
+          "nA": 1,
+          "nB": 11,
+          "unresolved": 4,
+          "effect": null
+        }
+      }
+    },
+    "negative": {
+      "n": 20,
+      "paired": 19,
+      "label": {
+        "ptr": {
+          "nA": 6,
+          "nB": 14,
+          "unresolved": 0,
+          "effect": {
+            "delta": -0.404762,
+            "low": -1.0,
+            "high": 0.285714,
+            "p": 0.179,
+            "a": 3.643955,
+            "b": 7.997023,
+            "q": 0.346154
+          }
+        },
+        "cd38": {
+          "nA": 6,
+          "nB": 14,
+          "unresolved": 0,
+          "effect": {
+            "delta": -0.380952,
+            "low": -0.809524,
+            "high": 0.095238,
+            "p": 0.2041,
+            "a": 25.358181,
+            "b": 46.256394,
+            "q": 0.346154
+          }
+        },
+        "change": {
+          "nA": 6,
+          "nB": 13,
+          "unresolved": 1,
+          "effect": {
+            "delta": -0.358974,
+            "low": -0.794872,
+            "high": 0.179487,
+            "p": 0.2478,
+            "a": -0.312013,
+            "b": 0.101068,
+            "q": 0.3717
+          }
+        }
+      },
+      "pfs": {
+        "ptr": {
+          "nA": 2,
+          "nB": 15,
+          "unresolved": 3,
+          "effect": null
+        },
+        "cd38": {
+          "nA": 2,
+          "nB": 15,
+          "unresolved": 3,
+          "effect": null
+        },
+        "change": {
+          "nA": 2,
+          "nB": 14,
+          "unresolved": 4,
+          "effect": null
+        }
+      }
+    },
+    "both": {
+      "n": 3,
+      "paired": 2
+    },
+    "memory": {
+      "n": 8,
+      "up": 7,
+      "down": 1,
+      "median": 9.995385,
+      "p": 0.070312,
+      "q": 0.246092
+    }
+  },
+  "murray": {
+    "n": 30,
+    "negative": 6,
+    "responders": {
+      "n": 8,
+      "pfsOver24": 0,
+      "censored": 1
+    },
+    "cleared": {
+      "n": 13,
+      "benefit": 10
+    },
+    "persistent": {
+      "n": 13,
+      "benefit": 3
+    },
+    "undetectable": {
+      "n": 4,
+      "benefit": 4
+    },
+    "again": 7,
+    "fisher": {
+      "p": 0.016932,
+      "q": 0.177786
+    },
+    "linked": 18,
+    "evaluable": 16,
+    "tcr": {
+      "clear": {
+        "expanded": {
+          "nA": 8,
+          "nB": 9,
+          "unresolved": 0,
+          "effect": {
+            "delta": -0.111111,
+            "low": -0.666667,
+            "high": 0.472222,
+            "p": 0.7373,
+            "a": 0.59071,
+            "b": 0.741918,
+            "q": 0.814911
+          }
+        },
+        "clonality": {
+          "nA": 7,
+          "nB": 9,
+          "unresolved": 1,
+          "effect": {
+            "delta": -0.031746,
+            "low": -0.619048,
+            "high": 0.555556,
+            "p": 0.940559,
+            "a": -0.005,
+            "b": -0.008,
+            "q": 0.940559
+          }
+        }
+      },
+      "benefit": {
+        "expanded": {
+          "nA": 6,
+          "nB": 11,
+          "unresolved": 0,
+          "effect": {
+            "delta": -0.393939,
+            "low": -0.848485,
+            "high": 0.121212,
+            "p": 0.214286,
+            "a": 0.276598,
+            "b": 0.990288,
+            "q": 0.346154
+          }
+        },
+        "clonality": {
+          "nA": 5,
+          "nB": 11,
+          "unresolved": 1,
+          "effect": {
+            "delta": -0.054545,
+            "low": -0.636364,
+            "high": 0.563636,
+            "p": 0.891941,
+            "a": -0.008,
+            "b": -0.005,
+            "q": 0.936538
+          }
+        }
+      }
+    }
+  },
+  "schmid": {
+    "total": 13,
+    "appeared": 2,
+    "lost": 1,
+    "n": 8,
+    "up": 5,
+    "down": 3,
+    "median": 0.015624,
+    "p": 0.726562,
+    "q": 0.814911
+  },
+  "hellmann": {
+    "detected": 4,
+    "progressedDetected": 4,
+    "undetected": 27,
+    "progressedUndetected": 2
+  },
+  "sources": {
+    "i6": "6f04f736fd77b46da8ba9fa318352dd3100a5c6fc3ec59304880fc57e2247f81",
+    "m1": "6d340cfddfba59cf572814904f27b6a9829fd7362ab6a16bcd43bb6845593dea",
+    "m6": "8d26b3f1d707cfa5aa5f9131d86586acb9760e9838f67c4ffec75a562932f150",
+    "m10": "a7518bc7279f7d29a20577f45148c030c0394ff0e361fd3cd02ac8a9c13e6af6",
+    "s7": "4cb01ea55bd25db8daa505697a88812314e04b1015167e3d458b5656d6d45328"
+  },
+  "tests": 21
+}

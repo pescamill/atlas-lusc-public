@@ -1,5 +1,7 @@
 # Desarrollo y verificación
 
+[Memoria inmune v2.5 · Datos longitudinales de Ito, Murray y Schmid](MEMORIA.md#reproducción)
+
 [Organización inmune v2.4 · TLS maduras, señales espaciales y duración de la respuesta](INMUNIDAD.md#reproducción)
 
 [Interacción v2.3 · Análisis de GSE292299, comparación interna de modelos y contraste aditivo](INTERACCION.md#reproducción)

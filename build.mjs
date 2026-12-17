@@ -61,6 +61,7 @@ for (const input of Object.keys(bundle.metafile.inputs)) {
     input !== "pathology/paper-reference.json" &&
     input !== "<define:VALIDATION_SAP>" &&
     input !== "<define:MECHANISM_PLAN>" &&
+    input !== "spatial/memory.json" &&
     input !== "spatial/immune.json" &&
     input !== "spatial/interaction.json" &&
     input !== "spatial/escape.json" &&
