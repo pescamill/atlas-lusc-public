@@ -1,5 +1,7 @@
 # Desarrollo y verificación
 
+[Persistencia clonal v3.0 · Calendarios de KEYNOTE-407 y seguimiento de clones T](PERSISTENCIA.md#reproducción)
+
 [Memoria inmune v2.5 · Datos longitudinales de Ito, Murray y Schmid](MEMORIA.md#reproducción)
 
 [Organización inmune v2.4 · TLS maduras, señales espaciales y duración de la respuesta](INMUNIDAD.md#reproducción)

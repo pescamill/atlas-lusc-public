@@ -1,3 +1,4 @@
+import { persistenceView, bindPersistence } from "./persistence.ts";
 import { memoryView, bindMemory } from "./memory.ts";
 import { immuneView, bindImmune } from "./immune.ts";
 import { pairedView, bindPaired } from "./paired.ts";
@@ -32,7 +33,7 @@ const nav = {
   sources: "Fuentes",
 };
 type Page =
-  keyof typeof nav | "memory" | "immune" | "paired" | "mechanisms" | "validation" | "space" | "joint" | "molecular" | "limits" | "paper" | "photo" | "project" | "missing";
+  keyof typeof nav | "persistence" | "memory" | "immune" | "paired" | "mechanisms" | "validation" | "space" | "joint" | "molecular" | "limits" | "paper" | "photo" | "project" | "missing";
 let page: Page = "trial",
   group: Group = "total",
   metric: Metric = "dor";
@@ -114,6 +115,8 @@ function saved() {
 }
 function section() {
   switch (page) {
+    case "persistence":
+      return persistenceView();
     case "memory":
       return memoryView();
     case "immune":
@@ -169,6 +172,7 @@ function section() {
   }
 }
 function path() {
+  if (page === "persistence") return "persistencia";
   if (page === "memory") return "memoria";
   if (page === "immune") return "inmunidad";
   if (page === "paired") return "interaccion";
@@ -196,6 +200,7 @@ function restore() {
   if (modal.open) modal.close();
   const [name, params] = location.hash.slice(1).split("?");
   if (!name || name === "investigar") page = "discover";
+  else if (name === "persistencia") page = "persistence";
   else if (name === "memoria") page = "memory";
   else if (name === "inmunidad") page = "immune";
   else if (name === "interaccion") page = "paired";
@@ -243,13 +248,14 @@ function render(scroll = false, focus?: string, sync = true) {
   const content = section();
   const slug = path();
   if (sync && location.hash !== `#${slug}`) history.pushState(null, "", `#${slug}`);
-  document.title = `${page === "project" ? "El proyecto" : page === "trial" ? `KEYNOTE-407 · ${scope(group)} · ${metrics[metric]}` : page === "missing" ? "Importar CSV" : page === "memory" ? "Memoria y seguimiento" : page === "immune" ? "Organización inmune" : page === "paired" ? "Interacción" : page === "mechanisms" ? "Mecanismos" : page === "validation" ? "Resistencia" : page === "space" ? "Inmunidad espacial" : page === "joint" ? "Análisis conjunto" : page === "molecular" ? "Exploración molecular" : page === "limits" ? "Duración a dos años" : page === "paper" ? "Prueba de impresión" : page === "photo" ? "Foto rápida" : nav[page]} · ATLAS LUSC`;
+  document.title = `${page === "project" ? "El proyecto" : page === "trial" ? `KEYNOTE-407 · ${scope(group)} · ${metrics[metric]}` : page === "missing" ? "Importar CSV" : page === "persistence" ? "Persistencia clonal" : page === "memory" ? "Memoria y seguimiento" : page === "immune" ? "Organización inmune" : page === "paired" ? "Interacción" : page === "mechanisms" ? "Mecanismos" : page === "validation" ? "Resistencia" : page === "space" ? "Inmunidad espacial" : page === "joint" ? "Análisis conjunto" : page === "molecular" ? "Exploración molecular" : page === "limits" ? "Duración a dos años" : page === "paper" ? "Prueba de impresión" : page === "photo" ? "Foto rápida" : nav[page]} · ATLAS LUSC`;
   root.innerHTML = `<header><div class="wrap top"><button class="brand" data-act="home" aria-label="Inicio de ATLAS LUSC">${logo}<span>ATLAS <b>LUSC</b></span></button>
- <nav aria-label="Secciones">${(Object.keys(nav) as (keyof typeof nav)[]).map((key) => `<button data-act="${key}" ${page === key || ((page === "memory" || page === "immune" || page === "paired" || page === "mechanisms" || page === "validation" || page === "space" || page === "limits" || page === "joint" || page === "molecular") && key === "discover") || ((page === "photo" || page === "paper") && key === "pathology") ? 'aria-current="page"' : ""}>${icon(key)}${nav[key]}${key === "book" && entries.length ? `<small>${entries.length}</small>` : ""}</button>`).join("")}</nav>
+ <nav aria-label="Secciones">${(Object.keys(nav) as (keyof typeof nav)[]).map((key) => `<button data-act="${key}" ${page === key || ((page === "persistence" || page === "memory" || page === "immune" || page === "paired" || page === "mechanisms" || page === "validation" || page === "space" || page === "limits" || page === "joint" || page === "molecular") && key === "discover") || ((page === "photo" || page === "paper") && key === "pathology") ? 'aria-current="page"' : ""}>${icon(key)}${nav[key]}${key === "book" && entries.length ? `<small>${entries.length}</small>` : ""}</button>`).join("")}</nav>
  <button class="project-link" data-act="project" ${page === "project" ? 'aria-current="page"' : ""}>El proyecto ${icon("right")}</button></div></header>
- <main class="wrap">${content}</main><footer class="wrap"><span>ATLAS LUSC &nbsp; / &nbsp; v2.5</span><span>Investigación descriptiva · Sin pronósticos ni recomendaciones individuales</span>${link(repo, "Código en GitHub")}</footer>`;
+ <main class="wrap">${content}</main><footer class="wrap"><span>ATLAS LUSC &nbsp; / &nbsp; v3.0</span><span>Investigación descriptiva · Sin pronósticos ni recomendaciones individuales</span>${link(repo, "Código en GitHub")}</footer>`;
   if (page === "pathology") bindPathology();
-  if (page === "memory") bindMemory();
+  if (page === "persistence") bindPersistence();
+  else if (page === "memory") bindMemory();
   else if (page === "immune") bindImmune();
   if (page === "paired") bindPaired();
   if (page === "mechanisms") bindMechanisms();
@@ -297,7 +303,7 @@ function exportFile(format: "csv" | "md") {
   const text =
     format === "csv"
       ? csv(items)
-      : `# ATLAS LUSC · Investigación descriptiva (v2.5)\n\n${items.map(markdown).join("\n\n---\n\n")}\n`;
+      : `# ATLAS LUSC · Investigación descriptiva (v3.0)\n\n${items.map(markdown).join("\n\n---\n\n")}\n`;
   download(`ATLAS-${base}.${format}`, text, format === "csv" ? "text/csv" : "text/markdown");
   modal.close();
 }

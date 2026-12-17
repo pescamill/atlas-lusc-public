@@ -2,7 +2,9 @@
 
 **[Abrir ATLAS LUSC en el navegador →](https://pescamill.github.io/atlas-lusc-public/)**
 
-ATLAS LUSC v2.5 permite investigar qué fuentes sirven para estudiar respuestas excepcionales en cáncer pulmonar escamoso metastásico con PD-L1 negativo. Funciona en el navegador sin cuenta ni instalación.
+ATLAS LUSC v3.0 permite investigar qué fuentes sirven para estudiar respuestas excepcionales en cáncer pulmonar escamoso metastásico con PD-L1 negativo. Funciona en el navegador sin cuenta ni instalación.
+
+**[Persistencia clonal después del aclaramiento · v3.0](https://pescamill.github.io/atlas-lusc-public/#persistencia)** · Revisa los tiempos de KEYNOTE-407 y cinco series de clones T. En dos casos escamosos con evoluciones distintas volvieron a detectarse todos los clones seleccionados, con cambios de frecuencia en sentidos opuestos. La prueba directa sigue abierta. [Informe acumulado](INFORME.md) · [Análisis, fuentes y plantilla](PERSISTENCIA.md) · [Consulta propuesta para MSD](KEYNOTE-407-persistence.txt).
 
 **[Memoria inmune y seguimiento · v2.5](https://pescamill.github.io/atlas-lusc-public/#memoria)** · En la serie metastásica de Ito, tres casos reúnen histología escamosa y PD-L1 negativo, dos con mediciones pareadas. En una serie más amplia, Murray documentó reaparición de ADN tumoral en siete de 13 casos con aclaramiento. Explora la evidencia sobre memoria T, clones persistentes y maduración de TLS o contrasta respuestas de más de dos años con datos autorizados. [Resultados, límites y protocolo](MEMORIA.md).
 

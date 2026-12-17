@@ -148,7 +148,8 @@ export function discovery(data: Dataset | undefined) {
       "Busca evidencia sobre respuestas excepcionales en cáncer pulmonar escamoso con PD-L1 negativo.",
       `<a href="#molecular" class="btn primary">Explorar ADN y ARN ${icon("right")}</a><a href="#duracion" class="btn">Respuestas a dos años ${icon("right")}</a>`,
     ) +
-    `<a class="next panel jentry spaceentry" href="#memoria"><span>${icon("trial")} v2.5 · Memoria inmune y ADN tumoral</span><b>Explorar el seguimiento ${icon("right")}</b></a>` +
+    `<a class="next panel jentry spaceentry" href="#persistencia"><span>${icon("trial")} v3.0 · Persistencia clonal</span><b>Investigar tras el aclaramiento ${icon("right")}</b></a>` +
+    `<a class="next panel jentry" href="#memoria"><span>${icon("trial")} v2.5 · Memoria inmune y ADN tumoral</span><b>Explorar el seguimiento ${icon("right")}</b></a>` +
     `<a class="next panel jentry" href="#inmunidad"><span>${icon("pathology")} v2.4 · Organización inmune y respuesta duradera</span><b>Estudiar linfocitos B y T ${icon("right")}</b></a>` +
     `<a class="next panel jentry" href="#interaccion"><span>${icon("trial")} v2.3 · Presentación de antígenos y fibroblastos</span><b>Evaluar la interacción ${icon("right")}</b></a>` +
     `<a class="next panel jentry" href="#mecanismos"><span>${icon("pathology")} v2.2 · Presentación de antígenos, estroma y exclusión</span><b>Comparar mecanismos ${icon("right")}</b></a>` +

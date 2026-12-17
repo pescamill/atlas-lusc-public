@@ -1,0 +1,66 @@
+ATLAS LUSC v3.0 | Draft feasibility inquiry and analysis synopsis
+KEYNOTE-407 | NCT02775435 | MK-3475-407
+Unsubmitted. For institutional and sponsor review. No individual data requested.
+
+Question
+Among confirmed responders with PD-L1 TPS <1% and metastatic squamous NSCLC,
+does persistence of functionally verified tumor-specific T-cell clonotypes
+after sustained circulating tumor DNA clearance distinguish responses lasting
+more than 24 months? The primary descriptive population received first-line
+pembrolizumab with carboplatin and paclitaxel or nab-paclitaxel, with stage IV
+at initial diagnosis. Separate recurrence and unknown initial stage.
+
+First deliverable requested — aggregate feasibility only
+The public 407-05 and 407-08 protocols, section 7.1.3.4, list plasma at
+cycles 1 and 2 and discontinuation, and RNA blood draws at cycles 1, 2 and 5
+and discontinuation. These visits do not alone establish the required order.
+Please verify against the procedures manual, actual inventory, any ancillary
+studies, consent scope, permitted reuse and existing assay results. Can
+additional plasma and TCR observations be linked within participants?
+
+Please report disclosure-reviewed counts by randomized arm, with actual
+exposure tabulated separately. Reconcile the trial-level 95 TPS-negative
+experimental participants, 64 responses and six responses of at least 48
+months at the five-year update with the proposed analysis cutoff. Separate
+treatment discontinuation, progression and death. A discontinuation draw
+cannot stand in for a fixed visit. Do not treat unavailable as negative.
+
+Report the cumulative intersection remaining after each restriction
+1. Randomized, centrally reviewed histology and measured 22C3 TPS <1%,
+   metastatic disease at first diagnosis and qualifying first-line exposure.
+2. BICR RECIST 1.1 confirmed CR/PR, known first response time, confirmation,
+   progression/death or adequate last assessment, response beyond month six.
+3. Valid pretreatment ctDNA positive and two comparable negative visits,
+   months 0.75–1.25 and 2.75–3.25 from first subsequently confirmed response.
+   No observed redetection through month six. Report sampling completeness.
+4. Baseline tumor-specific TCR set identified independently of subsequent
+   response, with functional specificity evidence verified in source records.
+   Count tumor overlap alone separately. Confirm that compatible blood TCR
+   results exist at months 3.75–4.25 and 5.5–6.0, strictly after both plasmas.
+5. Duration of response (DOR) >24 months, event after six through 24 months
+   or censoring in that interval. Report missing follow-up separately.
+
+If any step is infeasible, indicate the first failure and available time
+windows, without replacing a missing assay with an unrelated measure.
+Apply disclosure controls, including complementary suppression. No raw
+sequences, images, identifiers, visit dates or participant records requested.
+
+Conditional analysis synopsis for a subsequent approved study
+Freeze all exposure definitions before outcome access. Use a six-month
+landmark from first subsequently confirmed response. The primary feature is
+the fraction of the prespecified baseline set detectable at both later TCR
+visits. Secondary feature is change in the summed productive frequency of
+the full baseline set between these visits. Standardize depth, specimen
+type, quality, detection rules and technical comparability before unblinding.
+Report ties, denominators, censoring and exclusions. Quantify rank separation
+with participant-level uncertainty, plus sensitivity to unresolved outcomes
+and dominant clones. Review steroid exposure, pretreatment tumor burden,
+metastatic sites and sampling differences. Estimate precision and justify a
+sample size before any formal test. If sufficiently supported, assess
+incremental information over ctDNA alone with appropriate censored survival
+methods and independent validation. Restriction to post-treatment responders
+and molecular clearance precludes a randomized treatment effect interpretation.
+
+Sponsor-side analysis preferred. Final review, authorized investigators,
+biostatistical sign-off, governance and a locked statistical analysis plan
+would precede any use of non-public results.

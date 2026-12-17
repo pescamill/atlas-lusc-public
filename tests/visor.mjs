@@ -69,6 +69,62 @@ try {
   await audit();
   for (const w of [320, 390, 768, 1024, 1440]) await screen("investigar", w);
 
+  await p.click('a[href="#persistencia"]');
+  assert.match(await p.innerText("#trial30"), /95/);
+  const get30 = async (id) => {
+    const [dl] = await Promise.all([p.waitForEvent("download"), p.click(id)]);
+    return readFile(await dl.path(), "utf8");
+  };
+  const public30 = await get30("#public30");
+  assert.match(public30, /selected\/s13,retained,48/);
+  assert.doesNotMatch(public30, /CGLU|row_id|xlsx|CDR3/);
+  await p.locator("#trial30 summary").click();
+  await p.locator("#coverage30").press("End");
+  assert.match(await p.innerText("#range30"), /entre 6 y 6/);
+  await audit();
+  for (const w of [320, 390, 768, 1024, 1440]) await screen("persistencia", w);
+  await p.click('[data-pv="case30"]');
+  assert.match(await p.innerText("#case30"), /48 de 48/);
+  await p.click('[data-floor30="tenth"]');
+  assert.match(await p.innerText("#sensitivity30"), /25 de 32/);
+  await p.locator("#case30 summary").click();
+  await audit();
+  for (const w of [320, 390, 768, 1024, 1440]) await screen("semanas", w);
+  await p.click('[data-pv="lab30"]');
+  await p.click("#demo30");
+  assert.match(await p.innerText("#result30"), /28 personas/);
+  assert.match(await p.innerText("#result30"), /AUC 0,63/);
+  assert.match(await get30("#out30"), /sintetico,persistence\/effect,auc,/);
+  await audit();
+  for (const w of [320, 390, 768, 1024, 1440]) await screen("local30", w);
+  await p.click("#clear30");
+  const synthetic30 = (await import("../src/clearance.ts")).simulation.replace("\n1,IV", "\n991212,IV");
+  await p.setInputFiles("#file30", {
+    name: "mock30.csv",
+    mimeType: "text/csv",
+    buffer: Buffer.from(synthetic30),
+  });
+  await p.click("#run30");
+  await p.waitForSelector("#out30");
+  const result30 = await get30("#out30");
+  assert.match(result30, /local,counts,eligible,28/);
+  assert.doesNotMatch(result30, /mock30|991212|row_id/);
+  await p.setInputFiles("#file30", {
+    name: "wrong.csv",
+    mimeType: "text/csv",
+    buffer: Buffer.from("wrong"),
+  });
+  assert.equal(await p.innerText("#result30"), "");
+  await p.click("#run30");
+  await p.waitForSelector("#result30:not(:empty)");
+  assert.match(await p.innerText("#result30"), /plantilla/);
+  await p.click("#clear30");
+  assert.equal(await p.inputValue("#file30"), "");
+  await p.click('[data-pv="report30"]');
+  assert.match(await p.innerText("#report30"), /Seis respuestas/);
+  await audit();
+  for (const w of [320, 390, 768, 1024, 1440]) await screen("informe30", w);
+  await p.click("nav [data-act=discover]");
   await p.click('a[href="#memoria"]');
   assert.match(await p.innerText("#dna25"), /7 de 13 casos/);
   const get25 = async (id) => {
